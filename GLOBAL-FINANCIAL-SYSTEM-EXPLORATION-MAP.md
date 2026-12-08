@@ -123,6 +123,22 @@ The taxonomy is open-ended and may overlap. A single instrument or institution c
 - Whether capital is flowing to new production, asset purchases, refinancing, consumption, public obligations, or other uses.
 - “Misallocation” must be defined against an explicit benchmark; it is not established merely by observing unequal distributions or a large balance.
 
+### 3.13 Monetary power, purchasing power, and distributive fairness
+
+Investigate how monetary arrangements distribute purchasing power and the ability to command real resources, who controls the creation, distribution, and allocation of that purchasing power, and under what conditions alternative arrangements could improve distributive fairness.
+
+Questions include:
+- How do general-purpose money, fungibility, credit creation and allocation, ownership, market structure, and institutional authority interact to shape economic power?
+- Who receives purchasing power, in what amounts and on what terms, and who can determine how it is used?
+- How do equal nominal balances, effective access, opportunity, need-based provision, autonomy, and fair outcomes differ as possible objectives?
+- What are the distinctions between general-purpose money and restricted claims such as vouchers, earmarked transfers, subsidies, benefits, complementary currencies, and purpose-bound payment arrangements?
+- Could product- or service-specific purchasing balances improve access or distribution, and what restrictions, gatekeeping, supply, pricing, privacy, administrative, and autonomy problems might they create?
+- When is fungibility a source of useful freedom and coordination, and when might concentrated purchasing power translate into disproportionate influence over scarce resources or decisions?
+- Which inequalities arise from monetary arrangements, and which arise from broader ownership, production, legal, institutional, or market structures?
+- What real-world arrangements have been tried, who controlled them, who benefited or bore costs, and what evidence supports the claimed outcomes?
+
+Do not assume restricted-purpose balances are necessarily money, that general-purpose money alone causes inequality, or that restricting purchasing power creates additional real resources. Reuse the dedicated [Monetary Power, Purchasing Power, and Distributive Fairness research note](MONETARY-POWER-PURCHASING-POWER-AND-DISTRIBUTIVE-FAIRNESS.md), existing Workstream A concepts, the ECAI framework, and relevant measurement/accounting foundations. The dedicated note holds the focused question, comparison dimensions, and future resumption point; this map retains the broader financial-system context.
+
 ### 3.13 Possible applications to keep open
 - Global financial-state and balance-sheet mapping.
 - Country, sector, institution, and instrument comparisons.
