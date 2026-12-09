@@ -101,3 +101,14 @@ If a decision is reversed, preserve the original row and record the reversal sep
 **Boundaries:** This decision does not endorse replacing general-purpose money, establish that universal money itself causes inequality, validate product-specific money, or approve a currency, policy, institution, product, or technical implementation. Restricted-purpose balances must be distinguished from money and assessed for supply effects, autonomy, access, administrative burdens, privacy, gatekeeping, and unintended consequences. Existing concepts, measurement foundations, ECAI, and the Global Financial System Exploration Map must be reused.
 
 **Revisit condition:** A bounded conceptual and evidence review identifies a substantive conceptual gap, reliable real-world comparisons, material design trade-offs, or a practical question that warrants deeper investigation. Any new concept numbering or structural change requires a demonstrated gap and a separate decision.
+
+
+## D-024 — 2026-12-09 — Preserve price, value, cost, and distribution as a provisional cross-workstream exploration
+
+**Decision:** Preserve the user's reflection on the central role of prices and valuation in economic activity as a parked conceptual exploration note, `PRICE-VALUE-COST-AND-DISTRIBUTION-EXPLORATION.md`. Place it within the existing Lifeconomist architecture and connect it to the 2025 SNA foundation and Global Financial System Exploration Map.
+
+**Reason:** The reflection identifies a useful connecting question: how prices and different valuation perspectives relate to production, exchange, costs, taxes, subsidies, income, purchasing power, policy and distribution. Recording it now preserves the insight for future retrieval without requiring an immediate research programme.
+
+**Boundaries:** This is not a new workstream, replacement economic foundation, new core indicator, new Workstream A concept number, universal law, policy proposal, or mandatory research sequence. The economy must not be reduced to prices: quantities, capabilities, ownership, access, institutions, risks, rights, non-market activity and distribution also matter. Existing project foundations, workstream definitions, indicator candidates and prior decisions remain unchanged. The note is a provisional hypothesis, not an empirical finding.
+
+**Revisit condition:** A concrete research or application question makes one of the recorded relationships worth examining with existing concepts, official SNA provisions and relevant evidence. Any structural change or new concept numbering requires a demonstrated gap and a separate decision.
