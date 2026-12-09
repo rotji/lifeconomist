@@ -95,6 +95,8 @@ The taxonomy is open-ended and may overlap. A single instrument or institution c
 - Financial conditions and their possible effects on investment, employment, prices, output, and resilience.
 - Distribution of gains, losses, access, costs, and risks across groups and sectors.
 
+For the wider conceptual relationship among prices, valuation perspectives, production costs, income, purchasing power and distribution, see the provisional [Price, Value, Cost, and Distribution exploration note](PRICE-VALUE-COST-AND-DISTRIBUTION-EXPLORATION.md). It is a cross-workstream lens for future questions, not a new financial-system taxonomy, indicator set or conclusion.
+
 ### 3.9 Financial infrastructure and intermediaries
 - Central banks, commercial banks, non-bank financial institutions, exchanges, payment providers, clearing houses, custodians, brokers, rating agencies, and financial-data providers.
 - Payment rails, settlement systems, collateral arrangements, correspondent networks, and market access.
