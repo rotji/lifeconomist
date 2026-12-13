@@ -112,3 +112,13 @@ If a decision is reversed, preserve the original row and record the reversal sep
 **Boundaries:** This is not a new workstream, replacement economic foundation, new core indicator, new Workstream A concept number, universal law, policy proposal, or mandatory research sequence. The economy must not be reduced to prices: quantities, capabilities, ownership, access, institutions, risks, rights, non-market activity and distribution also matter. Existing project foundations, workstream definitions, indicator candidates and prior decisions remain unchanged. The note is a provisional hypothesis, not an empirical finding.
 
 **Revisit condition:** A concrete research or application question makes one of the recorded relationships worth examining with existing concepts, official SNA provisions and relevant evidence. Any structural change or new concept numbering requires a demonstrated gap and a separate decision.
+
+## D-025 — 2026-12-13 — Preserve a reusable end-to-end method for investigating one product
+
+**Decision:** Preserve `ONE-PRODUCT-END-TO-END-ECONOMIC-INVESTIGATION.md` as a reusable, product-centred investigation framework served by existing Lifeconomist Workstreams A–E.
+
+**Reason:** The price, value, cost and distribution exploration raised a practical opportunity to move from abstract relationships to a real product and trace the economic activities, actors, physical flows, transactions, valuation perspectives, costs, margins, policies, incomes, purchasing power and distributional outcomes connected to it. A standalone method preserves this approach before committing to a particular product or geography.
+
+**Boundaries:** This is not a new workstream, economic model, core indicator, Concept number, product-sector commitment, business proposal or empirical finding. No first product, country, region, market, firm or supply chain is selected. The framework does not require every layer to be investigated in every case, does not assume a linear chain, and does not treat the 2025 SNA as a complete account of every social, ecological or institutional consequence. Existing foundations and evidence safeguards remain authoritative.
+
+**Revisit condition:** A product case is deliberately selected based on explanatory value, practical relevance, evidence accessibility and manageable scope, or practical use reveals a material gap in the method.
