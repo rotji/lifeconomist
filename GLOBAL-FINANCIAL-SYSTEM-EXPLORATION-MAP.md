@@ -368,3 +368,42 @@ These milestones are provisional options for organizing discovery, not obligatio
 - Material decisions: [DECISION-REGISTER.md](DECISION-REGISTER.md)
 
 **Next useful action when this programme is resumed:** The initial source-and-measurement discovery register has now been created. The accounting foundation is now documented, and the 2025 SNA has been identified as the conceptual target architecture for national sectoral balance sheets. The next step is a series-level audit of a carefully selected country pilot: verify exact identifiers, definitions, units, sector and residence boundaries, observation periods, coverage, compilation standard, revisions, access, and actual observations before comparing or calculating anything. This is a candidate, not an obligation to start immediately or complete milestones in order. Do not claim a global total or select a narrow application before the relevant evidence review.
+
+
+## 12. Bounded future investigation: who owes whom, and how cash and deposits connect
+
+**Status:** Parked for future exploration. This expands existing work on financial assets and liabilities, money/deposits/reserves, credit, payment/settlement, and sector balance sheets; it is not a new immediate workstream.
+
+**Central question:** If financial claims generally have counterpart obligations, who holds claims on whom across households, businesses, banks and other financial corporations, governments, central banks, and the rest of the world? How do these claims connect, move, settle, and change at institution, sector, national, and global levels?
+
+### Scope to preserve
+1. Map the main institutional sectors and their claims and obligations: households, non-financial businesses, banks, central banks, other financial corporations, general government, and non-residents/rest of world.
+2. Distinguish instruments: physical currency, transferable and other deposits, central-bank reserves, loans, debt securities, equity, trade credit/other accounts payable and receivable, and relevant contingent positions.
+3. Trace each relationship from both sides: holder/creditor asset, issuer/debtor liability, instrument, currency, maturity, date, and residence/sector boundary.
+4. Follow transactions and settlement: deposit creation, cash deposits, cash withdrawals, cash lending, account-credit lending, transfers between banks, interbank settlement, central-bank reserves, repayment, and currency issuance/return.
+5. Compare gross and net positions; explain what cancels under a stated consolidation boundary and what remains as a claim on another sector or the rest of the world.
+6. Keep financial claims distinct from non-financial assets, real resources, income, and net worth.
+
+### Physical and electronic forms: questions to resolve
+- A bank deposit is an account claim on the deposit-taking bank; it is not a pile of banknotes stored in the customer's name.
+- Physical notes and coins held by a household or business are currency assets. Trace issuer-side treatment to the actual issuing institution and statistical framework.
+- When a customer deposits physical cash, distinguish the customer's new deposit claim from the bank's receipt/holding of currency. Establish whether currency remains in vault cash, is recirculated, or is returned through the currency distribution system.
+- When a customer withdraws cash, trace the reduction in the customer's deposit claim and the bank's cash position, alongside the customer's acquisition of currency.
+- When a bank lends physical notes, distinguish the loan claim/liability from the transfer of existing currency. Do not describe this as newly printed or newly issued currency.
+- When a bank makes an account-credit loan, distinguish the loan asset/borrower debt from the newly credited deposit liability/depositor claim.
+- Explain the different roles of bank vault cash, central-bank reserves, commercial-bank customer deposits, and banknotes/coins. They are not interchangeable.
+- Trace what happens when cash is deposited, withdrawn, transferred, paid to another bank's customer, or returned to the monetary authority.
+
+### Working guardrails
+- Use a simple hypothetical amount and show both sides of every relevant balance-sheet entry.
+- Identify the institutional units involved in every example.
+- Separate a change in ownership/holder from creation or extinguishment of an instrument.
+- Separate bank lending from physical currency issuance. A bank can lend existing cash; a bank loan can also create a deposit when credited to an account. These are related but different operations.
+- Do not assume every financial asset has a conventional debtor liability; retain the framework-specific monetary-gold qualification and other instrument-specific treatments.
+- Use 2025 SNA as the conceptual target, while recording the actual standard and accounting treatment used by each source/country. Reconcile SNA concepts with monetary and central-bank accounting.
+- Keep the investigation explanatory and evidence-led; do not begin a global numerical estimate before sector/instrument definitions and source coverage are established.
+
+### Relationship to current production
+This exploration is **not** a reason to pause or expand the current documentary, *When a Bank Makes a Loan, Where Does the Money Come From?* The documentary remains the active production priority. Its existing hypothetical account-credit loan and balance-sheet explanation should remain bounded to its approved script and factual guardrails. Return to this broader question only after the documentary's production checkpoint is completed or when a specific, verified clarification is necessary for the current scene.
+
+**Suggested return sequence:** (1) establish currency and deposit instrument definitions; (2) draw a simple cash deposit and cash withdrawal across customer, commercial bank, and currency issuer; (3) compare cash loan with account-credit loan; (4) add central-bank reserves and interbank settlement; (5) extend to other sectors and cross-border positions; (6) examine consolidation and net positions.
