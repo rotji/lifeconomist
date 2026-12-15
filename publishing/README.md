@@ -159,6 +159,11 @@ Do not infer content quality from views alone, and do not infer business impact 
 
 ## 11. Current checkpoint
 
+### Active production — Bank Money Creation
+
+The first documentary is now in active production planning. Its detailed, authoritative execution checkpoint is [Production Record — Bank Money Creation](productions/bank-money-creation.md). The current visual strategy uses reusable real-world footage, explanatory graphics and text/atmospheric elements; it does not require a unique image for every shot. The next task is to design the reusable bank-and-borrower balance-sheet graphic. No new assets have yet been acquired or created, and no media has been added to the current ChatCut timeline. See the production record for the scene map, asset register, constraints, unresolved Scene 6–7 content and exact resumption order.
+
+
 **Established**
 - Publishing is a flexible, cross-cutting capability of Lifeconomist, not a sixth research workstream.
 - The purpose is to build a trusted knowledge brand, support future business opportunities, and potentially generate income over time.
