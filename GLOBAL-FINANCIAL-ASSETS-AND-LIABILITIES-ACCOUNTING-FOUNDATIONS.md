@@ -243,3 +243,27 @@ Use IMF MFS and FSI, OECD financial accounts, Eurostat/ECB, national financial a
 6. What are the largest coverage gaps: households, non-financial corporations, non-bank financial institutions, government, offshore entities, or instrument classes?
 
 **Next step:** Audit the exact official series and country coverage for a small national sectoral-balance-sheet pilot. Use 2025 SNA as the conceptual target, while documenting the actual compilation standard and transition status of each dataset. Do not attempt global totals before this audit.
+
+
+## 13. Future extension: physical currency, bank deposits, and cash lending
+
+The existing accounting foundation establishes counterpart logic for deposits and loans and explains consolidation. This extension records a future teaching question: how physical notes and coins relate to electronic bank deposits, cash deposits/withdrawals, and loans handed over in physical currency.
+
+Keep these instruments distinct:
+- **Currency held by a household or business:** physical notes and coins are currency assets of the holder. Identify the issuing institution and relevant statistical framework for counterpart treatment.
+- **Commercial-bank customer deposit:** an account claim held by the customer and a liability of the deposit-taking bank. It is not necessarily represented by specific notes held in a vault.
+- **Bank vault cash:** physical currency held by the bank is an asset of the bank. It is distinct from customer deposit liabilities.
+- **Central-bank reserves:** balances commercial banks hold at the central bank; they are assets of the banks and liabilities of the central bank. They are not the same as customer deposits or physical notes.
+- **Loan:** the lender records a loan asset and the borrower records a loan liability, whether proceeds are delivered as physical currency or credited to an account. The delivery form changes accompanying entries and settlement, not the existence of the debt claim.
+
+### Initial accounting intuition to test with authoritative sources
+
+**Cash deposit:** A customer exchanges physical currency held as an asset for a deposit claim on the bank. The bank receives currency as an asset and records a deposit liability to the customer. The currency does not automatically cease to exist merely because it has been deposited; the bank may hold, recirculate, or return it through the currency distribution system. Confirm exact entries and issuer-side treatment for the chosen framework.
+
+**Cash withdrawal:** The customer's deposit claim and the bank's deposit liability decline; the customer receives physical currency and the bank's cash asset declines. Trace any replenishment or settlement with the central bank separately.
+
+**Cash loan:** If a bank hands over existing notes, it records a loan asset and the borrower records a loan liability; the bank also transfers currency out of its cash holdings and the borrower receives currency. This is not the same as issuing new banknotes. Confirm detailed entries and cash/reserve management steps in the relevant institutional accounting framework.
+
+**Account-credit loan:** The bank records a loan asset and a matching deposit liability; the borrower records a deposit asset and a loan liability. This is the commercial-bank deposit-creation mechanism covered in the current documentary.
+
+These are introductory hypotheses for a future worked example, not a substitute for instrument-by-instrument verification. Keep banknotes/coins, vault cash, central-bank reserve balances, and customer deposits distinct. Show both sides of each transaction before consolidating.
