@@ -1034,3 +1034,16 @@
 - **Current status:** No new footage or graphics have been sourced or created, no media has been imported into the current ChatCut project, and nothing has been placed on the timeline. The next design task is the reusable bank-and-borrower balance-sheet graphic.
 - **Open reconciliation:** The script body currently exposes Scenes 1–5 and 8–9 while its metadata records an original seven-scene narration. Recover the exact Scene 6–7 content and check the actual audio/recording status before assigning visuals. Do not invent missing scene content.
 - **Continuity:** The production record is the detailed execution checkpoint. Update it whenever a meaningful production decision, asset, task result, blocker or resumption point changes; keep this log for meaningful chronological events rather than every minor action.
+
+
+## 2026-12-15 — Parked exploration: interconnected financial claims and physical/electronic money
+
+Reviewed the existing Global Financial System Exploration Map and Global Financial Assets and Liabilities Accounting Foundations. The broad sector-balance-sheet and counterpart-claim architecture already existed; the new question is an expansion and a more explicit investigation path, not a new programme. Added a bounded, parked future-investigation section to the map covering who holds claims on whom across households, businesses, financial institutions, governments, central banks, and the rest of the world. Added a corresponding accounting-foundations extension distinguishing physical currency, customer deposits, bank vault cash, central-bank reserves, cash loans, and account-credit loans.
+
+The extension explicitly protects the active documentary, *When a Bank Makes a Loan, Where Does the Money Come From?*: continue production; do not let the broader exploration derail it. Return to the parked topic after the documentary checkpoint, except where a verified clarification is needed for a current scene. The cash/deposit entries are recorded as introductory accounting intuition requiring instrument- and framework-specific verification before being used as authoritative worked examples.
+
+Updated:
+- `GLOBAL-FINANCIAL-SYSTEM-EXPLORATION-MAP.md` — bounded future investigation, scope, guardrails, and return sequence.
+- `GLOBAL-FINANCIAL-ASSETS-AND-LIABILITIES-ACCOUNTING-FOUNDATIONS.md` — future extension on physical currency, deposits, vault cash, reserves, and cash versus account-credit lending.
+
+No change to the active documentary script or production status.
