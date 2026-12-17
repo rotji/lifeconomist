@@ -3,8 +3,8 @@
 **Production ID:** LIFE-PUB-001  
 **Working title:** When a Bank Makes a Loan, Where Does the Money Come From?  
 **Repository:** [Lifeconomist](https://github.com/rotji/lifeconomist)  
-**Status:** Active production planning; visual strategy agreed; visual assets and timeline assembly not yet started.  
-**Last updated:** 2026-12-15  
+**Status:** Active production planning; first reusable master graphic created, reviewed and approved; footage and timeline assembly not yet started.  
+**Last updated:** 2026-12-17  
 **Production environment:** ChatCut Desktop, with the existing ChatCut–Codex CLI connection retained.  
 **Framework:** [Universal Video Production Framework (UVPF)](https://github.com/rotji/video-production-mastery/blob/main/UNIVERSAL_VIDEO_PRODUCTION_FRAMEWORK_MASTER.md)
 
@@ -25,16 +25,19 @@ Explain to everyday bank customers how a common commercial-bank loan that credit
 - [Source audit](../source-audit-bank-loan-deposit-creation.md)
 - [Publishing and Production Capability](../README.md)
 - [Universal Video Production Framework](https://github.com/rotji/video-production-mastery/blob/main/UNIVERSAL_VIDEO_PRODUCTION_FRAMEWORK_MASTER.md)
+- [Reusable Visual-Asset Production System](../REUSABLE-VISUAL-ASSET-PRODUCTION-SYSTEM.md)
 
 The script is the source for narration and claim boundaries. This production record preserves execution decisions, visual planning, assets, blockers and the resumption point; it does not silently replace or rewrite the approved research/script materials.
 
-## 3. Current production checkpoint — 2026-12-15
+The Video Production Mastery repository is the universal framework for producing any kind of video. Lifeconomist applies that framework to its own economic and financial documentary work; it does not redefine the universal framework around this one project.
+
+## 3. Current production checkpoint — 2026-12-17
 
 ### Established
 
 - Existing ChatCut Desktop project: **Bank Money Creation**.
 - ChatCut was previously connected with ChatGPT Codex through the CLI; do not repeat installation or connection setup unless the connection is actually found to be broken.
-- The current ChatCut Desktop conversation reports that the project has no media yet. Nothing has been generated or added to its timeline.
+- The current ChatCut Desktop conversation previously reported that the project had no media yet. Nothing had been generated or added to its timeline at that checkpoint; inspect again before assembly.
 - Scene 1 has a provisional four-shot plan of approximately 13 seconds:
   1. Wide commercial-bank exterior — about 3 seconds.
   2. Customer reviewing a generic banking application — about 4 seconds.
@@ -43,7 +46,7 @@ The script is the source for narration and claim boundaries. This production rec
 - The Scene 1 narration is approximately 11 seconds at a measured pace. The proposed on-screen title is **“Where does bank money come from?”**
 - The scene plan is footage-ready, but no footage has been sourced, imported or approved.
 - The user approved a more efficient visual strategy for the complete documentary: a small reusable library of real-world footage, explanatory graphics and text/atmospheric backgrounds, rather than sourcing a unique image for every shot.
-- The next design task is the master bank-and-borrower balance-sheet graphic. It should be reusable in Scenes 2, 3 and 5, and adapted for Scene 9 without changing the underlying accounting logic.
+- The first master balance-sheet graphic has now been created in Canva, visually reviewed by the user, refined and explicitly approved on 2026-12-17. It remains an editable Canva design.
 
 ### Historical production information to reconcile
 
@@ -76,7 +79,7 @@ The script is the source for narration and claim boundaries. This production rec
 | Scene | Subject | Planned visual approach |
 |---|---|---|
 | 1 — The question | Where does bank money come from? | Restrained bank/customer footage and a title; reuse one or two suitable clips across the four planned shots if they cover the narration. |
-| 2 — Follow the entries | Hypothetical $100 loan | Master bank-and-borrower balance-sheet graphic. |
+| 2 — Follow the entries | Hypothetical $100 loan | Approved master bank-and-borrower balance-sheet graphic. |
 | 3 — What this does, and does not, mean | Deposit creation and lending constraints | Reuse the balance-sheet graphic; add restrained labels or a simple payment/settlement visual only if needed. |
 | 4 — Money is not the same as wealth | Financial entries versus real-world resources | Reusable shop, worker, household or business footage as illustrative examples. |
 | 5 — The answer | Recap | Reuse the master balance-sheet graphic with the key entries emphasized. |
@@ -84,7 +87,7 @@ The script is the source for narration and claim boundaries. This production rec
 | 8 — What the bank owes you | Deposit liability and customer use of the same balance | Reuse a deposit-claim graphic showing pay, transfer and withdraw as alternative uses of the same balance. |
 | 9 — What happens when you repay? | Principal repayment, simplified case | Reuse the master balance-sheet template and animate the matching principal/deposit entries reducing. Keep interest excluded as specified in the script. |
 
-This is a planning map, not a claim that any of these visuals have been created or acquired.
+This is a planning map, not a claim that all planned visuals have been created or acquired.
 
 ## 5. Resource and production constraints
 
@@ -97,19 +100,46 @@ This is a planning map, not a claim that any of these visuals have been created 
 
 ## 6. Asset register
 
-No production visual assets have yet been confirmed as acquired or imported in the current ChatCut project.
+Asset status reflects actual creation/review, not merely a planned identifier. The approved Canva master is editable and exists independently of the ChatCut timeline; it has not yet been imported into ChatCut.
 
-| Asset ID | Planned asset | Class | Intended uses | Status |
+| Asset ID | Planned asset | Class | Intended uses | Status / record |
 |---|---|---|---|---|
 | LIFE-PUB-001-V01 | Commercial bank exterior clip | Footage | Scene 1; possible later contextual reuse | Required; not sourced |
 | LIFE-PUB-001-V02 | Customer using a generic banking app/device | Footage | Scene 1; possible later contextual reuse | Required; not sourced |
-| LIFE-PUB-001-V03 | Bank-and-borrower balance-sheet master graphic | Explanatory graphic | Scenes 2, 3, 5 and adapted Scene 9 | Next design task; not created |
+| LIFE-PUB-001-V03 | Bank-and-borrower balance-sheet master graphic | Explanatory graphic | Scenes 2, 3, 5 and adapted Scene 9 | **Approved master created 2026-12-17; editable Canva design.** [Open design](https://www.canva.com/d/6dEYCCG_lm7FIZR). Design ID: `DAHd8V_eFWY`. One 16:9 page, 1920 × 1080. |
 | LIFE-PUB-001-V04 | Deposit-claim / pay-transfer-withdraw graphic | Explanatory graphic | Scene 8 | Planned; not created |
 | LIFE-PUB-001-V05 | Principal-repayment state of balance-sheet graphic | Explanatory graphic | Scene 9 | Planned adaptation of V03; not created |
 | LIFE-PUB-001-V06 | Business / worker / household activity footage | Footage | Scene 4 | Required; not sourced |
 | LIFE-PUB-001-V07 | Reusable title and restrained background treatment | Text/background | Scene titles and transitions | Planned; not created |
 
-Asset IDs are planning identifiers, not proof that files exist.
+### V03 content and approval record
+
+The approved master shows the hypothetical common commercial-bank loan as two side-by-side balance sheets:
+
+- **Bank assets:** Loan receivable — borrower owes the bank — +$100.
+- **Bank liabilities:** Customer deposit — bank owes the customer — +$100.
+- **Borrower assets:** Bank deposit — money in the account — +$100.
+- **Borrower liabilities:** Loan payable — borrower owes the bank — +$100.
+
+The two matching relationships are explicitly labelled and connected:
+- Bank loan receivable ↔ borrower loan payable.
+- Bank customer deposit liability ↔ borrower bank deposit asset.
+
+The graphic uses separate editable text and shape elements, a restrained off-white/navy palette with muted teal asset labels and amber liability labels, and the footer: “Illustrative accounting entries — not a claim about a particular bank or country.”
+
+The user reviewed the initial design, requested larger and clearer matching-relationship labels, reviewed the revised preview and explicitly approved it. The Canva editing transaction was committed on 2026-12-17. The design has not yet been exported, imported into ChatCut, animated or used in a final timeline.
+
+### V03 factual and visual controls
+
+- Keep the four accounting entries distinct and correctly classified.
+- The four +$100 figures represent corresponding entries on two balance sheets, not four separate payments.
+- The loan receivable and loan payable are the same underlying loan viewed from opposite sides.
+- The bank's deposit liability and borrower's deposit asset are the same deposit viewed from opposite sides.
+- Keep the example hypothetical and specific to a common commercial-bank loan.
+- Do not imply unlimited lending, central-bank reserve creation, or creation of physical resources.
+- Preserve the explanatory footer when adapting the master unless a later approved version has a better equivalent.
+
+Asset IDs are planning identifiers until an actual asset exists; V03 is now an actual approved master. Rights status remains a separate field for assets where external content or licensed material is involved.
 
 ## 7. Quality and editorial controls
 
@@ -128,19 +158,19 @@ Asset IDs are planning identifiers, not proof that files exist.
 ## 8. Next actions and resumption order
 
 1. Recover the exact Scene 6–7 narration/script content and identify the actual original audio files; confirm the recording status of Scenes 8–9.
-2. Design the master bank-and-borrower balance-sheet graphic as a reusable template. Verify every label and entry against the script and source audit before animating it.
-3. Build the remaining reusable explanatory graphics from the same visual system.
+2. Export or otherwise obtain a suitable portable version of approved V03; preserve the editable Canva source and verify export quality before importing it into the video project.
+3. Build the remaining reusable explanatory graphics from the same visual system, beginning with V04 only when Scene 8's narration and need are reconciled.
 4. Inventory available footage/resources and source only the minimum rights-cleared real-world footage needed.
 5. Inspect the current ChatCut Desktop project, media bin, timeline and Codex connection before importing or editing.
 6. Assemble the scenes against the actual narration durations, then caption, review and export.
 
-**Immediate next task:** Design the master bank-and-borrower balance-sheet graphic. No image search, footage acquisition, generation, import or timeline assembly is authorized by this checkpoint alone.
+**Immediate next task:** Preserve/export the approved V03 master in a portable format and verify its suitability for the documentary workflow. Do not start sourcing footage or assembling the timeline until the narration/media reconciliation and asset needs are checked.
 
 ## 9. Change log
 
-- **2026-12-15:** Established a documentary-wide visual-asset economy strategy; recorded Scene 1's four-shot plan; mapped reusable footage and explanatory graphics across the known nine-scene script; identified the missing visible Scene 6–7 script content as a reconciliation task; selected the master balance-sheet graphic as the next design task. No assets were created, acquired, imported or placed on the timeline.
-
+- **2026-12-15:** Established a documentary-wide visual-asset economy strategy; recorded Scene 1's four-shot plan; mapped reusable footage and explanatory graphics across the known nine-scene script; identified the missing visible Scene 6–7 script content as a reconciliation task; selected the master balance-sheet graphic as the next design task. No assets had yet been created, acquired, imported or placed on the timeline.
+- **2026-12-17:** Created the editable 16:9 Canva master balance-sheet graphic V03; reviewed it against the accounting specification; enlarged and repositioned the two matching-relationship labels; obtained explicit user approval and committed the Canva editing transaction. Recorded the design link, ID, contents, factual controls and next export/verification step. The graphic is not yet imported into ChatCut.
 
 ## 10. Reusable visual-asset production system
 
-The project-wide, provider-neutral workflow is documented in [Reusable Visual-Asset Production System](../REUSABLE-VISUAL-ASSET-PRODUCTION-SYSTEM.md). It defines capabilities and quality gates rather than mandating particular applications or providers. Canva, DaVinci Resolve, ChatCut, image generators and storage services remain replaceable options; evaluate tools when a concrete task requires them. Preserve portable source files, exports, provenance and rights records. For this production, the next step is to specify the content and layout of V03 before choosing an authoring method. No asset has yet been created or approved under the new system.
+The project-wide, provider-neutral workflow is documented in [Reusable Visual-Asset Production System](../REUSABLE-VISUAL-ASSET-PRODUCTION-SYSTEM.md). It defines capabilities and quality gates rather than mandating particular applications or providers. Canva, DaVinci Resolve, ChatCut, image generators and storage services remain replaceable options; evaluate tools when a concrete task requires them. Preserve portable source files, exports, provenance and rights records.
