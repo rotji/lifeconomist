@@ -1047,3 +1047,13 @@ Updated:
 - `GLOBAL-FINANCIAL-ASSETS-AND-LIABILITIES-ACCOUNTING-FOUNDATIONS.md` — future extension on physical currency, deposits, vault cash, reserves, and cash versus account-credit lending.
 
 No change to the active documentary script or production status.
+
+
+## 2026-12-17 — Parked future exploration: global networks, systems, and ecosystems
+
+- **Origin:** The user extended the financial-claims discussion into a broader question: whether the global economy contains multiple networks (financial, trade, production, energy, information, human, logistics, environmental and others), and how these networks connect and influence one another.
+- **Conceptual distinction established:** A **network** maps nodes and relationships; a **system** examines interacting components, processes, rules, constraints and feedback; an **ecosystem** examines the wider, evolving community of actors, institutions, resources, infrastructure and conditions. These are overlapping analytical lenses, not mutually exclusive object categories.
+- **Artifact created:** [Global Networks, Systems, and Ecosystems — Future Exploration Framework](GLOBAL-NETWORKS-SYSTEMS-AND-ECOSYSTEMS-EXPLORATION.md). It preserves the definitions, provisional candidate network domains, connection types, cross-network transmission questions, mapping dimensions, evidence safeguards, possible methods, relationships to existing Lifeconomist work, and a flexible future resumption sequence.
+- **Integration:** The framework is a cross-cutting lens that reuses existing Workstreams A–E and existing financial-system, accounting, product-life, price/value/cost/distribution and monetary-power records. It does not create a new workstream or duplicate the financial claims investigation.
+- **Priority boundary:** This exploration is explicitly parked. The active documentary, *When a Bank Makes a Loan, Where Does the Money Come From?*, remains the production priority. No global network inventory, dataset, causal analysis, technical implementation or new production task was started. Resume this exploration only when the user explicitly chooses to do so, after checking the documentary checkpoint.
+- **Status:** Conceptual framework documented; candidate taxonomy is provisional. No empirical cross-network relationship has been validated.
