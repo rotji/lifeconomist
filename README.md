@@ -114,3 +114,8 @@ Durable project records and checkpoints are established. On each return, consult
 
 Lifeconomist has a flexible, cross-cutting publishing capability for communicating selected research and supporting the development of a trusted knowledge brand and future applications. It is **not a sixth workstream**, a mandatory stage of every investigation, or a reason to rush research. The governing strategy, optional production methods, tool roles, evidence standards, and research-to-publication workflow are documented in [Publishing and Production Capability](publishing/README.md). The initial path is faceless narrated documentaries with diagrams and useful cinematic/illustrative visuals, YouTube first, with selective adaptation for X/Twitter, LinkedIn, TikTok, and Instagram Reels. Timing, length, format, and distribution remain flexible; no first-video topic or publication schedule is committed. GitHub remains the canonical project record, and substantive research claims must retain source provenance and the project's evidence standards.
 
+
+
+## Reusable Visual-Asset Production System
+
+The [Reusable Visual-Asset Production System](publishing/REUSABLE-VISUAL-ASSET-PRODUCTION-SYSTEM.md) defines a provider-neutral, capability-based workflow for turning approved scripts into reusable, rights-tracked visual assets. It does not mandate Canva, DaVinci Resolve, ChatCut or any other provider; tools remain replaceable choices. The first pilot is the master bank-and-borrower balance-sheet graphic for the active documentary.
