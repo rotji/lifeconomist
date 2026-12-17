@@ -139,3 +139,8 @@ Asset IDs are planning identifiers, not proof that files exist.
 ## 9. Change log
 
 - **2026-12-15:** Established a documentary-wide visual-asset economy strategy; recorded Scene 1's four-shot plan; mapped reusable footage and explanatory graphics across the known nine-scene script; identified the missing visible Scene 6–7 script content as a reconciliation task; selected the master balance-sheet graphic as the next design task. No assets were created, acquired, imported or placed on the timeline.
+
+
+## 10. Reusable visual-asset production system
+
+The project-wide, provider-neutral workflow is documented in [Reusable Visual-Asset Production System](../REUSABLE-VISUAL-ASSET-PRODUCTION-SYSTEM.md). It defines capabilities and quality gates rather than mandating particular applications or providers. Canva, DaVinci Resolve, ChatCut, image generators and storage services remain replaceable options; evaluate tools when a concrete task requires them. Preserve portable source files, exports, provenance and rights records. For this production, the next step is to specify the content and layout of V03 before choosing an authoring method. No asset has yet been created or approved under the new system.
