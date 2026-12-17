@@ -110,7 +110,17 @@ Use descriptive filenames and stable IDs. Do not put large media files in GitHub
 
 ## 5. Library structure
 
-A portable starting structure (adapt to the chosen storage and editor; not a requirement to use a particular application):
+The locally implemented asset-library structure currently includes:
+
+```text
+Lifeconomist/
+  assets/
+    master-graphics/
+```
+
+This is the implemented local folder for master graphics and does not represent the entire proposed asset-library architecture.
+
+A broader portable proposed starting structure (adapt to the chosen storage and editor; not a requirement to use a particular application) is:
 
 ```text
 Lifeconomist/
@@ -190,17 +200,19 @@ Prefer open, common and portable formats where practical (for example SVG/PDF/PN
 
 ## 10. Pilot application: LIFE-PUB-001
 
-The first pilot will use the current documentary's master bank-and-borrower balance-sheet graphic (asset LIFE-PUB-001-V03).
+The first pilot produced the documentary's master bank-and-borrower balance-sheet graphic (asset LIFE-PUB-001-V03).
 
-Proposed sequence:
-1. Confirm the current script wording and source-audit boundaries for the hypothetical $100 loan.
-2. Define the accounting content and visual states before choosing an authoring tool.
-3. Create an editable master diagram showing the bank and borrower separately.
-4. Review labels, entries and matching relationships for accuracy.
-5. Export a clean static version first; create animation or scene variants only where narration requires them.
-6. Reuse the master in Scenes 2, 3 and 5; create a controlled principal-repayment adaptation for Scene 9.
-7. Register source, export, version, rights/origin and approval status.
-8. Test import into the existing video-editing environment only after the graphic is approved.
+The accounting specification was developed and the graphic was created in Canva as an editable design. The design was revised to improve the clarity and visibility of the connector labels. V03 was explicitly approved on December 17, 2026. The editable Canva original remains retained through the design reference: https://www.canva.com/d/pXj7qmAoH3jd12i
+
+The approved master was exported as a PNG at 1920 × 1080 pixels (16:9) with the local filename `LIFE-PUB-001-V03-bank-borrower-balance-sheet.png` under `assets/master-graphics/`. The independent backup of the PNG was verified against the original by matching SHA256 hashes.
+
+Intended uses remain:
+1. Reuse the master in Scenes 2, 3 and 5.
+2. Create a controlled principal-repayment adaptation for Scene 9 where narration requires it.
+3. Register source, export, version, rights/origin and approval status.
+4. Import and test the approved graphic in the existing video-editing environment.
+
+Importing and testing the graphic in the video editor remain pending.
 
 The diagram must preserve:
 - Bank: loan receivable asset +$100; deposit liability +$100.
@@ -214,12 +226,26 @@ No specific design application, image generator, video editor, storage provider 
 
 ## 11. Current state and next action
 
-**Established:** provider-neutral production architecture, reusable asset principles, workflow stages, quality/rights gates, suggested library structure, lifecycle statuses, automation policy and pilot sequence.
+**Completed:**
+- Provider-neutral visual asset production system documented.
+- Local `assets/master-graphics/` folder created.
+- First master graphic created.
+- LIFE-PUB-001-V03 approved.
+- Editable Canva original retained.
+- PNG export saved locally at `assets/master-graphics/LIFE-PUB-001-V03-bank-borrower-balance-sheet.png`.
+- Independent backup of the PNG verified.
 
-**Not yet done:** no new asset has been created or acquired under this system; no folder structure or automation has been implemented; no tool comparison has been completed for the first diagram; no visual has been approved or imported.
+**Not yet completed:**
+- Importing the graphic into ChatCut.
+- Testing its appearance and readability inside the video editor.
+- Testing its actual use in the documentary timeline.
+- Reconciling the recording status of Scenes 6–7 and Scenes 8–9.
 
-**Next action:** create the content specification and visual layout for LIFE-PUB-001-V03 before selecting the most suitable available authoring method. Preserve the existing production checkpoint's separate task to reconcile missing Scene 6–7 narration and Scenes 8–9 recording status; do not invent content or let that unresolved item alter the accounting graphic.
+GitHub currently holds the documentation and references, not the PNG itself. The PNG is not claimed to be synchronized or backed up to GitHub.
+
+**Next action:** import and test LIFE-PUB-001-V03 in ChatCut, then assess its appearance and readability and its use in the actual documentary timeline. Preserve the separate task to reconcile the recording status of Scenes 6–7 and Scenes 8–9 without inventing missing narration or marking outstanding work as completed.
 
 ## 12. Change history
 
+- **2026-12-17:** Completed the first visual asset pilot for LIFE-PUB-001. Created the editable Canva master graphic, revised and approved V03 for connector-label clarity and visibility, and exported the 1920 × 1080 PNG `LIFE-PUB-001-V03-bank-borrower-balance-sheet.png` to the local `assets/master-graphics/` folder. Created an independent local backup of the PNG and verified it against the original using matching SHA256 hashes. Confirmed that import and testing in the video editor remain pending.
 - **2026-12-17:** Documented a provider-neutral, reusable visual-asset production system at the user's request. Explicitly avoided permanent selection of Canva, DaVinci Resolve, ChatCut or any other provider. Established a capability-based tool selection policy and selected the bank-and-borrower balance-sheet graphic as the pilot asset specification task.
