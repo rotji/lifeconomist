@@ -1,0 +1,159 @@
+# Episode 02 Research Brief — What Does a Borrower Actually Sign?
+
+**Working title:** What Does a Borrower Actually Sign? Loan Agreements, Promissory Notes, and Bank Lending  
+**Status:** Future research brief only — not approved for scripting or production.  
+**Series relationship:** Follow-up to Episode 01, *When a Bank Makes a Loan, Where Does the Money Come From?*  
+**Trigger:** A supplied video argues that banks do not really lend money, but instead purchase a security issued by the borrower, usually described as a promissory note, and then record the bank's obligation as a customer deposit.
+
+## 1. Central question
+
+When an ordinary commercial bank grants a loan, what legal instrument or contractual rights does the borrower create, what does the bank acquire, and how should the transaction be described legally and in accounting terms?
+
+The investigation must determine whether the speaker's promissory-note and security argument describes:
+- ordinary bank lending generally;
+- a particular type of loan or negotiable instrument;
+- a specific jurisdiction or contractual structure; or
+- a mistaken interpretation of the documents.
+
+Do not assume the answer in advance.
+
+## 2. Claims from the supplied video to test
+
+1. Banks do not lend money; they purchase securities.
+2. By signing a loan contract and offer letter, the borrower issues a promissory note.
+3. The promissory note is a security that the bank purchases.
+4. The bank records the amount owed to the borrower as a customer deposit.
+5. The bank's public description of the transaction is materially different from its legal substance.
+6. Describing the transaction as a transfer of money into the borrower's account is legally or technically incorrect.
+7. This presentation may breach financial-services rules against misleading customers.
+
+Each statement is a separate proposition. Evidence supporting one does not automatically prove the others.
+
+## 3. Essential distinctions
+
+The research must keep these concepts separate:
+
+- **Loan agreement:** A contract establishing the parties' rights and obligations. Determine the actual terms and legal effect rather than relying on its label.
+- **Promissory note:** A written promise to pay that may qualify as a negotiable instrument if the applicable legal requirements are met. Not every loan agreement or repayment promise is automatically a promissory note.
+- **Security:** A legal category whose meaning depends on the applicable statute and context. Do not assume every debt, contract, or promissory note is a regulated investment security.
+- **Assignment, purchase, and lending:** These are not interchangeable legal descriptions. Determine whether the bank acquires a debt claim by advancing credit, purchases an existing instrument, takes an assignment, or uses another legal structure.
+- **Deposit liability:** The bank's obligation to the account holder. Its recognition as a liability does not, by itself, establish that the bank purchased a security.
+- **Accounting recognition:** Determine how the bank recognises the loan asset and deposit liability under the applicable accounting framework. Accounting presentation does not alone settle the legal characterization of the contract.
+- **Customer communication:** Whether a description is misleading depends on the full statement, context, applicable law, customer type, and relevant regulatory rules.
+
+## 4. Research questions and evidence required
+
+### A. What does a real borrower sign?
+
+Obtain and examine publicly available examples of ordinary bank loan documentation, preferably official sample terms or actual published forms. Identify:
+- the offer and acceptance;
+- the bank's obligation to advance or make credit available;
+- the borrower's repayment obligation;
+- interest, fees, default and security provisions;
+- any express promissory note or negotiable instrument;
+- whether the instrument is separate from the loan agreement.
+
+Do not use an invented contract as evidence. If real documents cannot be obtained, mark the document-level question unresolved.
+
+### B. Does the borrower issue a promissory note?
+
+Check the relevant legal definition and formal requirements. Determine whether the specific document contains an unconditional promise to pay a sum certain, is payable as required by the relevant law, and satisfies other applicable formalities.
+
+Distinguish:
+- a contractual promise to repay a loan;
+- a promissory note as a negotiable instrument;
+- a security under financial-markets legislation; and
+- collateral or a charge securing repayment.
+
+Do not collapse these into one category.
+
+### C. Does the bank purchase the note?
+
+Identify the actual legal transaction. Look for evidence of a sale or purchase, consideration, transfer or endorsement, ownership of the instrument, and the bank's rights after the transaction.
+
+Test alternative explanations, including that the bank makes a loan and obtains a contractual repayment claim, without purchasing a separate security. Explain which interpretation is supported by the documents and law.
+
+### D. What does the accounting show?
+
+Compare the legal documents with the accounting treatment:
+- recognition and measurement of the bank's loan asset;
+- recognition of the customer's deposit liability when the account is credited;
+- the borrower's deposit asset and corresponding debt;
+- treatment of any separate note, security, collateral, or fee where applicable.
+
+Do not infer a legal purchase merely from the existence of a loan asset and deposit liability.
+
+### E. Is the customer being misled?
+
+The UK FCA reference in the supplied video requires a UK-specific inquiry. Identify the exact rule and its scope, the regulated firm and activity to which it applies, and the standard for misleading statements or communications.
+
+A technical difference between a lay explanation and a legal description is not automatically evidence of misconduct. Assess the whole customer communication and whether any material information is omitted or misstated.
+
+## 5. Jurisdiction plan
+
+The supplied speaker invokes the UK FCA. Begin by identifying the jurisdiction and legal framework of the video, if possible. A UK conclusion must not be presented as a universal rule.
+
+A later comparative section may examine Nigeria if useful to the intended audience. That requires separate Nigerian primary sources, including relevant legislation, Central Bank of Nigeria materials, applicable financial-services regulation, and Nigerian bank documentation. Do not transfer UK legal conclusions to Nigeria.
+
+For every legal proposition, record:
+- jurisdiction;
+- instrument and provision;
+- version or effective date;
+- official source;
+- exact passage;
+- interpretation and limitations.
+
+## 6. Preliminary source map — to retrieve and verify
+
+These are starting points, not proof of the speaker's claims:
+
+- UK **Bills of Exchange Act 1882** — statutory framework for bills and promissory notes. Check the current official legislation text and the exact definition/formal requirements.
+  - https://www.legislation.gov.uk/ukpga/Vict/45-46/61/contents
+- UK **Financial Services and Markets Act 2000** — relevant statutory framework for regulated activities and specified investments. Identify the exact provisions and relevant secondary rules; do not assume a promissory note is a regulated security in every context.
+  - https://www.legislation.gov.uk/ukpga/2000/8/contents
+- UK Financial Conduct Authority Handbook and official consumer/firm communications rules — retrieve the precise rule cited or implied by the speaker. Do not paraphrase a general duty as a specific breach.
+  - https://www.handbook.fca.org.uk/
+- IFRS 9 — financial-instrument recognition and measurement, where applicable. Obtain authoritative standard text or official explanatory material and distinguish accounting from legal classification.
+  - https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/
+- Bank of England, **Money creation in the modern economy** (2014) — background on the accounting mechanics of bank lending and deposit creation, not a substitute for legal analysis.
+  - https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy
+
+Before using any source in a script, verify the current text, relevant jurisdiction, exact provision or passage, and whether it actually supports the claim.
+
+## 7. Possible episode structure — provisional only
+
+1. **The challenge:** A speaker says banks do not lend; they purchase promissory notes.
+2. **What borrowers sign:** Examine the actual contract and distinguish a repayment promise from a negotiable instrument.
+3. **What the bank acquires:** Trace the legal rights created by the transaction.
+4. **What the balance sheet records:** Relate the legal structure to the loan asset and deposit liability without treating accounting labels as legal proof.
+5. **What counts as a security:** Explain the jurisdiction-specific legal definition and why labels matter.
+6. **Are customers misled?** Examine the actual regulatory standard and the evidence required to establish a breach.
+7. **Conclusion:** State what is established, what varies by contract and jurisdiction, and what remains unresolved.
+
+This structure should change if the research shows that the central claim is too narrow, already well answered, or not suitable for a standalone video.
+
+## 8. Editorial guardrails
+
+- Do not begin with the conclusion that banks never lend.
+- Do not claim that every borrower issues a promissory note.
+- Do not claim that every promissory note is a security.
+- Do not describe ordinary bank deposits as fictitious merely because a loan creates them.
+- Do not allege fraud, deception, or regulatory breach without evidence meeting the relevant legal standard.
+- Do not conflate the bank's initial creation of a deposit with later payment settlement.
+- Use real contract wording only where lawfully available and appropriately contextualised; remove personal and confidential information.
+- Explain technical legal terms in plain language after defining them.
+- Present the strongest credible alternative interpretation, not only the speaker's argument.
+
+## 9. Research completion gate
+
+Do not approve a script until the investigation can answer:
+
+- What exact legal instrument did the example borrower sign?
+- Does it meet the statutory definition of a promissory note?
+- Is it a security under the relevant law, and for what purpose?
+- What does the bank acquire and how is that acquisition legally effected?
+- How do the documents relate to the bank's loan asset and deposit liability?
+- What exact customer-communication rule is relevant, and what evidence would establish a breach?
+- Which conclusions are specific to the UK, and what separate evidence is needed for Nigeria or another jurisdiction?
+
+**Current conclusion:** The supplied video raises a legitimate legal-document question, but its broad claims are unverified. Preserve the question for future investigation; do not treat the speaker's account as established fact.
