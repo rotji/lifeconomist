@@ -27,8 +27,9 @@ The first Lifeconomist documentary has progressed from the planning state record
 | Destination | Status | Evidence / qualification |
 |---|---|---|
 | TikTok | Listed under Posts; privacy Everyone | TikTok Studio displayed one post and zero drafts. Initial metrics were zero. Public playback and final cover appearance still need a direct check. |
-| YouTube | Not confirmed | Earlier YouTube Studio setup was discussed, but no confirmed publication state or URL is available here. |
-| X / LinkedIn / Instagram Reels | Not confirmed / not recorded | No publication is claimed. |
+| YouTube | Uploaded (user-confirmed) | User confirms the video has also been uploaded to YouTube. The public URL and playback have not yet been recorded in this file. |
+| LinkedIn | Uploaded (user-confirmed) | User confirms the video has also been uploaded to LinkedIn. The post URL and playback have not yet been recorded in this file. |
+| X / Instagram Reels | Not confirmed / not recorded | No publication is claimed. |
 
 ### Production completion versus remaining work
 The first video production and TikTok upload are complete. This does not mean every distribution task is complete. Remaining work is limited to verifying the live TikTok post and its cover, confirming whether the YouTube version was published, and recording any later platform links or corrections. Do not reopen the completed edit merely to pursue minor cosmetic changes unless a real viewing problem is found.
@@ -203,8 +204,8 @@ The project-wide, provider-neutral workflow is documented in [Reusable Visual-As
 
 ## 12. Completion update — 2026-12-27
 
-The documentary has been exported and uploaded to TikTok. This update supersedes the earlier 2026-12-17 planning checkpoint wherever that checkpoint says footage, timeline assembly, export or publication had not started. The earlier entries are retained as historical records of the actual production sequence.
+The documentary has been exported and uploaded to TikTok, YouTube and LinkedIn (the latter two uploads are user-confirmed). This update supersedes the earlier 2026-12-17 planning checkpoint wherever that checkpoint says footage, timeline assembly, export or publication had not started. The earlier entries are retained as historical records of the actual production sequence.
 
-The TikTok Studio Posts list showed the post with privacy set to Everyone. The platform's upload checks reported no issues at the time of upload. The video was not yet independently opened from its public post URL during this documentation update. YouTube publication remains unverified.
+The TikTok Studio Posts list showed the post with privacy set to Everyone. The platform's upload checks reported no issues at the time of upload. The video was not yet independently opened from its public post URL during this documentation update. The user also confirms uploads to YouTube and LinkedIn; their URLs and public playback have not yet been recorded.
 
 The production record should next be updated only when a live TikTok URL/cover verification, confirmed YouTube publication, or a material correction/lesson becomes available.
