@@ -441,3 +441,65 @@ Priority sequence:
 4. Only after obtaining the operative documents, assess whether a promissory note exists, whether it meets the relevant legal definition, and whether any instrument is sold, assigned, endorsed, pledged or otherwise transferred.
 
 This is still research, not a script-ready conclusion.
+
+
+## 13. Follow-up search — standard personal-loan pack still incomplete
+
+**Review date:** 2026-12-27
+
+### A. Access Bank standard Personal Loan — current public page
+
+**Source:** [Access Bank — Personal Loan](https://www.accessbankplc.com/personal/borrowing/personal-loan)
+
+The current page describes a personal-loan product with up to 36 months' tenor and lists the completed application form, employee status/employer confirmation, evidence of employment confirmation, identification, BVN, credit checks and a letter of lien/set-off among requirements. The page links to an application form.
+
+The linked [Personal Loan Application Form](https://www.accessbankplc.com/access/media/Media-PDF-Attachment/Personal-Loan-Application-Form.pdf) is publicly available, but its indexed PDF is approximately four years old. It says the loan is governed by the application form and attached terms and conditions, that the bank will communicate acceptance in writing, and that the applicant accepts the conditions in the facility offer letter when taking up the facility. It includes a bank transfer/assignment clause for the bank's interest and any security.
+
+**Gap:** The current public product page and old application form do not provide a complete, clearly current standard Personal Loan offer letter, full facility agreement/terms, current KFS, or the full set of security documents. The attached terms referenced in the application form must be obtained and dated before we can treat this as a complete pack.
+
+### B. UBA standard Personal Loan — current public process and older application form
+
+**Sources:**
+- [UBA — Personal Loan product page](https://www.ubagroup.com/nigeria/personal-banking/loans-payments/personal-loan/)
+- [UBA — Consumer Loan Application Form (PDF)](https://www.ubagroup.com/nigeria/wp-content/uploads/sites/3/2022/07/Consumer-Loan-Application-Form-reviewed.pdf)
+
+UBA's current product page describes submission of an application and supporting documents, followed after approval by execution of an offer letter detailing loan terms and requirements, with disbursement into the salary account domiciled with UBA. The public form is an application form, not the full offer letter or facility agreement; its URL indicates a July 2022 upload.
+
+**Gap:** No current standard Personal Loan KFS, full offer-letter specimen, complete facility agreement/terms, or any separate promissory-note/security documents were located in the official public material reviewed during this search.
+
+### C. Separate current Access Bank PayDay Loan document — not the standard personal loan
+
+**Source:** [Access Bank — PayDay Loan Terms and Conditions (PDF; May 2026 filename)](https://www.accessbankplc.com/access/media/documents/Payday-Loan-T-C-May-2026-EOS-3.pdf)
+
+This is a more recent official digital-loan terms document, but it covers a 30-day/next-payday PayDay Loan and must not be confused with the standard 36-month Personal Loan or the 12-month Small Ticket Personal Loan. It describes digital application and acceptance, a contractual repayment covenant in the offer letter/loan agreement, salary domiciliation and account-debit support. The reviewed text does not label the borrower obligation a promissory note.
+
+**Use:** It provides a recent additional example of Access Bank digital lending documentation and reinforces the need to compare by product, not simply by bank name. It does not fill the missing standard Personal Loan pack.
+
+### D. Current documentary status
+
+| Target | Current official material located | Complete operative pack? | Next evidence needed |
+|---|---|---|---|
+| Access Bank standard Personal Loan | Current product page + older application form | No | Current KFS, offer letter, full terms/facility agreement, lien/set-off/security forms, any separate note |
+| UBA standard Personal Loan | Current product page + older application form | No | Current KFS, offer letter, full terms/facility agreement, any separate note/security forms |
+| Access Bank STPL digital loan | Current product page + March 2024 KFS + May 2024 T&Cs | Partial, dated | Confirm current version and digital acceptance record; confirm whether separate instruments are used |
+| Access Bank PayDay Loan | May 2026 T&Cs + current public product description | Partial, dated product-specific terms | Current KFS and acceptance/version evidence; do not treat as standard term loan |
+
+**Research conclusion:** The public sources now give us a detailed view of one digital STPL product and a separate current PayDay Loan terms document, but they still do not supply a complete current standard branch-originated Personal Loan pack from Access Bank or UBA. The standard personal-loan comparison remains open.
+
+## 14. Direct document request — prepared scope
+
+The next efficient action is to request blank, current, formally releasable documents from the banks' customer-care or personal-banking teams. The request should be framed as independent educational research, not as a complaint or allegation.
+
+For Access Bank standard Personal Loan and UBA Personal Loan, request:
+1. current Key Facts Statement / pre-contract disclosure;
+2. blank offer letter and acceptance specimen;
+3. full current loan agreement or facility terms and conditions;
+4. all schedules incorporated by reference;
+5. blank lien, set-off, salary-domiciliation, guarantee, collateral or security forms, where applicable;
+6. confirmation whether a separate promissory note, bill of exchange or other negotiable instrument is required;
+7. if any such instrument is used, a blank specimen and an explanation of its purpose and how it is delivered/transferred;
+8. confirmation of the date/version of each document and how the borrower receives and accepts the operative terms.
+
+Ask for documents only in a public, blank or formally releasable form. Do not request customer-specific executed contracts or personal information. Record the date, channel, department and exact response. A bank's failure to respond is not evidence that a particular instrument exists or does not exist.
+
+The next work product should be a document request and comparison record, followed by analysis of whichever complete pack is obtained first. No script approval follows merely from sending a request.
