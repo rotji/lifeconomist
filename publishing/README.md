@@ -1,6 +1,6 @@
 # Lifeconomist Publishing and Production Capability
 
-**Status:** Capability documented; initial production format selected; no publication or production schedule committed.  
+**Status:** Capability documented; first documentary completed and listed on TikTok; YouTube publication not yet confirmed.  
 **Established:** 2026-10-31  
 **Canonical location:** This file is the current home for publishing strategy, production-method options, tool roles, and the research-to-publication workflow.  
 **Project relationship:** A cross-cutting communication and application capability—not a sixth workstream and not a replacement for the research methodology.
@@ -159,10 +159,11 @@ Do not infer content quality from views alone, and do not infer business impact 
 
 ## 11. Current checkpoint
 
-### Active production — Bank Money Creation
+### First production — Bank Money Creation
 
-The first documentary is now in active production planning. Its detailed, authoritative execution checkpoint is [Production Record — Bank Money Creation](productions/bank-money-creation.md). The current visual strategy uses reusable real-world footage, explanatory graphics and text/atmospheric elements; it does not require a unique image for every shot. The next task is to design the reusable bank-and-borrower balance-sheet graphic. No new assets have yet been acquired or created, and no media has been added to the current ChatCut timeline. See the production record for the scene map, asset register, constraints, unresolved Scene 6–7 content and exact resumption order.
+The first documentary, [When a Bank Makes a Loan, Where Does the Money Come From?](productions/bank-money-creation.md), has been produced and exported as an MP4. It is listed in TikTok Studio under Posts with privacy set to **Everyone**. TikTok's upload checks reported no issues at the time. Its public playback and final cover appearance still require a direct live-post check. YouTube publication is not confirmed.
 
+The production record retains the original research, script, visual planning, asset history and the new completion checkpoint. The first documentary is no longer in active production planning. Future work should focus on distribution verification and practical lessons, not reopening completed production without a demonstrated problem.
 
 **Established**
 - Publishing is a flexible, cross-cutting capability of Lifeconomist, not a sixth research workstream.
