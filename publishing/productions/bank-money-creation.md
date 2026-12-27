@@ -3,10 +3,35 @@
 **Production ID:** LIFE-PUB-001  
 **Working title:** When a Bank Makes a Loan, Where Does the Money Come From?  
 **Repository:** [Lifeconomist](https://github.com/rotji/lifeconomist)  
-**Status:** Active production planning; first reusable master graphic created, reviewed and approved; footage and timeline assembly not yet started.  
-**Last updated:** 2026-12-17  
+**Status:** Video production completed; TikTok post is listed with privacy set to Everyone. YouTube publication is not yet confirmed.  
+**Last updated:** 2026-12-27  
 **Production environment:** ChatCut Desktop, with the existing ChatCut–Codex CLI connection retained.  
 **Framework:** [Universal Video Production Framework (UVPF)](https://github.com/rotji/video-production-mastery/blob/main/UNIVERSAL_VIDEO_PRODUCTION_FRAMEWORK_MASTER.md)
+
+## Latest completion checkpoint — 2026-12-27
+
+The first Lifeconomist documentary has progressed from the planning state recorded below to a completed video export and a TikTok post.
+
+### Completed production
+- The documentary was assembled and exported as an MP4 named `HOW BANKS CREATE NEW MONEY.mp4`.
+- TikTok Studio accepted the upload. The upload screen reported 1080p, 47.27 MB and approximately 03:13; the published Posts list displays 03:12. Preserve this small display-duration discrepancy rather than treating either rounded display as a frame-accurate runtime.
+- The TikTok Posts list showed one post, zero drafts, privacy **Everyone**, and initially zero views, likes and comments. The post is listed as published; public playback/accessibility was not independently verified in this record.
+- TikTok's upload checks showed **No issues found** for the music copyright check and content check lite. These are platform check results, not a guarantee against later moderation.
+- The video preview was reviewed in TikTok Studio and the user reported that it played correctly.
+- The TikTok description used the title text **HOW BANKS CREATE NEW MONEY** and the hashtags `#MoneyCreation`, `#BankingExplained`, `#Economics`, `#HowBanksWork` and `#Lifeconomist`.
+- The TikTok cover was adjusted in the editor. A crop/composition issue between the wide thumbnail and the cover preview was encountered; the final cover's appearance should be checked on the live post before treating the cover treatment as a reusable standard.
+- The approved balance-sheet master graphic and the real bank-exterior photograph used in the thumbnail belong to the production asset trail. The bank photograph was sourced from Pexels: [View of a Bank Exterior — Anurag Upadhyay](https://www.pexels.com/photo/view-of-a-bank-exterior-10958528/). The editable Canva thumbnail design is [retained here](https://canva.link/xd90unaxsy3ba48).
+- YouTube upload/publication is **not confirmed** by the available production checkpoint. Do not mark YouTube as published until its actual status and URL are checked.
+
+### Current publication status
+| Destination | Status | Evidence / qualification |
+|---|---|---|
+| TikTok | Listed under Posts; privacy Everyone | TikTok Studio displayed one post and zero drafts. Initial metrics were zero. Public playback and final cover appearance still need a direct check. |
+| YouTube | Not confirmed | Earlier YouTube Studio setup was discussed, but no confirmed publication state or URL is available here. |
+| X / LinkedIn / Instagram Reels | Not confirmed / not recorded | No publication is claimed. |
+
+### Production completion versus remaining work
+The first video production and TikTok upload are complete. This does not mean every distribution task is complete. Remaining work is limited to verifying the live TikTok post and its cover, confirming whether the YouTube version was published, and recording any later platform links or corrections. Do not reopen the completed edit merely to pursue minor cosmetic changes unless a real viewing problem is found.
 
 ## 1. Purpose and audience
 
@@ -174,3 +199,12 @@ Asset IDs are planning identifiers until an actual asset exists; V03 is now an a
 ## 10. Reusable visual-asset production system
 
 The project-wide, provider-neutral workflow is documented in [Reusable Visual-Asset Production System](../REUSABLE-VISUAL-ASSET-PRODUCTION-SYSTEM.md). It defines capabilities and quality gates rather than mandating particular applications or providers. Canva, DaVinci Resolve, ChatCut, image generators and storage services remain replaceable options; evaluate tools when a concrete task requires them. Preserve portable source files, exports, provenance and rights records.
+
+
+## 12. Completion update — 2026-12-27
+
+The documentary has been exported and uploaded to TikTok. This update supersedes the earlier 2026-12-17 planning checkpoint wherever that checkpoint says footage, timeline assembly, export or publication had not started. The earlier entries are retained as historical records of the actual production sequence.
+
+The TikTok Studio Posts list showed the post with privacy set to Everyone. The platform's upload checks reported no issues at the time of upload. The video was not yet independently opened from its public post URL during this documentation update. YouTube publication remains unverified.
+
+The production record should next be updated only when a live TikTok URL/cover verification, confirmed YouTube publication, or a material correction/lesson becomes available.
