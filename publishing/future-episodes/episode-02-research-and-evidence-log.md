@@ -221,3 +221,116 @@ The Act's arrangement of sections places section 128, “Promissory Note,” ins
 - Check whether the 2025 Act's separate provisions on loan capital and marketable securities have any bearing on the supplied video's claim; do not assume that their presence classifies an ordinary individual loan as a security.
 
 This is a material new lead and must be included in the episode's research before scripting.
+
+
+## 9. Nigerian commercial-bank document comparison — first pass (2026-12-27)
+
+This is a first documentary comparison using material publicly hosted by or on the websites of Nigerian commercial banks. These are examples of application-stage forms, product disclosures and process descriptions. **They are not a complete executed loan contract set**, and public availability does not prove that a form is the current version used for every customer. The documents must not be generalized beyond their product and date.
+
+### A. Access Bank — Personal Loan Application Form
+
+**Source:** [Access Bank — Personal Loan Application Form (PDF)](https://www.accessbankplc.com/access/media/Media-PDF-Attachment/Personal-Loan-Application-Form.pdf)
+
+The form contains:
+- A request section recording amount, amount in words, tenor and account details.
+- An employee undertaking to domicile salary and allowances with Access Bank until the borrower's obligations are fully settled.
+- An employer undertaking to domicile salary and terminal benefits and notify the bank of specified employment changes.
+- Declarations stating that the loan is governed by the application form and attached terms and conditions, that acceptance is at the bank's discretion, and that the bank will notify the applicant in writing if accepted.
+- A clause stating that Access Bank may transfer its interest in the facility, together with any security given, to another lender, bank or institution, and may disclose relevant information to that entity.
+
+**What this shows:** The application form itself is contractually significant according to its wording and refers to attached terms; it also contemplates a separate bank acceptance/offer process and possible later transfer of the bank's interest and security.
+
+**What it does not show:** It does not, by itself, establish the full final loan contract, the legal effect of every clause, whether a separate promissory note is executed, or that the bank initially purchases a promissory note/security. A later transfer clause is not evidence that the original transaction is a purchase of a note from the borrower.
+
+**Limitations:** The indexed PDF is several years old. Verify whether it remains current before filming it as a current Access Bank form. The publicly indexed pages reviewed so far do not provide a complete, fully executed facility pack.
+
+### B. UBA — Consumer Loan Application Form and current Personal Loan product page
+
+**Sources:**
+- [UBA — Consumer Loan Application Form (PDF)](https://www.ubagroup.com/nigeria/wp-content/uploads/sites/3/2022/07/Consumer-Loan-Application-Form-reviewed.pdf)
+- [UBA — Personal Loan product page](https://www.ubagroup.com/nigeria/personal-banking/loans-payments/personal-loan/)
+
+The form:
+- Allows the applicant to select Personal Loan, Salary Advance or UBA Revolving Overdraft.
+- Records amount, tenor, purpose and income/employment details.
+- Asks about existing borrowings, collateral and repayment mode.
+- Contains applicant certifications and authorization for enquiries to assess the application.
+
+The current product page says applicants submit a loan application form and supporting documents, receive/execute an offer letter detailing loan terms and requirements after approval, and the loan is disbursed into the salary account domiciled with UBA.
+
+**What this shows:** UBA publicly describes a multi-step process: application and assessment, followed by an accepted offer letter, then disbursement. The application form is not necessarily the final instrument defining the full repayment obligation.
+
+**What it does not show:** The application form and product page do not supply the complete offer letter or full executed loan agreement. They do not establish whether a promissory note is used in every UBA product or whether any note is purchased.
+
+**Limitations:** The PDF URL indicates a July 2022 upload and is not proof of current use. The product page is current as retrieved on 2026-12-27, but product descriptions may change and are not a substitute for the customer's actual contract.
+
+### C. GTCO / Guaranty Trust Bank — GTMortgage Application Form
+
+**Source:** [GTCO — GTMortgage Application Form (PDF)](https://gtbank-plc.files.svdcdn.com/production/download-forms/GTMortgage-Application-Form.pdf)
+
+The application form identifies the product as GTMortgage/GTMortgage Plus and states that if the application succeeds, the loan will be subject to the terms and conditions in an Offer Letter and Term Loan Agreement to be executed by the applicant. It also includes a declaration accepting account terms presented with the form.
+
+**What this shows:** At least this mortgage application distinguishes the application from the later Offer Letter and Term Loan Agreement.
+
+**What it does not show:** The form does not reveal the full Offer Letter or Term Loan Agreement, any separate promissory note, or the legal structure of any mortgage/security instrument. It cannot establish the process for all GTCO/GTBank lending products.
+
+**Limitations:** The public PDF does not make its effective date clear in the extracted material. Confirm its currentness and obtain the associated terms and facility agreement before treating it as a current example.
+
+### D. Sterling Bank — public payroll and SME lending process descriptions
+
+**Source:** [Sterling Bank — Loan products and FAQs](https://sterling.ng/loan/)
+
+The current public page describes a payroll lending sequence in which the bank receives and evaluates pre-approval documents, approves the request, issues an offer letter, the customer executes the offer and agreement, legal evaluation occurs where applicable, and the credit-disbursement unit books and disburses funds to the customer's Sterling account.
+
+For an SME facility, the page lists pre-disbursement documents including the customer's application letter, executed offer letter, credit facility agreement and booking memo.
+
+**What this shows:** Sterling's public description distinguishes the application, offer, agreement and internal booking/disbursement stages. It also explicitly describes disbursement to the customer's bank account in the payroll process.
+
+**What it does not show:** A process description is not the actual contract. It does not establish the exact legal obligations in a signed agreement, whether a separate promissory note is used, or whether a particular facility includes an assignment or purchase.
+
+**Limitations:** The page contains multiple product sections and product terms. Preserve the exact product context when extracting or filming any part of it.
+
+### E. Access Bank — MSME Finance Loan public terms
+
+**Source:** [Access Bank — MSME Finance Loan Terms and Conditions](https://cashflow.accessbankplc.com/terms-and-condition)
+
+The publicly indexed terms describe working-capital and asset-finance facilities, state that the tenor commences upon completion of conditions in the offer letter and disbursement into the borrower's account, describe repayment from business cash flows, and state that the facility is subject to the offer letter.
+
+**What this shows:** This particular MSME product is publicly described as a loan facility with offer-letter conditions, repayment obligations and disbursement into the borrower's account.
+
+**What it does not show:** It is not the full signed offer letter or facility agreement and does not establish that every Access Bank SME product follows identical terms. The page could not be fully parsed during this review; obtain a downloadable or otherwise inspectable version before relying on detailed clauses in a script.
+
+### F. First-pass comparison table
+
+| Institution / product | Public material reviewed | What it appears to be | Separate offer/agreement referenced? | Promissory note found in this material? |
+|---|---|---|---|---|
+| Access Bank personal loan | Application form | Application plus declarations/undertakings and attached terms | Bank acceptance in writing; attached terms | Not identified in reviewed pages |
+| UBA consumer/personal loan | Application form + current product page | Application and assessment, then offer acceptance and account disbursement | Yes, offer letter described | Not identified in reviewed material |
+| GTCO mortgage | Application form | Application for mortgage facility | Yes, Offer Letter and Term Loan Agreement | Not identified in reviewed form |
+| Sterling payroll lending | Current product/process page | Application, approval, offer/agreement execution, booking and account disbursement | Yes, offer and agreement | Not identified in reviewed process page |
+| Access Bank MSME finance | Public product terms | Working-capital/asset-finance facility under offer-letter terms | Yes, offer letter referenced | Not identified in indexed terms |
+
+**Interpretation at this stage:** The documents reviewed so far repeatedly distinguish an application from an offer/acceptance and/or a credit facility agreement, and some public product descriptions explicitly state that disbursement is made into the borrower's account. None of these particular documents, as reviewed in this first pass, demonstrates that the bank purchases a promissory note issued by the borrower.
+
+**Critical qualification:** “Not identified in the material reviewed” is not the same as “does not exist.” We have not yet obtained complete executed loan packs, and the reviewed documents cover selected products only. A separate promissory note could be used in another product, as collateral, or in a specific transaction. The research must obtain the actual operative documents before reaching a general conclusion.
+
+## 10. What the first comparison tells us to obtain next
+
+The next documentary request should target complete, blank, current document packs for a small number of representative facilities:
+1. A standard unsecured salary/personal term loan.
+2. An SME working-capital term loan or overdraft.
+3. A secured loan or mortgage where collateral/security documents are involved.
+
+For each product, request or locate:
+- application form;
+- offer letter and acceptance;
+- master terms and conditions;
+- credit facility/term loan agreement;
+- promissory note, if separately required;
+- guarantee, debenture, mortgage, charge, lien or other security documents, if applicable;
+- repayment schedule and Key Facts Statement;
+- any assignment/transfer wording and the bank's explanation of what it transfers.
+
+Ask banks for **blank specimen documents or publicly releasable templates**, not private customer contracts. If a real customer supplies a contract, obtain informed permission and redact all personal, financial and identifying details before any internal review or public use.
+
+The most useful next step is to obtain the complete document pack for one product from one bank, then trace each document's legal role before comparing another bank. Do not assume that the application form is the contract or that the offer letter is the only operative document.
