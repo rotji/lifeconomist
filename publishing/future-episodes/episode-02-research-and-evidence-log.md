@@ -203,3 +203,21 @@ After the Nigeria research is sufficiently grounded, add a separate UK compariso
 **No final conclusion about the supplied video's central claim has been reached.** Initial Nigerian sources show that CBN has prescribed repayment wording in bank offer letters/loan agreements, that consumer-protection rules address disclosure and misleading documents, and that publicly available lender forms vary — with at least one microfinance-bank form expressly containing a promissory-note section. These are leads for deeper analysis, not proof that ordinary bank lending is a purchase of securities or that every borrower issues a promissory note.
 
 **Next research action:** verify the current authoritative text and amendment status of Nigeria's Bills of Exchange Act, then obtain and compare authentic, preferably blank, loan documents from a wider range of Nigerian commercial banks and credit products.
+
+
+### F. Important 2025/2026 tax-law distinction discovered after the first log entry
+
+**Primary source:** [Nigeria Tax Act 2025 — Official Gazette copy hosted by the National Assembly](https://www.nass.gov.ng/documents/download/11249)
+
+The Act's arrangement of sections places section 128, “Promissory Note,” inside **Chapter Five — Taxation of Dutiable Instruments**, Part II — Chargeable Instruments. Section 128(1) says, **for the purposes of Chapter Five**, “promissory note” includes any document or writing (except a bank note) containing a promise to pay any sum of money. Section 128(2) also addresses promises payable from a particular fund or on a condition/contingency. The Act states a commencement date of **1 January 2026**.
+
+**Why this matters:** As of this research date, the Nigeria Tax Act 2025 is a current, important source for the tax/stamp-duty treatment of instruments. But the express limitation “for the purposes of Chapter Five” matters. This broad tax definition must not automatically be substituted for the Bills of Exchange Act's definition of a promissory note as a negotiable instrument, nor used to conclude that every loan agreement is a negotiable instrument, a security, or something a bank purchases. These are different legal questions and may use different statutory definitions for different purposes.
+
+**Research action required:**
+- Read the full Nigeria Tax Act provisions on chargeable instruments, loan capital and marketable securities (including sections 123–138 and relevant schedules/exemptions) in context.
+- Verify commencement, amendments, implementation guidance and any relevant regulations/current administrative practice.
+- Compare the Tax Act definition with the Bills of Exchange Act sections 85–91 and determine the precise legal purpose of each definition.
+- Do not use the phrase “the law says every loan agreement is a promissory note” unless a competent legal analysis establishes that proposition in the relevant context.
+- Check whether the 2025 Act's separate provisions on loan capital and marketable securities have any bearing on the supplied video's claim; do not assume that their presence classifies an ordinary individual loan as a security.
+
+This is a material new lead and must be included in the episode's research before scripting.
