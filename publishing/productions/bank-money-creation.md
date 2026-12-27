@@ -206,6 +206,18 @@ The project-wide, provider-neutral workflow is documented in [Reusable Visual-As
 
 The documentary has been exported and uploaded to TikTok, YouTube and LinkedIn (the latter two uploads are user-confirmed). This update supersedes the earlier 2026-12-17 planning checkpoint wherever that checkpoint says footage, timeline assembly, export or publication had not started. The earlier entries are retained as historical records of the actual production sequence.
 
-The TikTok Studio Posts list showed the post with privacy set to Everyone. The platform's upload checks reported no issues at the time of upload. The video was not yet independently opened from its public post URL during this documentation update. The user also confirms uploads to YouTube and LinkedIn; their URLs and public playback have not yet been recorded.
+The TikTok Studio Posts list showed the post with privacy set to Everyone. The platform's upload checks reported no issues at the time of upload. The user confirms uploads to YouTube and LinkedIn as well. Direct publication URLs for all three platforms are now recorded below. Their public accessibility, playback, current visibility and engagement metrics have not been independently checked in this repository update.
 
-The production record should next be updated only when a live TikTok URL/cover verification, confirmed YouTube publication, or a material correction/lesson becomes available.
+### Confirmed publication links — supplied by the user
+
+The user supplied the following direct post URLs on 2026-12-27. These are the canonical distribution links recorded for this production:
+
+| Platform | Published video |
+|---|---|
+| YouTube | https://www.youtube.com/watch?v=ADvQrd-IzIc |
+| LinkedIn | https://www.linkedin.com/feed/update/urn:li:activity:7542677873455722496/ |
+| TikTok | https://www.tiktok.com/@rotji_john/video/7723797814869806337 |
+
+The user confirms uploading the video to all three platforms. The links are recorded as supplied; their public accessibility, playback, current visibility and engagement metrics have not been independently checked in this repository update.
+
+The production record should next be updated when live-post checks, platform metrics, or material production lessons become available.
