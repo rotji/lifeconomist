@@ -8,7 +8,7 @@
 
 | Episode | Working title | Status | Central question |
 |---|---|---|---|
-| 02 | [What Does a Borrower Actually Sign?](episode-02-what-does-a-borrower-sign.md) | Research brief | Does ordinary bank lending involve the bank purchasing a promissory note or security, as claimed in the supplied video? |
+| 02 | [What Does a Borrower Actually Sign?](episode-02-what-does-a-borrower-sign.md) · [Nigeria-first research log](episode-02-research-and-evidence-log.md) | Active research — Nigeria first | What legal obligation does a Nigerian borrower create, what does the lender acquire, and does the transaction involve a purchased promissory note/security? |
 | 03 | [If Banks Create Deposits, Why Do They Need Reserves?](episode-03-bank-deposits-reserves-and-settlement.md) | Research brief | How do deposits, central-bank reserves, and interbank payment settlement relate? |
 
 ## Relationship to the active production
@@ -27,12 +27,13 @@ Do not expand Episode 01 to absorb these investigations. Cross-reference them on
 - Treat statements in the supplied video as claims to investigate, not established facts.
 - Separate legal classification, contractual substance, accounting recognition, and the economic function of bank deposits. They are related but are not interchangeable.
 - Identify the jurisdiction and date for every legal or regulatory claim. The speaker's reference to the UK Financial Conduct Authority does not establish that UK rules apply in Nigeria or elsewhere.
-- Prefer primary legislation, regulator materials, court decisions where relevant, official accounting standards, central-bank publications, and original research.
+- Prefer primary legislation, regulator materials, court decisions where relevant, official accounting standards, central-bank publications, original research, and authentic lender documents.
+- Plan for evidence-led visuals where they materially support understanding: show original source documents and relevant passages, real-world context, and genuine expert voices when accessible. Verify provenance, context, privacy, copyright, licences and consent. Do not use generic footage as proof or imply that an expert endorses a claim.
 - Record exact source passages and explain what each source does and does not establish.
 - Do not use terms such as "fake," "fictitious," "fraud," or "money out of nothing" as conclusions unless the evidence and context justify them.
-- Do not write scripts or commission visuals until the core claims, counterarguments, and unresolved questions have been researched.
+- Do not write scripts or commission visuals until the core claims, counterarguments, and unresolved questions have been researched. A preliminary visual-evidence plan may be documented during research, but assets should not be commissioned as though conclusions are settled.
 - Reassess whether each topic deserves a video, a written explainer, a combined episode, or no publication.
 
 ## Active priority
 
-Continue Episode 01 production. These briefs are parked for future research and do not create a new immediate task.
+Episode 01 production is complete and published to YouTube, LinkedIn and TikTok (links and verification qualifiers are in its production record). Episode 02 is now the active research task, beginning with Nigeria. Do not begin scripting or production until the legal sources, actual documents, counterarguments and evidence plan meet the research gates in its brief and research log. Episode 03 remains a parked research brief.
