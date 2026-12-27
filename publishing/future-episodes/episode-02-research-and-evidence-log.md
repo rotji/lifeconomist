@@ -334,3 +334,110 @@ For each product, request or locate:
 Ask banks for **blank specimen documents or publicly releasable templates**, not private customer contracts. If a real customer supplies a contract, obtain informed permission and redact all personal, financial and identifying details before any internal review or public use.
 
 The most useful next step is to obtain the complete document pack for one product from one bank, then trace each document's legal role before comparing another bank. Do not assume that the application form is the contract or that the offer letter is the only operative document.
+
+
+## 11. First detailed personal-loan document pack — Access Bank Small Ticket Personal Loan
+
+**Review date:** 2026-12-27  
+**Institution:** Access Bank Plc, Nigeria  
+**Product:** Small Ticket Personal Loan (STPL), a digital salary-linked personal credit product.  
+**Important scope:** This is a specific small-ticket digital product, not the bank's entire personal-loan range and not a representative specimen of every Nigerian personal loan.
+
+### A. Official product page
+
+**Source:** [Access Bank — Small Ticket Personal Loans](https://www.accessbankplc.com/personal/borrowing/small-ticket-personal-loans)
+
+The bank's product page describes the STPL as an instant digital loan for eligible Access Bank salary-account customers. It says applications are made through digital channels including USSD and QuickBucks; it links to the product Terms & Conditions and a Key Facts Statement. The page describes the product as having no documentation and no collateral requirement, subject to eligibility and product conditions.
+
+**What this shows:** For this product, the bank describes a digital application and offer-acceptance process rather than requiring the customer to visit a branch and sign a paper application form.
+
+**Limitations:** A web product page is a public description, not the full operative agreement. Its details can change. The linked documents have their own disclosure/effective dates and must be treated as dated versions.
+
+### B. Terms and Conditions / offer-letter text
+
+**Source:** [Access Bank — Small Ticket Personal Loan Terms and Conditions (PDF; May 2024 filename)](https://www.accessbankplc.com/access/media/documents/Small-Ticket-Personal-Loan-T-C-May-2024.pdf)
+
+The document begins by stating that, further to the borrower's application, Access Bank has approved a time loan under the stated terms and conditions. It includes:
+- amount to be approved by the bank;
+- purpose described as bridging an immediate cash-flow gap;
+- a 360-day tenor and twelve monthly instalments;
+- interest, management fee, insurance and default-charge provisions;
+- repayment from salary proceeds or account inflows, with debit authorizations;
+- salary domiciliation and insurance as security/support;
+- conditions precedent to drawdown, including completion of a digital application, acceptance of the offer through digital channels, and acceptance of the Terms & Conditions;
+- borrower covenants and a clause stating that by signing the offer letter/loan agreement and drawing on the loan, the borrower covenants to repay as due;
+- events of default, set-off rights, confidentiality/information provisions, governing-law clause and an acknowledgment that the borrower has read and agrees to be bound by the terms.
+
+**Important wording:** The document expressly refers to the offer letter/loan agreement and repayment covenant. In the publicly available text reviewed, it does not label the instrument a promissory note or set out a separate standalone promissory-note form.
+
+**What this shows:** In this product's published documentation, the repayment obligation is expressed as a contractual covenant in the loan terms/offer-letter text. The document describes digital acceptance as a condition to drawdown. The product's terms include an acknowledgment of agreement.
+
+**What it does not prove:** It does not prove that no separate promissory note is ever used for another Access Bank product or a particular borrower. It does not determine every possible legal characterization of the instrument. The PDF's May 2024 filename is a version clue, not independent confirmation that this exact version remains current today.
+
+### C. Key Facts Statement (KFS)
+
+**Source:** [Access Bank — Small Ticket Personal Loan Key Facts Statement (PDF)](https://www.accessbankplc.com/access/media/documents/Small-Ticket-Personal-Loan_Key-Facts-Statement.pdf)
+
+The document expressly states on page 1 that it is **not an offer of credit or a contract**. It records a disclosure date of March 2024 and labels its ₦100,000 example as a sample. It summarizes amount, tenor, interest, APR, fees, repayments, penalties and other product information.
+
+**What this shows:** The KFS is a pre-contract/product disclosure summary, not the contract itself. It should not be confused with the Terms & Conditions/offer-letter text.
+
+**Limitations:** The disclosure date is March 2024; the figures are a dated illustration, not a current quote for any individual borrower. The KFS itself warns that final terms may differ based on personal circumstances or changes in rates/fees.
+
+### D. Assignment clause — important distinction
+
+The Terms & Conditions contain an **ASSIGNMENT** clause stating that the borrower may not assign rights, title, interest or obligations in the facility without the bank's written permission, while the bank may assign in whole or in part its rights, title, interest and obligations under the facility without the borrower's consent.
+
+**Why this matters:** This is evidence that the contract contemplates the bank assigning contractual rights/obligations under the facility. It is not, by itself, evidence that the bank initially purchased a promissory note from the borrower. An assignment of rights under a loan facility, purchase of a negotiable instrument, and original grant of credit are distinct legal questions. We need Nigerian law and any transaction-specific transfer documentation before describing the legal effect.
+
+### E. Preliminary document map for this product
+
+| Document / action | What the available evidence says | Status |
+|---|---|---|
+| Public product description | Digital STPL for eligible salary-account customers; links to KFS and T&Cs | Official product page located |
+| Application | Digital application through bank channels | Described by product page and T&Cs |
+| Key Facts Statement | Summary only; expressly not an offer or contract; March 2024 disclosure date | Official PDF located |
+| Offer / contract terms | T&Cs open by referring to an approved time loan; document calls itself offer-letter/loan-agreement text | Official PDF located; May 2024 filename |
+| Acceptance | T&Cs list acceptance through digital channels and acceptance of the terms as conditions precedent to drawdown | Stated in T&Cs |
+| Separate promissory note | Not identified in the public product materials reviewed | Unknown whether any separate instrument is used outside this published pack |
+| Security/support | Salary domiciliation, credit-life insurance and authorization to sweep related BVN-linked accounts | Stated in T&Cs; product page also says no collateral |
+| Assignment | Bank may assign rights/title/interest/obligations under the facility under the clause | Stated in T&Cs; legal effect needs separate analysis |
+| Disbursement | Product page and T&Cs describe digital lending/disbursement; detailed individual account credit evidence not supplied | Product description only |
+
+**Terminology caution:** The terms' use of “security/support” for salary domiciliation, insurance and account-sweep authorization does not automatically mean that the borrower issued a marketable security or negotiable instrument. In this context, the heading describes repayment support/security arrangements. The legal category of each arrangement must be examined separately.
+
+### F. First product-specific conclusion — limited
+
+For this particular publicly documented Access Bank digital personal-loan product, the available material describes:
+1. a digital application;
+2. an offer/terms process;
+3. acceptance of the offer and Terms & Conditions through digital channels;
+4. a contractual undertaking to repay;
+5. salary domiciliation, insurance and account-debit/sweep support; and
+6. a bank assignment clause.
+
+The publicly available pack reviewed does **not** show a separate promissory note being issued and purchased by the bank. It also does not establish that no separate instrument exists in all cases or products. We therefore record the speaker's broad claim as **not demonstrated by this example**, not disproved for all Nigerian lending.
+
+### G. Follow-up evidence request for Access Bank
+
+The public page links to the KFS and Terms & Conditions, but the reviewed materials do not conclusively establish the current operative version or whether a separate instrument is used in all transactions. A focused request to Access Bank should ask for:
+- confirmation of the current STPL Terms & Conditions version and effective date;
+- confirmation of the precise digital acceptance mechanism and how the accepted version is retained/provided to the customer;
+- confirmation whether any separate promissory note, bill of exchange, security instrument, guarantee, assignment or other instrument is required for this product;
+- a blank specimen of each such document, if applicable;
+- clarification of what the assignment clause transfers (contractual rights, obligations, receivables, or another interest), and whether a separate instrument or notice is used;
+- a blank sample disbursement advice or customer account-credit notification, with all personal information removed.
+
+Do not request or publish a customer's completed loan contract, BVN, account details, signature or personal financial information. Ask for blank, public or formally releasable specimen documents.
+
+## 12. Next investigation step
+
+The first detailed pack gives us a concrete example, but it is a digital small-ticket loan rather than the standard branch-originated personal term loan originally proposed. The next step is to obtain a complete current pack for Access Bank's standard Personal Loan or UBA Personal Loan, preferably directly from the bank or a public official source.
+
+Priority sequence:
+1. Ask Access Bank for the current standard Personal Loan offer letter, facility agreement/terms, Key Facts Statement, and any separate promissory-note/security documents.
+2. In parallel, check whether UBA publishes a current KFS and full standard Personal Loan terms. Its public product page describes an accepted offer letter and disbursement into the salary account, but the full contract pack has not yet been located.
+3. Compare the standard product pack with the Access Bank STPL digital terms already examined.
+4. Only after obtaining the operative documents, assess whether a promissory note exists, whether it meets the relevant legal definition, and whether any instrument is sold, assigned, endorsed, pledged or otherwise transferred.
+
+This is still research, not a script-ready conclusion.
