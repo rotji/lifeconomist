@@ -91,17 +91,17 @@ A technical difference between a lay explanation and a legal description is not 
 
 ## 5. Jurisdiction plan
 
-The supplied speaker invokes the UK FCA. Begin by identifying the jurisdiction and legal framework of the video, if possible. A UK conclusion must not be presented as a universal rule.
-
-A later comparative section may examine Nigeria if useful to the intended audience. That requires separate Nigerian primary sources, including relevant legislation, Central Bank of Nigeria materials, applicable financial-services regulation, and Nigerian bank documentation. Do not transfer UK legal conclusions to Nigeria.
+**Decision (2026-12-27): investigate Nigeria first.** Begin with Nigerian legislation, Central Bank of Nigeria regulations/circulars, and authentic Nigerian lender documents. Only after the Nigerian position is sufficiently grounded should the investigation compare the original UK claim and FCA framework. A later global comparison is optional and must identify jurisdictional differences rather than imply a universal rule.
 
 For every legal proposition, record:
 - jurisdiction;
 - instrument and provision;
 - version or effective date;
-- official source;
+- official or authoritative source;
 - exact passage;
 - interpretation and limitations.
+
+The detailed Nigeria-first source register, preliminary findings, unresolved questions and production-evidence plan are maintained in [Episode 02 — Nigeria-First Research and Evidence Log](episode-02-research-and-evidence-log.md).
 
 ## 6. Preliminary source map — to retrieve and verify
 
@@ -157,3 +157,12 @@ Do not approve a script until the investigation can answer:
 - Which conclusions are specific to the UK, and what separate evidence is needed for Nigeria or another jurisdiction?
 
 **Current conclusion:** The supplied video raises a legitimate legal-document question, but its broad claims are unverified. Preserve the question for future investigation; do not treat the speaker's account as established fact.
+
+
+## 10. Research and production direction update — 2026-12-27
+
+The user has selected a **Nigeria-first** investigation, followed by UK comparison and only then any useful global comparison. The existing research brief remains the core question and claim-testing framework; it is not replaced by the new log.
+
+The companion [Nigeria-First Research and Evidence Log](episode-02-research-and-evidence-log.md) records the initial Nigerian CBN sources, preliminary document examples and their limitations, open questions, evidence-quality labels, and the selected evidence-led visual direction.
+
+The user also wants Episode 02 to go beyond generic narration and stock footage where genuine evidence can be shown. The production direction is therefore to investigate the use of actual CBN documents, statutory text, authentic lender forms, relevant real-world footage, and genuine expert interviews or properly licensed public speaking excerpts. These are options to validate against the claims and rights requirements, not mandatory ingredients. No expert endorsement or source clip is assumed to be available. No script or production is approved yet.
