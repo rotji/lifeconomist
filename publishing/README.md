@@ -161,7 +161,7 @@ Do not infer content quality from views alone, and do not infer business impact 
 
 ### First production — Bank Money Creation
 
-The first documentary, [When a Bank Makes a Loan, Where Does the Money Come From?](productions/bank-money-creation.md), has been produced and exported as an MP4. It is listed in TikTok Studio under Posts with privacy set to **Everyone**. TikTok's upload checks reported no issues at the time. Its public playback and final cover appearance still require a direct live-post check. YouTube publication is not confirmed.
+The first documentary, [When a Bank Makes a Loan, Where Does the Money Come From?](productions/bank-money-creation.md), has been produced and exported as an MP4. It is listed in TikTok Studio under Posts with privacy set to **Everyone**. The user also confirms uploading the video to YouTube and LinkedIn. Public playback, post URLs and final cover appearance still need to be checked and recorded.
 
 The production record retains the original research, script, visual planning, asset history and the new completion checkpoint. The first documentary is no longer in active production planning. Future work should focus on distribution verification and practical lessons, not reopening completed production without a demonstrated problem.
 
