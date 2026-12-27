@@ -1078,3 +1078,14 @@ Created [Reusable Visual-Asset Production System](publishing/REUSABLE-VISUAL-ASS
 ## 2026-12-27 — Distribution confirmation: YouTube and LinkedIn
 
 The user clarified that the completed *How Banks Create New Money* video was also uploaded to **YouTube** and **LinkedIn**, in addition to TikTok. Treat all three uploads as user-confirmed. Their public URLs, visibility and playback have not yet been independently checked or recorded. Update the production record and publishing checkpoint accordingly; do not describe YouTube or LinkedIn as unconfirmed uploads again unless new evidence changes this status.
+
+
+## 2026-12-27 — Record direct publication links for the first documentary
+
+The user supplied the direct URLs for the completed *How Banks Create New Money* video:
+
+- **YouTube:** https://www.youtube.com/watch?v=ADvQrd-IzIc
+- **LinkedIn:** https://www.linkedin.com/feed/update/urn:li:activity:7542677873455722496/
+- **TikTok:** https://www.tiktok.com/@rotji_john/video/7723797814869806337
+
+All three uploads are user-confirmed. These URLs are now preserved in the [Bank Money Creation production record](publishing/productions/bank-money-creation.md) and the [publishing capability checkpoint](publishing/README.md). The links are recorded as supplied; public accessibility, playback, current visibility and metrics have not been independently verified.
