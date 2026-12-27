@@ -1,0 +1,205 @@
+# Episode 02 — Nigeria-First Research and Evidence Log
+
+**Episode:** [What Does a Borrower Actually Sign?](episode-02-what-does-a-borrower-sign.md)  
+**Status:** Active research — Nigeria first. No script or production approved.  
+**Decision date:** 2026-12-27  
+**Working title:** *When You Take a Bank Loan, What Exactly Are You Signing?*  
+**Research sequence:** Nigeria first; then compare the UK claim and test whether any conclusions travel to other jurisdictions. Do not describe a Nigeria finding as a global rule.
+
+## 1. Why this episode exists
+
+Episode 01 explained the accounting mechanism by which a commercial bank can create a deposit when it grants a loan. Episode 02 asks a different question: what legal obligation does a borrower undertake, what rights does the lender acquire, and what do the actual documents say?
+
+The trigger is a supplied video claiming that banks do not really lend money but purchase a security or promissory note issued by the borrower. That is a claim to test, not a conclusion.
+
+**Central research question:** In an ordinary Nigerian bank-credit transaction, what does the borrower actually sign, what does the lender acquire, and does the transaction legally amount to the purchase of a promissory note/security?
+
+## 2. Scope and jurisdiction decision
+
+1. Start with Nigerian law, CBN rules and circulars, and real Nigerian lender documentation.
+2. Distinguish commercial banks from microfinance banks, finance companies, digital lenders, and government credit schemes. Do not treat a document from one type of lender as representative of all.
+3. Examine more than one product type where evidence permits: personal/consumer credit, SME/business facilities, overdrafts, secured/cash-backed lending, and any facility that expressly uses a promissory note.
+4. Only after the Nigerian analysis is grounded, examine the UK claim and its legislation/FCA context.
+5. A later global comparison may identify common concepts and important legal differences. It must not imply that one jurisdiction's definitions or rules apply everywhere.
+
+## 3. Initial Nigerian evidence — preliminary findings, not final conclusions
+
+### A. CBN credit-facility offer-letter circular (26 August 2019)
+
+**Primary source:** [CBN — New Offer Letter Clause for Credit Facilities](https://www.cbn.gov.ng/out/2019/bsd/circular%20on%20new%20clause%20for%20credit%20facilities.pdf)
+
+The circular is addressed to all banks. It says offer letters and loan agreements must include an undertaking by prospective obligors that, by signing the offer/loan agreement and drawing on the loan, they covenant to repay as due. It also describes default reporting and a set-off mechanism involving deposits/financial assets.
+
+**What this establishes at this stage:** CBN prescribed specific repayment and default-related wording for the covered bank credit documentation from the stated effective date.
+
+**What it does not establish:** It does not say that every borrower issues a promissory note; it does not say that a bank purchases a security; it does not prove what every bank's complete contract contains; and it does not settle the legal classification of any separate instrument.
+
+### B. CBN Consumer Protection Regulations (20 December 2019)
+
+**Primary source:** [CBN — Consumer Protection Regulations](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf)
+
+Initial provisions worth examining:
+- Clause 4.1.1: customer documents must be clear, legible and simple, durable, identify the institution and consumer, state CBN regulation, and not be misleading or deceptive.
+- Clause 4.1.2: institutions must have procedures for oral explanations in an understandable language in specified circumstances.
+- Clause 4.1.6: technical terms in documents are to be clearly explained.
+- Clauses 4.3.1–4.3.6: pre-contract disclosures, Key Facts Statement for consumer loans, time to review a draft contract, and a stated cooling-off period subject to the regulation's terms.
+- Clause 4.4.3: minimum information in credit contracts includes key features/risks, tenor, interest/fees/charges and calculation, APR, interest variation notices, and complaint escalation information.
+
+**Research caution:** Verify the current status, scope, amendments, implementation and applicability of each clause before relying on it in a script. Do not turn the existence of a general disclosure rule into an allegation that a particular bank breached it.
+
+### C. CBN consumer education material
+
+**Official page:** [CBN — Consumer Education / Bank Customers' Bill of Rights and Duties](https://www.cbn.gov.ng/Supervision/cpdconedu.html)
+
+The CBN describes a customer's right to be informed and says information should be complete, relevant and truthful, and contractual terms and charges should be explained before an agreement is made.
+
+**Use:** Useful as an accessible official statement of the regulator's consumer-education position. For legal conclusions, prefer the underlying regulation and applicable law.
+
+### D. Nigerian Bills of Exchange Act — promissory note provisions
+
+**Starting text:** [PLAC — Bills of Exchange Act, Laws of Nigeria compendium](https://www.lawsofnigeria.placng.org/print.php?sn=50)
+
+The reproduced text includes:
+- Section 85: definition and formal elements of a promissory note, including an unconditional written promise, signature, sum certain, and payment on demand or at a fixed/determinable future time.
+- Section 86: delivery to the payee or bearer is necessary; the note is incomplete until delivery.
+- Section 90: the maker engages to pay according to the note's tenor.
+
+**Important source limitation:** PLAC's own FAQ explains that its 2004 Laws of Nigeria compilation reflects laws as at 31 December 2002 and has not been revised as a complete compilation since then. Therefore this is a useful starting text, not sufficient proof by itself of the Act's current consolidated status or absence of later amendments. Locate and verify the authoritative current legal text and amendment history before using it as a final legal authority.
+
+**Critical interpretive question:** A loan agreement containing a repayment covenant is not automatically a promissory note. The actual words, conditions, parties, signature, payee, delivery, and applicable legal requirements must be tested against the statutory definition.
+
+### E. Publicly accessible lender documents located
+
+1. [Union Bank cash-backed facility application and offer/acceptance form (PDF)](https://unionbankng.unionbankng.p.azurewebsites.net/wp-content/uploads/2020/11/CASH-BACKED-APPLICATION-FORM-FD-_-TBILLS.pdf)
+   - The form identifies Union Bank of Nigeria Plc as lender and describes a cash-backed facility, offer acceptance, repayment covenant, lien and set-off terms.
+   - It is a particular cash-backed product form, not evidence of all Union Bank loans or all Nigerian bank lending.
+   - Confirm that the form is genuinely issued by the bank, its date/currentness, and whether it remains in use before presenting it as current.
+2. [Daylight Microfinance Bank loan request form (PDF)](https://www.daylightmfb.com/images/Loan_request_letter.pdf)
+   - The published form contains a section explicitly headed “PROMISSORY NOTE” and a written promise to repay.
+   - This is a microfinance-bank example, not a universal commercial-bank example. Verify its provenance, date/currentness and legal effect. A document's heading alone does not complete the legal analysis.
+3. A NIRSAL Microfinance Bank programme offer/loan agreement page was also located, but the example contains an individual's personal information. Do not reproduce or publish personal customer details. Prefer a blank official template or redacted public document.
+
+**Preliminary observation:** Real Nigerian lender documentation is not necessarily uniform. At least one publicly available form expressly labels a section “Promissory Note”; another bank form structures the offer around a loan facility, acceptance, repayment covenant, lien and set-off. These examples justify product-by-product investigation. They do not establish a general rule about all borrowers or prove a purchase of a security.
+
+## 4. Questions that remain open
+
+### The borrower's instrument
+- What document(s) does a borrower sign for a normal personal loan, salary loan, SME facility, overdraft, and secured/cash-backed loan?
+- Is the repayment promise in the loan agreement itself, in a separate promissory note, or in another instrument?
+- Does the document satisfy every applicable legal requirement for a promissory note?
+- Is it delivered to the lender, and who is the payee/holder?
+- Does the borrower also sign a guarantee, debenture, charge, mortgage, lien, direct-debit mandate, cheque, or other repayment/security document? These are not interchangeable.
+
+### What the lender acquires
+- Does the lender acquire a contractual right to repayment by making/advancing the loan?
+- Is a separate note or instrument sold, assigned, endorsed, delivered, pledged, or otherwise transferred?
+- Is there evidence of a purchase, consideration, transfer of ownership, and the rights that follow?
+- Does any separate instrument qualify as a “security” under the relevant Nigerian law for the particular purpose being claimed?
+- Do not infer a purchase merely because a bank records a loan receivable.
+
+### Accounting and money creation
+- How do the actual legal documents relate to the bank's loan asset and deposit liability?
+- When is the facility drawn down, and is the customer's account credited, another bank paid, a cheque issued, or a third party paid?
+- What accounting standards and CBN prudential requirements govern recognition and measurement?
+- Keep legal characterization, accounting recognition, deposit creation and payment settlement distinct.
+
+### Customer communication and regulatory compliance
+- What does the bank tell the customer before signing and at disbursement?
+- What does the Key Facts Statement say?
+- Are technical terms explained and material terms disclosed?
+- What exactly would have to be shown to establish a misleading statement or regulatory breach?
+- Do not allege fraud, deception or breach based only on a difference between a simplified explanation and a legal document.
+
+## 5. Evidence and source-quality register
+
+Use these labels for each material point:
+- **Verified primary source:** original legislation, regulator circular/rule, court judgment, official accounting standard, or original lender document whose provenance is confirmed.
+- **Verified secondary source:** credible legal/accounting analysis that accurately identifies its primary authorities.
+- **Document example — limited scope:** real public lender form, but product, date, institution type or currentness limits generalization.
+- **Unverified lead:** source or claim found but not checked against its original authority.
+- **Interpretation:** reasoned reading of evidence, with assumptions and competing readings stated.
+- **Unknown:** evidence not yet obtained.
+
+For every legal source, record jurisdiction, exact provision, date/version/effective date, source authority, scope, exact passage, and limitations. Preserve archived copies or stable links where permitted. Do not copy confidential customer files into the repository.
+
+## 6. Episode 2 visual and evidence direction
+
+**Production direction selected for investigation:** an evidence-led documentary, not merely narration over generic stock footage. The video should show real source material and real-world context when those visuals materially help the viewer assess or understand a claim.
+
+This is a direction to plan for, not a requirement to include every visual type. Evidence quality and explanatory value take priority over visual quantity.
+
+### A. Primary-source documents on screen
+Potential visuals:
+- Actual CBN circular with the relevant clause highlighted.
+- Relevant pages of the CBN Consumer Protection Regulations, with clause number and date visible.
+- The actual published loan offer/acceptance form or loan agreement, showing only relevant clauses.
+- The relevant statutory definition of a promissory note, once the current authoritative text is verified.
+- A Key Facts Statement or official lender product disclosure, if an authentic public example is obtained.
+
+Show the institution, document title, date, clause/page and source URL in a readable source label. Use a crop or callout to guide attention, but preserve enough surrounding text to avoid changing the meaning. Never present a sample form as the user's own contract or as universal documentation.
+
+### B. Real people and expert voices
+The user identified a gap in Episode 01: no real interviews or people speaking directly to the subject. For Episode 02, investigate whether a genuine expert voice would materially strengthen the explanation.
+
+Potential contributors:
+- Nigerian banking/legal practitioner familiar with lending documentation and negotiable instruments.
+- Banking/compliance professional able to explain the lender's documentation and process.
+- Academic or researcher in banking law, financial regulation or accounting.
+- Consumer-protection or borrower-rights expert who can explain disclosure and customer understanding.
+
+Possible formats:
+- A short original interview recorded for Lifeconomist.
+- A properly licensed excerpt from a public lecture, regulator hearing, parliamentary proceeding, conference or interview.
+- An official regulator's own explanatory video or recorded public statement.
+- A brief, accurately attributed quotation read by the narrator, if no usable speaking footage exists.
+
+Do not invent a professional endorsement, fabricate an interview, use an unrelated person as if they support the claim, or make an expert appear to say words they did not say. Preserve context and identify the speaker, role, event/source and date. Obtain consent or confirm applicable reuse rights before recording or publishing interview material.
+
+### C. Real-world context footage and images
+Potential visuals, only where relevant:
+- Actual Nigerian bank exterior/interior footage where filming is permitted.
+- A borrower reviewing and signing a document (clearly labelled as a staged illustration if reenacted).
+- A real loan application/offer form, redacted sample, account-credit notification, or repayment schedule.
+- A bank staff/customer interaction filmed with consent and without exposing private information.
+- Official CBN or lender website pages being navigated on screen.
+
+Use real footage as context, not as proof of a legal proposition. Label reenactments and illustrative scenes. Do not expose names, account numbers, BVNs, addresses, signatures, loan balances or other private customer information.
+
+### D. Explain the mechanism with original graphics
+Use diagrams for legal relationships and accounting mechanics that cannot be understood from a static document alone:
+- borrower, lender, contract and repayment obligation;
+- separate loan agreement, promissory note, collateral/security and assignment where the evidence shows they exist;
+- what rights move, if any, and to whom;
+- simplified bank/borrower balance-sheet entries, clearly distinguished from legal conclusions.
+
+Graphics must follow the verified documents and law. Do not draw a “bank purchases a promissory note” sequence unless the evidence establishes that transaction for the example being shown.
+
+### E. Rights, accuracy and trust controls
+- Prefer original interviews, official source material, public-domain material, or footage with clear reuse licences/permission.
+- Do not assume that a clip is free to copy because it is on YouTube, television, a regulator website or social media. Short excerpts may still raise copyright questions; evaluate the applicable law and obtain permission/licensing where needed.
+- Keep a source/rights log for every clip, still, document image, quotation and music track: origin, creator/institution, URL, date accessed, licence/permission, attribution wording, permitted edits and any restrictions.
+- Preserve the context of quotations and source footage. Do not use a clip to imply endorsement.
+- Blur or redact personal/confidential information; use only documents whose public use is lawful and appropriate.
+- Never use generated or staged visuals as if they were authentic documentary evidence.
+- Use on-screen source labels and a source list in the video description or companion notes. A citation is a trail for viewers, not a substitute for checking the source.
+
+## 7. Research-to-production gates
+
+Do not draft a final narration or storyboard until:
+1. The Nigerian legal text and current status of the key legislation are verified.
+2. The applicable CBN rules/circulars and their current scope are checked.
+3. Representative loan documents from more than one Nigerian institution/product type are obtained and compared.
+4. The difference between a loan agreement, promissory note, security/collateral instrument and assignment is accurately explained.
+5. The claim that a bank “purchases” a note/security is tested against the actual transaction documents and legal rights.
+6. Accounting treatment is checked against authoritative accounting/banking sources.
+7. A counterargument and the limits of the evidence are recorded.
+8. A visual evidence plan identifies which real documents, people, footage and original diagrams genuinely support each intended claim.
+9. Any proposed interview or reused clip has a credible source, accurate attribution and a rights/consent plan.
+
+After the Nigeria research is sufficiently grounded, add a separate UK comparison section. Only then decide whether a broader global comparison adds value.
+
+## 8. Current working conclusion
+
+**No final conclusion about the supplied video's central claim has been reached.** Initial Nigerian sources show that CBN has prescribed repayment wording in bank offer letters/loan agreements, that consumer-protection rules address disclosure and misleading documents, and that publicly available lender forms vary — with at least one microfinance-bank form expressly containing a promissory-note section. These are leads for deeper analysis, not proof that ordinary bank lending is a purchase of securities or that every borrower issues a promissory note.
+
+**Next research action:** verify the current authoritative text and amendment status of Nigeria's Bills of Exchange Act, then obtain and compare authentic, preferably blank, loan documents from a wider range of Nigerian commercial banks and credit products.
