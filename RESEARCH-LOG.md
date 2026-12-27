@@ -1062,3 +1062,14 @@ No change to the active documentary script or production status.
 ## 2026-12-17 — Document provider-neutral visual-asset production system
 
 Created [Reusable Visual-Asset Production System](publishing/REUSABLE-VISUAL-ASSET-PRODUCTION-SYSTEM.md) for Lifeconomist documentaries. The system defines a capability-based, provider-neutral workflow from script analysis through visual planning, reuse, batch creation, review, rights/provenance, library registration, assembly and QA. No permanent selection of Canva, DaVinci Resolve, ChatCut, a particular image generator, storage provider or automation platform is made. Tools are provisional and evaluated against quality, editability, portability, cost, rights, hardware, reliability and lock-in risk. The first pilot is the content specification and reusable master design for LIFE-PUB-001-V03 (bank-and-borrower balance-sheet graphic). No visual asset or automation has yet been created under this system.
+
+
+## 2026-12-27 — First Lifeconomist documentary completed and TikTok upload recorded
+
+- **Production:** Completed the first Lifeconomist documentary, *When a Bank Makes a Loan, Where Does the Money Come From?* (working title; exported file: `HOW BANKS CREATE NEW MONEY.mp4`).
+- **Repository review:** Inspected the existing publishing capability, production record, reusable visual-asset system, test production plan and future-episode register. The production record still described planning-only status and an unstarted timeline; that was a stale checkpoint from 2026-12-17.
+- **Completed outcome:** The video was exported and uploaded through TikTok Studio. The Posts list showed one post, zero drafts, privacy **Everyone**, and initially zero views, likes and comments. The upload screen reported 1080p and 47.27 MB; the duration display differed slightly between upload and Posts list (approximately 03:13 versus 03:12), so exact runtime is not asserted here.
+- **Platform checks:** TikTok's music copyright check and content check lite both displayed **No issues found** at upload. These checks do not guarantee that later moderation will not occur. The video preview played correctly in the Studio review.
+- **Distribution boundary:** TikTok is recorded as listed under Posts, but the public post URL and live playback were not independently verified during this update. YouTube and other secondary-platform publication are not confirmed.
+- **Documentation changes:** Updated [the Bank Money Creation production record](publishing/productions/bank-money-creation.md) and [the publishing capability checkpoint](publishing/README.md). Earlier production and asset checkpoints remain historical records.
+- **Next useful action:** Verify the live TikTok post and cover, then confirm whether the YouTube version was published. Record links and material production lessons when verified; do not reopen the edit for minor cosmetic changes without a demonstrated viewing problem.
