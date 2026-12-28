@@ -691,3 +691,67 @@ The team decided not to wait for Access Bank or UBA replies before continuing in
 **Current next action:** verify the current authoritative text and amendment status of the Nigerian Bills of Exchange Act, including the promissory-note requirements and any relevant cases. Then recheck the exact CBN Consumer Protection Regulations provisions and current status, examine the full relevant Nigeria Tax Act provisions and schedules, and test the Union Bank and Daylight MFB documents against the applicable legal requirements. Keep the lender-type and product limitations visible.
 
 **Standing workflow rule confirmed by the user:** before moving to the next research stage, document meaningful findings, source corrections, decisions, unknowns and next actions in this repository. GitHub is the canonical continuity record. No interviews at this stage; no script or production until the research gates are met.
+
+
+## 2026-12-28 — Nigerian Bills of Exchange Act: statutory text and case-law checkpoint
+
+### 1. Statutory text located and its limits
+
+**Primary text located:** [PLAC — Bills of Exchange Act, Cap. B8, Laws of the Federation of Nigeria 2004](https://lawsofnigeria.placng.org/view2.php?sn=50). The Act is described as the 1917 enactment (No. 38), with an amendment reference to **1964 No. 20** appearing in the interpretation provision and in other amended provisions. The 2004 LFN compilation is the best consolidated text located in this pass, but it is not a newly updated official consolidation.
+
+**Compilation limitation:** PLAC explains that LFN 2004 contains federal statutes revised as at **31 December 2002** and has not itself been revised/updated since. Therefore, this source verifies the text included in that compilation, not conclusively the absence of any post-2002 amendment or repeal. No later amendment or repeal specifically affecting this Act was identified in this search, but that is a limited search result, not a definitive legislative-history certificate. A Gazette/official legislative-history check remains open before describing the Act's status as conclusively current.
+
+Relevant statutory provisions in the PLAC text:
+
+- **Section 2 (interpretation):** defines delivery as transfer of possession, actual or constructive; holder as the payee or endorsee in possession, or bearer; and issue as the first delivery of a complete instrument to a person taking it as holder. The text carries the amendment marker [1964 No. 20.].
+- **Section 85(1):** a promissory note is an unconditional written promise, made by one person to another, signed by the maker, engaging to pay on demand or at a fixed/determinable future time a sum certain in money to, to the order of, a specified person or to bearer.
+- **Section 85(2):** a note made payable to the maker's own order is not a note under the section unless and until the maker endorses it.
+- **Section 85(3):** a note is not invalid merely because it also contains a pledge of collateral security with authority to sell/dispose of it. This shows that collateral and a note can coexist; it does not make every collateral agreement a note.
+- **Section 86:** a promissory note is inchoate and incomplete until delivery to the payee or bearer.
+- **Section 90:** the maker, by making the note, engages to pay according to its tenor.
+- **Section 91:** applies relevant Part II bill provisions to promissory notes with necessary modifications.
+- **Sections 31–32 (bills):** the Act describes negotiation through transfer that makes the transferee the holder; an order instrument generally requires endorsement completed by delivery. These provisions are relevant through section 91's application to notes, subject to the statutory modifications.
+
+**Working legal test — not a substitute for advice on a particular instrument:** when a lender calls a document a “promissory note”, examine the actual instrument for (i) a written promise rather than merely an acknowledgement or a covenant embedded in a broader contract, (ii) an unconditional obligation to pay money, (iii) a sum certain, (iv) payment on demand or at a fixed/determinable future time, (v) an identifiable payee/order/bearer, (vi) maker signature, and (vii) delivery to the payee/bearer. Then separately examine whether it is transferable/negotiable and whether a later transfer actually occurred. Do not infer transfer or purchase from the fact that a lender holds a signed loan agreement.
+
+### 2. Case-law leads and what they actually establish
+
+**A. Beloxxi & Company Ltd & Anor v South Trust Bank & Ors [2014] NGCA 27 (Court of Appeal, 27 February 2014)**  
+Source: [Judgment text/PDF hosted by SheriaHub](https://sheriahub.com/cases/ng/caselaw/beloxxi-company-limited-anor-v-south-trust-bank-ors-l-894-of-2012-2014-ngca-27-27-february-2014.pdf).
+
+- The judgment records a commercial loan to a Nigerian company, with a separate promissory note and letter agreement in the loan documentation. The note was made in favour of South Trust Bank; a US government export-credit guarantee supported the facility.
+- After default, the guarantor paid the lender and was subrogated; the judgment records that the loan and documents were assigned in the restructuring/repayment sequence. The dispute included whether the note was a separate obligation and whether the guarantor could recover.
+- The Court of Appeal upheld the decision enforcing the borrower's obligations under the signed note and related documents, including the effect of the guarantee/subrogation arrangement.
+- **Relevance:** This is a concrete Nigerian litigation example in which a promissory note existed alongside a loan agreement, and the loan/document rights later moved through an assignment/subrogation structure. It supports the need to distinguish the underlying loan, a separate note, a guarantee, subrogation and assignment.
+- **Limitations:** This was a particular cross-border/export-finance corporate facility, not an ordinary Nigerian retail personal loan. The judgment does **not** establish that all banks require promissory notes, that a bank routinely purchases a note from a borrower, or that the original loan advance is legally a purchase of the note. The later assignment of loan rights/documents is a distinct event from the borrower's execution/delivery of the note at origination. Do not generalise this case to ordinary consumer lending.
+
+**B. F.S.B. International Bank Ltd v Imano Nigeria Ltd & Anor (Supreme Court, 6 July 2000; SC 25/1995)**  
+Source: [Judgment text hosted by LawCare Nigeria](https://lawcarenigeria.com/f-s-b-international-bank-ltd-vs-imano-nigeria-ltd-anor-2/).
+
+- The dispute involved a customer borrowing from a commercial bank to buy fishing vessels, issuing multiple promissory notes to the seller, and the bank signing/confirming the customer's signatures on those notes. The seller claimed the bank had thereby become liable as guarantor/endorser.
+- The Supreme Court allowed the appeal and set aside the summary judgment, holding that the bank had raised a real defence requiring a proper hearing. The Court stressed that the disputed capacity in which the bank signed (confirmation/identification versus guarantee/endorsement) could not properly be resolved without evidence.
+- **Relevance:** The case demonstrates that a bank may be involved in a loan transaction where the borrower issues notes to a third-party seller, and that the legal effect of a bank's signature depends on the actual wording, capacity and evidence. It also cautions against assuming that a bank's signature or involvement automatically means endorsement, transfer or guarantee.
+- **Limitations:** The Supreme Court decision was procedural: it allowed the bank to defend the action. It should not be cited as a final ruling that the bank was or was not a guarantor, nor as proof of a general bank practice or bank purchase of borrower notes.
+
+**C. Chief Obaseki v African Continental Bank Ltd & Anor (Supreme Court, 17 November 1965; FSC 538/1963)**  
+Source: [Judgment text hosted by LawCare Nigeria](https://lawcarenigeria.com/chief-obaseki-v-african-continental-bank-ltd-anor/).
+
+- The reported point concerns a signature “per procuration” on a bill, promissory note or cheque: it gives notice that the agent's authority is limited, and the principal is bound only if the agent acted within actual authority.
+- **Relevance:** Useful for the signature/authority dimension where a company or agent executes an instrument.
+- **Limitations:** The case concerns agency authority in a mortgage-sale dispute; it is not authority that an ordinary loan agreement is a promissory note.
+
+### 3. Updated interpretation
+
+The Nigerian statutory text and cases make the central question more precise:
+
+1. A repayment covenant in a loan agreement is not automatically a negotiable promissory note. Its exact wording and the statutory requirements must be tested.
+2. A separate promissory note can be part of a loan transaction, as in the specific corporate/export-finance facts of *Beloxxi*.
+3. A note can be held as evidence of a separate payment obligation and can be transferred/assigned or become part of a subrogation arrangement; these are separate legal steps requiring their own documentary basis.
+4. “The bank purchases the borrower's promissory note” is still **not established** by the material reviewed. Neither a loan asset entry, a signed repayment promise, nor an assignment of loan rights after default proves that the bank purchased a negotiable instrument from the borrower at origination.
+5. The cases are fact-specific and do not provide a representative sample of Nigerian consumer-bank practice.
+
+### 4. Remaining statutory verification
+
+Before calling the Bills of Exchange Act's current status fully verified, locate an authoritative post-2002 amendment/repeal history or Gazette confirmation. The current evidence supports describing the Act as **Cap. B8, LFN 2004, based on the 1917 Act and showing an amendment reference to 1964 No. 20, in the LFN compilation revised to 31 December 2002**. Avoid saying “no amendments exist” or “this is conclusively the current text” until that final check is completed.
+
+**Next research action:** apply the section 85/86 checklist to the actual Union Bank cash-backed facility form and Daylight MFB form. Identify whether the latter's “PROMISSORY NOTE” wording satisfies the statutory test and whether delivery/payee/negotiation are evidenced. Then move to the exact CBN 2019 consumer-protection clauses/current status and the Nigeria Tax Act provisions/schedules. Continue without waiting for Access Bank or UBA.
