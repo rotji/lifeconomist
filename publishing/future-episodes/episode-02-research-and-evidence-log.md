@@ -1526,3 +1526,114 @@ Access's separate published FAQ describes Instant Business Loan as a digital MSM
 **Nigeria research decision:** The high-value public-source checks are complete enough to move to a UK comparison, while clearly preserving these unresolved points. The evidence still does not establish the broad claim that ordinary Nigerian bank loans are generally purchases of borrower promissory notes. It does establish that specific transactions can include notes, and that loan assignments, subrogation and instrument endorsement can occur in particular structures. No universal claim should be made.
 
 **Next:** begin UK comparison using primary legislation, FCA materials and actual UK lender documentation, keeping the same distinctions between loan agreement, note, security, receivable assignment and purchase. No interviews, script or production.
+
+
+## 2026-12-28 — UK comparison, Part 1: statutory framework and mainstream personal-loan specimens
+
+### Scope and method
+
+The UK comparison begins only after the Nigeria-first assessment was documented. This first pass reviews the Bills of Exchange Act 1882, Consumer Credit Act 1974, FCA consumer-credit materials, two publicly available UK personal-loan agreement specimens, and Bank of England explanations of bank lending and money creation. This is an initial comparison, not a complete UK legal opinion or a survey of all UK credit products. The statutory regime differs across England and Wales, Scotland and Northern Ireland in some respects; sources below are UK-wide or specify their territorial scope.
+
+### A. Bills of Exchange Act 1882 — promissory note
+
+**Primary source:** [Bills of Exchange Act 1882, legislation.gov.uk](https://www.legislation.gov.uk/ukpga/Vict/45-46/61?view=plain).
+
+The current legislation.gov.uk text gives:
+- **s83(1):** a promissory note is an unconditional written promise by one person to another, signed by the maker, to pay on demand or at a fixed/determinable future time a sum certain in money to, to the order of, a specified person or bearer.
+- **s83(2):** a note payable to the maker's own order is not a note within the section unless/until endorsed by the maker.
+- **s83(3):** a note is not invalid merely because it also contains a pledge of collateral security with authority to sell/dispose of it.
+- **s84:** a note is inchoate/incomplete until delivered to the payee or bearer.
+- **s2:** “holder” includes a payee/indorsee in possession or bearer; “delivery” includes actual or constructive transfer of possession; “issue” is first delivery of a complete bill/note to a person taking as holder.
+
+The UK definition is substantively aligned with the Nigerian LFN 2004 s85–86 text reviewed earlier. Do not assume that this similarity makes all Nigerian and UK laws identical; the amendment histories, court interpretations, tax rules, consumer-credit regimes and enforcement procedures must be analysed separately.
+
+### B. Consumer Credit Act 1974 — regulated consumer credit agreements
+
+**Primary source:** [Consumer Credit Act 1974, Part V, legislation.gov.uk](https://www.legislation.gov.uk/ukpga/1974/39/part/V?view=plain).
+
+Key provisions:
+- **s55:** regulations may require specified information to be disclosed before a regulated agreement is made; non-compliance can affect enforceability, subject to statutory wording.
+- **s55A:** addresses pre-contract explanations.
+- **s55C:** a prospective copy of the agreement must be provided without delay if requested, for agreements within its scope.
+- **s60:** regulations govern form/content of regulated-agreement documents, including making the borrower aware of rights/duties, total charge for credit and statutory protections/remedies.
+- **s61:** a regulated agreement is not properly executed unless the prescribed document includes prescribed terms, is signed in the prescribed manner by debtor and creditor, embodies the agreement terms (apart from implied terms), and is legible. Special additional conditions apply to certain land-secured agreements.
+- **s62–63:** address delivery of copies of unexecuted/executed agreements in the circumstances specified by those sections.
+
+The Act has exclusions and scope limits. In particular, business-purpose borrowing, some land-secured lending and other categories can fall outside parts of the regulated consumer-credit regime. Do not apply consumer-loan protections automatically to corporate or SME borrowing.
+
+### C. FCA consumer-credit rules and guidance
+
+**Sources:** [FCA CONC 4.2 — pre-contract disclosure and adequate explanations](https://handbook.fca.org.uk/handbook/conc4/conc4s2); [FCA — Consumer credit sales and advice](https://www.fca.org.uk/firms/consumer-credit-sales-and-advice).
+
+FCA CONC 4.2.5 requires a firm, before making a regulated credit agreement, to provide an adequate explanation of specified matters so the customer can assess whether the agreement fits their needs and financial situation, and to advise the customer to consider required CCA disclosures. FCA consumer guidance for firms describes the need for clear, non-misleading information, time for customers to consider and ask questions, and creditworthiness/affordability assessment.
+
+These are consumer-credit requirements within their scope, not proof that a particular lender has complied in an individual transaction and not evidence that a promissory note is used.
+
+### D. UK lender specimen 1 — MBNA / Lloyds Bank personal loan (February 2025 sample agreement)
+
+**Source:** [MBNA Fixed Sum Loan Agreement — sample PDF](https://www.mbna.co.uk/assets/pdfs/loans/personal-loans-sample-agreement.pdf).
+
+The document identifies itself as a fixed-sum loan agreement regulated by the Consumer Credit Act 1974 and names Lloyds Bank plc trading as MBNA. It states:
+- The amount of credit, monthly instalments, total amount payable, term, interest rate and APR are to be completed in the agreement.
+- The bank pays the loan into the customer's chosen UK bank account by the end of the next working day after receiving the signed agreement and satisfying identity/residency checks.
+- The borrower repays principal plus interest; interest is charged daily on the outstanding amount.
+- Repayment is by direct debit or another specified method.
+- The borrower has a 14-day right to withdraw after the bank gives the money, subject to repayment of principal plus accrued interest within the stated period.
+- A document text search found no occurrence of “promissory” or “assign”.
+
+**Interpretation:** This public sample describes a conventional fixed-sum loan agreement, repayment covenant and payment to the borrower's chosen account. It does not identify a separate borrower promissory note or a purchase of one. It is a sample, not a completed customer agreement, and cannot establish every MBNA/Lloyds product or transaction.
+
+### E. UK lender specimen 2 — Nationwide personal loan agreement
+
+**Source:** [Nationwide Personal Loan — Fixed Sum Loan Agreement](https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/loans/personal-loans-agreement-tcs.pdf).
+
+The agreement:
+- Identifies itself as a fixed-sum loan agreement regulated by the CCA 1974.
+- States the loan amount, term, APR, interest, total charge and total payable.
+- Requires monthly repayments.
+- Says that after receiving and processing the signed electronic or paper agreement, Nationwide pays the loan into the borrower's chosen account (or applies part to repay an existing loan if instructed).
+- States that interest is charged on the outstanding balance.
+- Permits Nationwide, on 30 days' written notice, to transfer its rights or duties under the agreement to someone else; borrower cannot transfer their own rights/duties.
+- Provides account statements and default/set-off-related terms.
+
+A text search of this specimen found no occurrence of “promissory”. The agreement is a copy/specimen (version 1042 v1) and its page does not certify that every live customer contract uses identical terms.
+
+**Interpretation:** The transfer clause is a contractual right to transfer agreement rights/duties, not proof that a transfer occurred, that the receivable was sold for value, or that the borrower issued a negotiable note. It is a useful example of the distinction between assignment/transfer of loan-contract rights and purchase/negotiation of a promissory note.
+
+### F. Bank of England — bank lending and deposit creation
+
+**Sources:** [Bank of England explainer: How is money created?](https://www.bankofengland.co.uk/explainers/how-is-money-created); [Quarterly Bulletin 2014 Q1: Money creation in the modern economy](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy).
+
+The Bank of England explains that most money in the UK economy is bank deposits and that commercial banks create deposits when they make loans. When a bank credits a borrower's account with a loan, a matching deposit is created; repayment reduces the loan and deposit money. The Bank also explains that banks face capital, profitability, regulation and settlement constraints; this is not unlimited money creation.
+
+This is directly relevant to Episode 2's accounting question, but it does not by itself settle the legal form of every loan contract. The money-creation mechanism and the legal instrument/document signed by the borrower are related but distinct questions.
+
+### G. Preliminary UK evidence matrix
+
+| Evidence | What it establishes | What it does not establish |
+|---|---|---|
+| Bills of Exchange Act 1882 ss83–84 | Legal test and delivery requirement for a promissory note | That a normal loan agreement is a note |
+| CCA 1974 ss55–63 | Form, disclosure, signing and copy requirements for regulated agreements within scope | That all commercial/corporate credit is covered |
+| FCA CONC 4.2.5 | Adequate pre-contract explanation requirements for regulated credit | That a lender used a promissory note |
+| MBNA February 2025 sample | Conventional fixed-sum loan agreement, payment to customer account, repayment plus interest | All lender products; actual execution; purchase of a note |
+| Nationwide specimen | Loan agreement, borrower repayments, disbursement to chosen account and contractual transfer clause | Actual assignment/sale; negotiable-note issue |
+| Bank of England | Bank loans create matching deposits in the ordinary deposit-taking banking mechanism | Legal characterization of each loan document |
+
+### H. Preliminary comparison with Nigeria
+
+1. The statutory promissory-note test in UK Bills of Exchange Act s83 is materially similar to Nigeria's Bills of Exchange Act s85 text in the LFN 2004 compendium.
+2. Both systems distinguish a formal promissory note from a broader contractual repayment obligation; actual wording, signature and delivery matter.
+3. The UK public personal-loan specimens reviewed expressly describe fixed-sum loan agreements and payment to a customer account, without a separate promissory note located in the specimen text.
+4. Nationwide's transfer clause illustrates that loan-contract rights/duties can be transferred by contract without the document becoming a promissory note.
+5. UK consumer-credit disclosure/execution rules are a distinct regulatory layer; Nigeria's CBN framework is not interchangeable with the CCA/FCA regime.
+6. No evidence in this first UK pass establishes that ordinary UK personal bank loans are generally purchases of borrower promissory notes. This is a limited finding from two public specimen agreements, not a universal claim.
+
+### I. Next UK research stage
+
+1. Review a UK bank mortgage agreement and at least one overdraft/credit-card facility, because product type changes the contract and legal structure.
+2. Review UK assignment/transfer law and the difference between legal assignment, equitable assignment, securitisation and sale of receivables. Use primary statutory sources and operative product documents.
+3. Review FCA/Bank of England sources on bank balance sheets, lending and securitisation; keep accounting recognition separate from legal transfer.
+4. Seek public UK court cases involving promissory notes in lending and any bank-loan receivable assignment; avoid extrapolating from unrelated negotiable-instrument cases.
+5. Then produce a Nigeria–UK comparison matrix and record what remains unknown before any script decision.
+
+No interviews, script, storyboard, narration or production.
