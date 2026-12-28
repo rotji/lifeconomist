@@ -755,3 +755,68 @@ The Nigerian statutory text and cases make the central question more precise:
 Before calling the Bills of Exchange Act's current status fully verified, locate an authoritative post-2002 amendment/repeal history or Gazette confirmation. The current evidence supports describing the Act as **Cap. B8, LFN 2004, based on the 1917 Act and showing an amendment reference to 1964 No. 20, in the LFN compilation revised to 31 December 2002**. Avoid saying “no amendments exist” or “this is conclusively the current text” until that final check is completed.
 
 **Next research action:** apply the section 85/86 checklist to the actual Union Bank cash-backed facility form and Daylight MFB form. Identify whether the latter's “PROMISSORY NOTE” wording satisfies the statutory test and whether delivery/payee/negotiation are evidenced. Then move to the exact CBN 2019 consumer-protection clauses/current status and the Nigeria Tax Act provisions/schedules. Continue without waiting for Access Bank or UBA.
+
+
+## 2026-12-28 — Testing the Union Bank and Daylight MFB public forms against the Bills of Exchange Act
+
+### A. Union Bank cash-backed facility form — limited product example
+
+**Document:** [Union Bank Cash-Backed Application Form (Fixed Deposit & Treasury Bills Only)](https://unionbankng.unionbankng.p.azurewebsites.net/wp-content/uploads/2020/11/CASH-BACKED-APPLICATION-FORM-FD-_-TBILLS.pdf). Search-indexed text from the bank-hosted PDF was available for the application and offer/acceptance pages.
+
+**What the document says:**
+- The offer page describes Union Bank as lender and the customer as borrower, and expressly calls the product a **loan facility**.
+- The facility type is to be selected as overdraft or time loan; the amount, purpose and tenor are specified.
+- The repayment clause says the facility amount and capitalised interest become due at the end of the stated tenor.
+- The listed security/comfort includes a lien over a fixed-deposit/investment account and a letter of set-off/comfort.
+- Conditions precedent include the borrower's acceptance of the offer and execution of the bank's lien form.
+- The acceptance page asks the borrower to accept the offer terms by signing and returning the offer letter; the memorandum of acceptance records acceptance of the loan facility terms.
+- The application declaration says that, if successful, the applicant agrees to the offer-letter terms to be executed.
+
+**Section 85/86 comparison:**
+- The public pages reviewed are structured as a loan application, offer of a loan facility, repayment term, lien/set-off security and acceptance.
+- No separate document headed “promissory note” was identified in the pages returned from this form.
+- The offer's repayment clause is a contractual repayment term. The material reviewed does not establish a separate unconditional negotiable promise in the form required by section 85, nor does it establish issue/delivery of a separate note under section 86.
+- The lien over the customer's investment is collateral/security for the facility; it is not itself evidence that the borrower issued a promissory note.
+- The document appears on a bank-hosted URL and search results also show a bank-hosted form, but its 2020 file path and absence of a visible issue/revision date mean current use has not been confirmed.
+
+**Finding:** **Document example — limited scope.** The available Union Bank cash-backed offer is framed as a loan facility with repayment and collateral terms. No separate promissory note is evident in the reviewed pages. This is not proof that Union Bank never uses a separate note or that all its products use this structure.
+
+### B. Daylight Microfinance Bank loan request form — explicit “PROMISORY NOTE” heading
+
+**Document:** [Daylight Microfinance Bank — Loan Request Letter (one-page PDF)](https://www.daylightmfb.com/images/Loan_request_letter.pdf). The PDF text was accessible; the document is hosted on the bank's website. The page identifies Daylight Microfinance Bank Limited and its Lagos address, but no issue/revision date is visible in the extracted text.
+
+**Relevant wording in the form:**
+- The form first requests a loan facility for a stated number of months and says the borrower promises to repay principal, interest and charges on schedule.
+- A separate section is headed **“PROMISORY NOTE”** (spelling as printed).
+- That section says: “I/We ... hereby promise to repay the sum of N ... being principal plus interest of facility extended to me by your bank.”
+- The same page contains a borrower name/signature/date acceptance block, but the extracted layout does not clearly establish whether that signature is intended to execute the note separately or only to accept the terms. The note amount and borrower details are blank in the specimen.
+
+**Section 85/86 comparison — preliminary, not a legal opinion:**
+- **Written promise:** present in express words (“hereby promise to repay”).
+- **Maker:** intended borrower is identified by a blank I/We field; actual maker identity/signature is not completed in the blank specimen.
+- **Sum certain:** the naira amount is blank; “principal plus interest” may require the offer letter or another calculation to identify the sum. The specimen alone does not show a completed fixed sum.
+- **Unconditional character:** the promise is expressed directly, but the form's wider repayment clause refers to a schedule agreed between the parties and set out in the offer letter. The extracted form does not establish how those terms interact with the note.
+- **Time of payment:** the note paragraph itself does not state a date, demand term or fixed/determinable maturity. The earlier repayment paragraph refers to daily/weekly/monthly payments depending on the offer letter; whether that schedule is incorporated into the note is not clear from the one-page specimen.
+- **Payee:** the text refers to “your bank” and the form is addressed to Daylight Microfinance Bank Limited, suggesting the intended payee, but the note does not expressly set out a completed named payee/order/bearer field.
+- **Signature and delivery:** the specimen has a borrower signature block for acceptance, but the extracted layout does not prove separate execution of the note or delivery of a completed note to the bank.
+
+**Finding:** **Document example — limited scope; statutory qualification unresolved.** The form expressly uses a promissory-note heading and promise language, so it is stronger evidence of an intended promissory-note document than a generic loan covenant. However, the blank specimen does not by itself establish that a completed instrument satisfies every section 85 requirement or has been delivered under section 86. Do not state that the document is conclusively a valid negotiable promissory note without a completed executed specimen and the incorporated offer terms.
+
+### C. Comparison and what it tells us
+
+| Feature | Union Bank cash-backed form | Daylight MFB loan request form |
+|---|---|---|
+| Institution type | Commercial bank | Microfinance bank |
+| Product | Cash-backed overdraft/time loan | General loan request form |
+| Express loan framing | Yes | Yes |
+| Separate “promissory note” heading | Not identified in reviewed pages | Yes, printed as “PROMISORY NOTE” |
+| Repayment wording | Amount plus capitalised interest due at stated tenor end | Promise to repay principal plus interest; schedule refers to offer letter |
+| Security shown | Lien and set-off/comfort | Guarantees are requested; details not completed |
+| Section 85/86 qualification | No separate note established from pages reviewed | Intended note apparent, but formal requirements and delivery remain unverified |
+| Generalisation permitted | No | No |
+
+**Interpretation:** These two examples show why the actual paperwork matters. A commercial-bank cash-backed facility can be documented as a loan offer with repayment and collateral terms without a separate promissory note appearing in the pages reviewed. A microfinance-bank form can expressly include a section labelled promissory note, but the label alone does not establish a completed negotiable instrument. The institutions and products differ, so this is not a controlled comparison of equivalent credit products and cannot establish what all Nigerian lenders do.
+
+**Research boundary:** Neither document proves that the lender purchased a promissory note from the borrower. The Daylight form suggests a possible separate note obligation; the Union Bank form shows a loan facility and security arrangement. Neither reviewed specimen documents a sale/purchase of a note by the lender.
+
+**Next research action:** Verify the exact wording and current status of the CBN Consumer Protection Regulations 2019 clauses relevant to pre-contract disclosure, KFS, contract review/cooling-off and credit-contract content. Then review the Nigeria Tax Act 2025 chargeable-instrument and loan-capital provisions/schedules, keeping tax treatment separate from negotiability. Seek a dated/blank executed specimen from Daylight only if it materially helps; do not delay the broader work for it.
