@@ -824,12 +824,12 @@ Before calling the Bills of Exchange Act's current status fully verified, locate
 
 ## 2026-12-28 — Critical correction after direct re-check of the official Nigeria Tax Act Gazette
 
-**This entry supersedes the immediately preceding section-number correction.** A direct re-open and line-by-line check of the official National Assembly-hosted Gazette copy of the Nigeria Tax Act 2025 shows the correct numbering:
+**Final Gazette-verified numbering (supersedes earlier contradictory notes):**
 
-- **Section 127 — Bill of exchange** (for Chapter Five purposes).
-- **Section 128 — Promissory Note** (for Chapter Five purposes).
-- **Section 136 — Duty on loan capital**; subsection (2) defines loan capital and excludes an overdraft, a loan obtained for a period not exceeding 12 months, and certain on-lending loans (subject to the stated proviso).
-- **Section 137 — Marketable security**; concerns an instrument made for the purpose of issuing marketable securities by/on behalf of a Nigerian company/body.
+- **Section 127 — Bill of exchange.**
+- **Section 128 — Promissory Note.** Section 128(1) expressly defines the term for Chapter Five purposes; subsection (2) addresses promises payable from a particular fund or on a condition/contingency.
+- **Section 136 — Duty on loan capital.** Subsection (2) defines loan capital as debenture stock, other stock, funded debt or other debt raised by a corporation/company/body established in Nigeria, with exclusions including overdrafts, loans obtained for a period not exceeding 12 months, and certain on-lending loans.
+- **Section 137 — Marketable security.** Concerns an instrument made for the purpose of issuing marketable securities by/on behalf of a company or body established in Nigeria.
 - **Section 138 — Appraisements.**
 - The Act's commencement provision states **1 January 2026**.
 
@@ -864,3 +864,16 @@ Exact provisions relevant to the documentary question:
 **Sources:** [CBN 2019 Regulations PDF](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf); [CBN 2024 exposure draft letter](https://www.cbn.gov.ng/Out/2024/CCD/EXPOSURE%20DRAFT%20REVISED%20CONSUMER%20PROTECTION%20REGULATIONS%202.0.pdf); [CBN Reforms and Initiatives page](https://www.cbn.gov.ng/AboutCBN/Reforms.html); [CBN 2025 advertising-compliance circular coverage](https://www.cbn.gov.ng/AboutCBN/Reforms.html) (CBN page identifies the 27 November 2025 circular and its reference to the 2019 Regulations).
 
 **Editorial application:** These are disclosure and consumer-protection requirements; they do not themselves establish that a bank buys a promissory note. They may help assess whether a customer received clear, durable and intelligible documentation, but any claim of non-compliance must be tested against the exact product, consumer status, waivers, date, and evidence of what was provided.
+
+
+### Further Gazette verification — scope of the Ninth Schedule and loan capital
+
+The official Gazette's Ninth Schedule lists:
+- Bill of exchange of other kinds: 0.10% ad valorem, person liable shown as payee.
+- Promissory note (cross-referenced to bill of exchange): 0.10% ad valorem.
+- Capital duty on loan capital: 0.125% ad valorem, borrower shown as liable, with exclusions listed for bank overdrafts, loans not exceeding 12 months, and on-lending arrangements.
+- A separate 0.1% entry applies to loan capital issued wholly or partly to convert or consolidate existing capital.
+
+**Critical scope point:** Section 136 is not a general stamp-duty rule for every personal loan. It is framed around loan capital of a company and defines the covered debt by reference to debt raised by a corporation, company or body established in Nigeria, subject to its exclusions. It should not be casually applied to an ordinary individual consumer loan. Similarly, the promissory-note schedule entry is a tax classification/rate; it does not prove that a particular repayment clause is a negotiable promissory note under the Bills of Exchange Act, and does not establish that the bank bought the instrument.
+
+**Primary source:** Official Gazette, Nigeria Tax Act 2025, Act No. 7, Gazette No. 117, 26 June 2025: https://www.nass.gov.ng/documents/download/11249. The Gazette arrangement of sections and operative text have been cross-checked directly. Use the official Gazette over search snippets or secondary summaries where their numbering conflicts.
