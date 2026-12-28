@@ -1,7 +1,7 @@
 # Episode 02 Research Brief — What Does a Borrower Actually Sign?
 
 **Working title:** What Does a Borrower Actually Sign? Loan Agreements, Promissory Notes, and Bank Lending  
-**Status:** Future research brief only — not approved for scripting or production.  
+**Status:** Active research brief — not approved for scripting or production.  
 **Series relationship:** Follow-up to Episode 01, *When a Bank Makes a Loan, Where Does the Money Come From?*  
 **Trigger:** A supplied video argues that banks do not really lend money, but instead purchase a security issued by the borrower, usually described as a promissory note, and then record the bank's obligation as a customer deposit.
 
@@ -159,10 +159,12 @@ Do not approve a script until the investigation can answer:
 **Current conclusion:** The supplied video raises a legitimate legal-document question, but its broad claims are unverified. Preserve the question for future investigation; do not treat the speaker's account as established fact.
 
 
-## 10. Research and production direction update — 2026-12-27
+## 10. Research and production direction update — 2026-12-28
 
-The user has selected a **Nigeria-first** investigation, followed by UK comparison and only then any useful global comparison. The existing research brief remains the core question and claim-testing framework; it is not replaced by the new log.
+The user has selected a **Nigeria-first** investigation, followed by UK comparison and only then any useful global comparison. The original research brief remains the core question and claim-testing framework. The companion [Nigeria-First Research and Evidence Log](episode-02-research-and-evidence-log.md) is the detailed record of Nigerian sources, product-specific bank-document reviews, outreach and unresolved questions.
 
-The companion [Nigeria-First Research and Evidence Log](episode-02-research-and-evidence-log.md) records the initial Nigerian CBN sources, preliminary document examples and their limitations, open questions, evidence-quality labels, and the selected evidence-led visual direction.
+**Evidence-led production direction:** Use primary legal and regulatory sources, authentic bank and lender documents, relevant real-world footage or photographs, original explanatory graphics, narration and readable on-screen source references. Show actual source passages where they materially support a claim. Real-world footage provides context; it is not proof of a legal proposition. Preserve provenance, context, privacy, copyright and licence information.
 
-The user also wants Episode 02 to go beyond generic narration and stock footage where genuine evidence can be shown. The production direction is therefore to investigate the use of actual CBN documents, statutory text, authentic lender forms, relevant real-world footage, and genuine expert interviews or properly licensed public speaking excerpts. These are options to validate against the claims and rights requirements, not mandatory ingredients. No expert endorsement or source clip is assumed to be available. No script or production is approved yet.
+**No interviews at this stage (user decision, 2026-12-28).** Do not plan or conduct interviews as part of the current Episode 02 workflow. Do not substitute invented expert voices, fabricated quotations, AI-generated people presented as real, or out-of-context speaking clips. Any later change to this constraint requires a separate user decision.
+
+No script, storyboard, narration or production is approved. The research gates in the companion evidence log remain in force.
