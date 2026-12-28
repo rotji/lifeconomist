@@ -1139,3 +1139,14 @@ Three case-law leads were reviewed and documented with limits:
 **Interpretive update:** Separate promissory notes do occur in some Nigerian corporate-credit transactions, but the cases do not establish universal practice or a general “bank purchases the note” mechanism. The note's creation/delivery at origination must be kept separate from any later transfer/assignment/subrogation.
 
 **Next:** test the Union Bank and Daylight MFB public forms against ss85–86, including whether a payee and delivery are evidenced; then verify exact CBN consumer-protection provisions/current status and relevant Nigeria Tax Act provisions/schedules. Access Bank and UBA replies remain non-blocking. No interviews; no script/production yet.
+
+
+## 2026-12-28 — Episode 02: compare public Union Bank and Daylight MFB forms
+
+Reviewed the bank-hosted Union Bank cash-backed facility PDF and the Daylight Microfinance Bank one-page loan request form against the Bills of Exchange Act ss85–86 test.
+
+- **Union Bank:** the cash-backed offer is explicitly framed as a loan facility (overdraft or time loan), with amount/tenor, repayment of facility amount plus capitalised interest at tenor end, lien over fixed-deposit/investment funds, set-off/comfort, conditions precedent and signed offer acceptance. No separate promissory note was identified in the pages reviewed. This is a limited product example; the 2020 file path and no visible revision date mean current use is not confirmed.
+- **Daylight MFB:** the bank-hosted one-page form contains a section printed “PROMISORY NOTE” and says the borrower promises to repay principal plus interest. However, the specimen leaves the amount and borrower identity blank; the note paragraph does not itself state a payment date/maturity; its relationship to the offer-letter schedule is unclear; and the extracted layout does not establish separate execution or delivery. The form is evidence of an intended note section, not conclusive proof that a completed instrument meets every statutory requirement.
+- **Comparison:** the documents differ by institution type and product. Union Bank's reviewed form is a loan offer with repayment and collateral terms; Daylight's form explicitly includes a promissory-note section. Neither proves that a lender purchased a note from the borrower. Do not generalise either example to all Nigerian lending.
+
+**Next:** verify the exact CBN Consumer Protection Regulations 2019 clauses/current status, then read the relevant Nigeria Tax Act 2025 chargeable-instrument and loan-capital provisions/schedules. Preserve the distinction between tax treatment, negotiability, collateral, assignment and purchase. Access Bank/UBA replies remain non-blocking; no interviews, script or production yet.
