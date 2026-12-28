@@ -1241,3 +1241,97 @@ For Union Bank: confirm whether the 2020 cash-backed form is still in use and ob
 ### F. Next stage
 
 Move to SME/corporate term lending and microfinance, where debentures, guarantees and separate promissory notes may occur more often and must be distinguished from consumer lending. Keep the conclusion product-specific. No script, production or interviews.
+
+
+## 2026-12-28 — Nigeria evidence matrix, Part 3: SME and corporate/business lending
+
+### Scope and source quality
+
+Reviewed publicly available business-lending material from Access Bank, Sterling Bank and Standard Chartered Bank Nigeria. Sources vary: Access Instant Business Loan is a bank-published product terms PDF; Access MSME Finance Loan terms are published on the bank's CashFlow product site; Sterling's current SME product page describes product categories and application documentation; Standard Chartered's Business Banking booklet is a 2018-vintage general terms document and must be treated as historical/sample framework unless the bank confirms it remains current.
+
+This is a targeted document review, not a representative survey of Nigerian corporate credit and not a legal opinion. No customer-specific executed documents were used. Do not generalise these product terms to all SME/corporate lending.
+
+### A. Access Bank Instant Business Loan
+
+**Source:** [Instant Business Loan Terms and Conditions (PDF)](https://investorrelations.accessbankplc.com/AccessBankGroup/media/Documents/Instant-Business-Loan-T-C.pdf).
+
+The bank-published terms describe an approved **time loan** for customers with corporate accounts and registered businesses (PDF lines 2–14), with a 180-day tenor, 5.5% monthly interest on reducing principal, 1% management fee, 1% advisory fee and 0.9% credit-life/fire/burglary insurance. Repayment is from account inflows and authorises debit of the Access account and, where unfunded, BVN-linked accounts at Access and/or other banks.
+
+Conditions precedent include a duly executed offer letter; for a body corporate, board resolution accepting the facility and naming authorised signatories; incorporation documents; personal guarantee of promoter/majority shareholder with notarised statement of net worth; lien/set-off over related accounts and promoter accounts; direct debit mandate; and advisory mandate agreement.
+
+The terms include a clause allowing the lender to convert the facility to overdraft, advances, commercial papers and other money-market instruments (PDF lines 138–140). This wording is ambiguous. It does not expressly say the borrower issues a promissory note or commercial paper, nor that Access purchases one. Ask the bank what conversion means, whether it changes the facility/contract, whether new documents and corporate approvals are required, and whether any negotiable instrument is created.
+
+The assignment clause says the borrower may not assign rights/title/interest/obligations without consent, while the bank may assign in whole or part its rights/title/interest/obligations in the facility without borrower consent (PDF lines 344–348). This is a contractual assignment permission, not proof that an assignment occurred and not proof of purchase/negotiation of a borrower note.
+
+A text search of the published PDF found no occurrence of “promissory”. That limited search result does not prove there is no separate document outside this terms PDF.
+
+### B. Access Bank MSME Finance Loan
+
+**Source:** [Access Bank MSME Finance Loan Terms and Conditions](https://cashflow.accessbankplc.com/terms-and-condition).
+
+The published page describes a loan product offered in collaboration with Development Bank Nigeria, with working-capital finance and asset-finance categories. The indexed terms state working-capital tenor up to 12 months and asset-finance tenor up to 36 months; repayment is from business operational cash flow and other acceptable sources. The facility depends on bank approval and the offer letter. Electronic communication may be used for documents and variations. The bank may assign in whole or part rights, title, interest and obligations in the facility without borrower consent; borrower assignment is restricted.
+
+The webpage did not expose readable line-by-line content in the page-opening tool, so only indexed public text could be reviewed. No separate promissory note, debenture or evidence of an actual receivable sale was identified from that accessible text. Obtain full current terms and facility/security documents before making a stronger statement.
+
+### C. Sterling Bank SME products
+
+**Source:** [Sterling Bank SME Loan Products](https://sterling.ng/sme/loan-products/).
+
+The current product page lists distinct business facilities:
+- Business Support Facility for registered SMEs, working capital; advertised secured and unsecured limits.
+- Distributorship Finance Facility, expressly described as an **overdraft facility** for distributors/wholesalers/retailers to purchase goods from manufacturers/key distributors.
+- Contract Finance Facility, comprising local purchase-order finance, contract finance and invoice discounting.
+- Asset Financing to acquire assets for business operations.
+
+Documentation for Business Support includes an MSME application form, bank statements, stock position report (for traders), registration documents, audited financials for larger facilities and board resolution for limited-liability companies. Contract finance documentation includes confirmed invoices, purchase orders, contracts/letters of award, profitability analysis and project documents.
+
+This page demonstrates product-structure variety within SME lending: working-capital loans, overdrafts, asset finance, contract finance and invoice discounting. It does not publish complete facility agreements, collateral documents, promissory-note specimens or receivable-purchase documents. Invoice discounting is a distinct receivables-finance product and should not be equated with an ordinary term loan or borrower promissory note without examining the actual assignment/purchase agreement and recourse terms.
+
+### D. Standard Chartered Bank Nigeria — Business Banking General Terms and Conditions (2018-vintage)
+
+**Source:** [General Banking Terms and Conditions for Business Banking clients (PDF)](https://www.sc.com/global/av/ng-business-banking.pdf).
+
+The booklet identifies itself as BB_Booklet_NG_2018_v1; the publication date field in the extracted cover is a placeholder. Treat it as an older published framework, not certified as current.
+
+Its lending section says:
+- Facilities offered are set out in a facility letter that the customer signs and returns.
+- The application form, facility letter, product-specific terms and applicable general terms together form the facility agreement.
+- The bank may require separate collateral documents from an obligor.
+- The customer agrees to repay all money lent, interest and other costs.
+- Security may include mortgage, charge, pledge, lien or security assignment.
+- For trade services, “money we lend you” can include amounts paid directly to suppliers and need not be credited to the borrower's account.
+
+This last point is useful for explaining that bank credit can be disbursed directly to a supplier under a lending/trade facility; absence of a credit to the borrower's deposit account does not turn the transaction into a purchase of a borrower note. The booklet also separates investment/securities products from general banking terms unless otherwise agreed.
+
+A text search for “promissory note” in this booklet found no match. This is only a search of this particular general terms booklet; product-specific finance documents may add separate instruments.
+
+### E. Corporate/SME evidence matrix
+
+| Product/source | Facility structure evidenced | Corporate approvals / support | Assignment/security evidence | Separate promissory note located? | Evidence of bank purchase of borrower note? |
+|---|---|---|---|---|---|
+| Access Instant Business Loan | 180-day time loan | Board resolution, incorporation docs, promoter guarantee, notarised net-worth statement | Lien/set-off, direct debit; bank may assign facility rights; conversion clause needs clarification | Not in terms PDF; separate docs unknown | No |
+| Access MSME Finance Loan | Working-capital and asset-finance loans | Offer letter; further details/documentation need full terms | Bank assignment clause in indexed text | Not located in accessible text | No |
+| Sterling SME products | Working-capital, overdraft, contract finance, invoice discounting, asset finance | Business registration, statements, cash-flow/contract documents, board resolution where applicable | Product-specific security/assignment docs not public on page | Not located on product page | No |
+| Standard Chartered Business Banking (2018 booklet) | Facility letter plus application, product terms and general lending terms; overdraft/short-term and trade-related facilities | Facility letter and, where relevant, obligor/collateral documents | Mortgage, charge, pledge, lien, security assignment | Not in general booklet; product documents may differ | No |
+
+### F. Interpretive conclusions and boundaries
+
+1. SME/corporate lending is not a single structure. Public bank material distinguishes time loans, working-capital loans, overdrafts, asset finance, contract finance, invoice discounting and trade facilities.
+2. Corporate approvals (e.g. board resolutions), promoter guarantees and collateral documents are additional obligations/security; they are not themselves evidence that the borrower issues a negotiable promissory note.
+3. A bank's contractual right to assign facility rights/receivables is distinct from a transfer by negotiation of a bill or promissory note. An assignment clause proves permission in the contract, not that a transfer took place.
+4. Invoice discounting or receivables finance may involve a purchase/assignment of receivables, but the Sterling product page alone is not enough to establish whether a specific facility is a true sale, secured loan or recourse arrangement. The operative invoice purchase/assignment agreement and recourse provisions are needed.
+5. Access Instant Business Loan's “convert ... to ... commercial papers and other money market instruments” clause is unresolved and should be raised directly with Access. It is not evidence that a borrower issues a commercial paper or that Access purchases a note.
+6. No separate borrower promissory note was located in the Access Instant Business Loan terms PDF or Standard Chartered's general 2018 booklet. Complete executed facility packs are not public in the sources reviewed. Absence in those documents is limited negative evidence only.
+7. No source reviewed establishes that a Nigerian bank purchases a borrower promissory note as the standard mechanism for originating ordinary SME/corporate credit.
+
+### G. Questions to obtain the missing evidence
+
+**Access Bank:** Explain the Instant Business Loan conversion clause; whether conversion requires a new facility letter, fresh borrower/board approval or separate negotiable instrument; whether the borrower executes a promissory note, bill, debenture or other instrument in addition to offer letter/guarantees; and what exactly the bank assigns under its assignment clause.
+
+**Sterling Bank:** Obtain a blank facility agreement and security/assignment pack for an SME working-capital loan. For invoice discounting, obtain the operative invoice purchase/discount agreement and clarify recourse, assignment and debtor notice/payment direction. Confirm whether a promissory note is required for any listed SME facility.
+
+**Standard Chartered:** Confirm current version of Business Banking General Terms and Conditions and obtain a current blank facility-letter/specimen pack. Clarify which facility types use separate promissory notes, bills, debentures or receivables assignments, if any.
+
+### H. Next stage
+
+Complete the Nigerian category matrix by examining microfinance lending separately, using only blank/public institutional forms or manuals where appropriate. Do not reproduce personal customer data from online offer letters or account-specific pages. Then prepare a Nigeria-wide evidence synthesis and identify unresolved documentary requests before moving to UK comparison. No interviews, script or production.
