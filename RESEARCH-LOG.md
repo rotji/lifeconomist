@@ -1358,3 +1358,12 @@ Created `publishing/future-episodes/episode-02-security-securities-accounting-an
 ## 2026-12-28 — Episode 02 legal/documentary gap review checkpoint
 
 Added `publishing/future-episodes/episode-02-legal-documentary-gap-review.md`. Key updates: PLAC's Bills of Exchange Act reproduction is based on the old LFN 2004 compilation and is not proof of complete current amendment status; Daylight's blank promissory-note form is old and cannot establish current use, s85 compliance or delivery; Access Instant Business Loan's commercial-paper conversion clause is unexplained; Access separately describes factoring as sale of receivables without recourse; Sterling publicly describes invoice discounting as a revolving credit line against receivables; UK RAO article 77 classification of a particular promissory note remains open; IFRS 9 derecognition requires transaction-specific analysis of rights/pass-through, risks/rewards, control and continuing involvement. Next: obtain operative documents and authoritative legal/accounting confirmation, then consolidate Nigeria–UK findings. No interviews, script or production.
+
+
+## 2026-12-28 — Lifeconomist Episode 02: institutional outreach pause
+
+For Episode 02, the user has decided **not to send any further emails or follow-up requests to banks/lenders while existing requests remain unanswered**. Access Bank and UBA requests remain pending; GTBank has responded consistently and its publicly available QuickCredit information has been reviewed. Do not send reminders or expand institutional outreach unless a recipient replies and a response is needed, or the user expressly changes this instruction.
+
+Continue independent research using public primary sources, legislation, regulator materials, court decisions, published lender documents and accounting standards. Silence is not evidence that a document does not exist or is not used. Record unresolved requests as **Unknown / pending response**; distinguish “not found in public material reviewed” from “confirmed not used.”
+
+Next: verify IFRS 9 derecognition and UK promissory-note regulatory classification, then consolidate the Nigeria–UK evidence matrix. No interviews, script or production at this stage.
