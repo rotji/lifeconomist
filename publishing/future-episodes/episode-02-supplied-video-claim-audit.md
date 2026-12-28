@@ -45,3 +45,14 @@ Those concepts can coexist in a specific transaction, but one does not prove ano
 6. Decide whether the episode can responsibly conclude with the current qualified finding and explain special cases without making universal claims.
 
 No interviews, script or production at this stage.
+
+
+## 5. Source retrieval checkpoint — original video not available for exact audit
+
+On 2026-12-28, the project and conversation file search was run for the original Episode 02 video, its transcript, and the promissory-note/security claims. The accessible Library result titled `Pasted text(2).txt` is the Lifeconomist Episode 1 bank-money-creation production brief and related ChatCut production notes; it is **not** the supplied video that makes the promissory-note-purchase argument. No original video file, source URL, transcript, timestamped notes or extracted reference list was located in the accessible conversation/Library results. Prior-conversation retrieval likewise returned no original filename, link, transcript or exact quotations.
+
+**Audit consequence:** the claim-by-claim table above remains a preliminary audit of paraphrased propositions recorded in the research brief. It must not be represented as a verified transcript-level audit. We cannot responsibly attribute exact words, context, qualifications, examples or citations to the original video until its actual source is available.
+
+**Required input to complete this stage:** the user must reattach the original video, provide its public URL, or provide the transcript/notes containing the claims and references. Once supplied, inspect the complete source, capture the exact propositions and references, then update this audit and the evidence matrix. Do not ask the user to repeat the research conclusions already documented.
+
+No change to the substantive research finding is made by this retrieval checkpoint.
