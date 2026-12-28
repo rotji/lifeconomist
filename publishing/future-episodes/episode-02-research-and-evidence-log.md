@@ -1335,3 +1335,109 @@ A text search for “promissory note” in this booklet found no match. This is 
 ### H. Next stage
 
 Complete the Nigerian category matrix by examining microfinance lending separately, using only blank/public institutional forms or manuals where appropriate. Do not reproduce personal customer data from online offer letters or account-specific pages. Then prepare a Nigeria-wide evidence synthesis and identify unresolved documentary requests before moving to UK comparison. No interviews, script or production.
+
+
+## 2026-12-28 — Nigeria consolidated evidence assessment (consumer, overdraft, secured, SME/corporate and microfinance)
+
+### Purpose and status
+
+This synthesis consolidates the Nigerian evidence reviewed to date for Episode 02. It is a research assessment, not legal advice, not a complete survey of all Nigerian lenders, and not a finding about every borrower transaction. It separates (i) contractual loan obligations, (ii) promissory notes/negotiable instruments, (iii) security interests, (iv) assignments of loan receivables, and (v) an actual purchase/transfer of an instrument or receivable.
+
+### 1. Legal framework: Bills of Exchange Act
+
+**Source:** [Bills of Exchange Act, PLAC searchable 2004 Laws of Nigeria compendium](https://www.placng.org/lawsofnigeria/view2.php?sn=50).
+
+The PLAC compendium labels itself the Complete 2004 Laws of Nigeria; its FAQ/history explains that the compilation represents law as at 31 December 2002. It includes the 1964 amendment notation in section 1, but it is not a current consolidated official revised edition. We have not yet established a fully updated authoritative consolidation or exhaustive post-2002 amendment history. Treat it as a starting statutory text, not proof that no later amendment exists.
+
+Relevant text in the compendium:
+- **s85(1):** promissory note means an unconditional written promise, made by one person to another, signed by the maker, engaging to pay on demand or at a fixed/determinable future time a sum certain in money to, to the order of, a specified person or bearer.
+- **s85(2):** an instrument in the form of a note payable to the maker's own order is not a note under the section until endorsed by the maker.
+- **s85(3):** a note is not invalid merely because it also contains a pledge of collateral security with authority to sell/dispose of it.
+- **s86:** a promissory note is inchoate and incomplete until delivered to the payee or bearer.
+- **s90:** maker engages to pay according to the note's tenor.
+- **s91:** provisions relating to bills apply, with necessary modifications, to notes except for specified exceptions.
+- **s93:** corporate signature/seal rules; the Act does not require a corporate bill/note to be under seal.
+- **s98:** common-law/merchant-law rules continue subject to the Act.
+
+Practical screening test for a purported note: inspect the actual instrument for an unconditional promise, writing, maker's signature, certain monetary sum, payee/order/bearer wording, payment on demand or fixed/determinable future time, and evidence of delivery. A document title alone is insufficient. An ordinary loan covenant may be an enforceable contractual repayment promise without being a negotiable promissory note. Legal classification depends on the complete wording and applicable law.
+
+### 2. Important Court of Appeal authority: Beloxxi v South Trust Bank (2014)
+
+**Source:** [Beloxxi & Company Ltd & Anor v South Trust Bank & Ors (2014) NGCA 27](https://sheriahub.com/cases/ng/caselaw/beloxxi-company-limited-anor-v-south-trust-bank-ors-l-894-of-2012-2014-ngca-27-27-february-2014).
+
+This is a significant Nigerian example showing that a promissory note can be used alongside a corporate loan. The reported Court of Appeal judgment records:
+- A Nigerian manufacturing company obtained a US$2,207,600 loan from South Trust Bank in 2003 to purchase manufacturing equipment.
+- Loan documents included a promissory note and letter agreement dated 2 March 2004, plus a personal guarantee from the managing director.
+- US Ex-Im Bank guaranteed/insured the lender against default. Following default, Ex-Im Bank paid under its guarantee and was subrogated; the loan and documents were assigned through Private Export Funding Corporation.
+- The promissory note itself contained wording addressing payment to Ex-Im Bank after a claim payment; the judgment records an assignment endorsement/assignment arrangement on the note.
+- The Court of Appeal rejected the borrowers' argument that payment by the guarantor extinguished their obligation; it upheld recovery based on the loan documents, promissory note, guarantee and subrogation/assignment arrangement.
+
+**Limits and significance:** this is a specific, relatively large, cross-border export-finance transaction, not evidence that ordinary Nigerian consumer loans or all domestic commercial loans routinely use promissory notes. It does demonstrate that (a) a corporate borrower can execute a separate note in connection with a bank loan; (b) the note may be assigned/endorsed as part of a guarantee/subrogation and loan-transfer structure; and (c) a transfer of loan rights and note rights can be legally consequential. It does **not** establish that the original lender purchased a note from the borrower as the mechanism by which it created/disbursed the loan. It shows the lender advanced a loan and the note formed part of the loan documentation/security/repayment obligations; later transfer followed guarantee payment and assignment. Read the judgment in context and avoid treating counsel submissions reproduced in it as the Court's independent legal holdings.
+
+### 3. CBN Collateral Transactions Regulations 2014
+
+**Source:** [CBN Collateral Transactions Regulations 2014 (PDF)](https://www.cbn.gov.ng/Out/2014/DFD/Collateral%20Registry%20Regulations%202014.pdf).
+
+The Regulations provide a framework for creation, perfection, priority and realisation of security interests in movable property, including intangible property. Important distinctions:
+- Regulation 2(1) defines an “account receivable” as a right to receive value arising from an obligation owed by a third party to the debtor, including book debts, **but excluding a negotiable instrument** (PDF page 6).
+- Regulation 6 requires a security agreement to show intent to create a security interest, identify secured creditor/debtor, describe the secured obligation (including maximum secured amount) and adequately describe collateral (PDF pages 8–9).
+- Regulation 30 gives a qualifying holder of a negotiable instrument priority over a perfected security interest where the holder gave value, lacked knowledge of breach of the security agreement and took possession (PDF p.21).
+- Regulation 31 separately addresses priority of an assignee of an account receivable and account-debtor defences/set-off (PDF p.22).
+- Regulation 37 allows a secured creditor, after default, to collect and apply an account receivable, money or negotiable instrument taken as collateral to the secured obligation; it may notify the account debtor and collect even before default (PDF p.24).
+- Regulation 25 says transfer of a security interest does not change its priority and is effective without amending the financing statement (PDF p.20).
+
+This framework reinforces that a security interest in an asset, an assignment of an account receivable, and holding/transfer of a negotiable instrument are distinct legal categories. It also means the presence of an instrument as collateral is not proof that the lender bought it outright. The actual security agreement, collateral description, registry record and enforcement/transfer documents matter.
+
+### 4. Consolidated evidence matrix
+
+| Lending category | Public material reviewed | Separate promissory-note evidence | Evidence of purchase/transfer |
+|---|---|---|---|
+| Consumer personal loans | GTBank QuickCredit; Access Personal Loan and STPL; UBA Personal Loan | No separate note located in reviewed public packs; full customer-specific agreements unavailable | No evidence of lender purchase at origination; some assignment clauses are permissions only |
+| Overdrafts | UBA Personal Overdraft; Stanbic IBTC Digital Overdraft terms (older) | No note located in reviewed public documents | No purchase evidence |
+| Cash-/asset-backed loans | Access Cash-Backed; UBA Asset-Backed; older Union Bank cash-backed form | No separate note located in reviewed forms/pages | Lien, set-off and charge/security rights documented; not evidence of outright purchase |
+| SME/corporate lending | Access Instant Business Loan; Access MSME Finance; Sterling SME product page; Standard Chartered 2018 general terms | No note located in reviewed current/public product pages; specific court case below proves notes can be used in some corporate/export finance | Assignment clauses and invoice discounting categories exist; actual sale/transfer requires operative agreements. Beloxxi case shows later assignment/endorsement in one export-finance transaction |
+| Microfinance | Daylight, Firmus, Wesley and Light MFB public forms/terms | Daylight undated blank form expressly contains a section labelled “PROMISORY NOTE”; legal qualification, current use, completion and delivery unverified | Firmus/Wesley assignment clauses relate to agreement rights/collection/transfer; no note purchase evidence |
+
+### 5. What can responsibly be said now
+
+**Supported by the reviewed evidence**
+1. Nigerian lending documentation can include a loan/facility agreement or offer letter with contractual repayment promises, interest/fees, mandates and security documents.
+2. Overdrafts are described as account facilities; cash-/asset-backed loans are described as loans secured by liens, set-off or charges.
+3. SME/corporate finance is heterogeneous. It can involve term loans, working capital, overdrafts, asset finance, contract/trade finance and invoice discounting.
+4. A separate promissory note is not universal in the public forms reviewed. Daylight MFB's form is an express example, and Beloxxi is a court-recorded corporate/export-finance example.
+5. Assignments of loan/facility rights, security assignments, subrogation and negotiable-instrument endorsement are not interchangeable concepts.
+6. A bank's contractual right to assign a loan/facility does not prove that it has assigned it, that the assignment is a sale for value, or that a promissory note exists.
+7. The CBN collateral framework distinguishes account receivables from negotiable instruments and provides separate rules for security interests, assignees and holders of negotiable instruments.
+
+**Not established by the reviewed evidence**
+1. That ordinary consumer banks routinely require borrowers to issue promissory notes.
+2. That a bank generally purchases a borrower's promissory note at loan origination and credits the borrower with the purchase price instead of making a loan.
+3. That an ordinary loan agreement, repayment covenant, debit mandate, guarantee, lien, set-off, charge or assignment clause is itself a negotiable instrument or proof of a sale.
+4. That every loan receivable assignment is a true sale. A true-sale conclusion needs the operative sale/assignment agreement, consideration, scope of rights transferred, recourse/repurchase obligations, debtor notice and other relevant legal/accounting facts.
+
+### 6. What would prove a purchase or transfer in a real transaction?
+
+Obtain and examine:
+- The complete executed facility/loan agreement and offer letter.
+- The original note (if any), all pages and endorsements, delivery/custody record and any completion authority.
+- Any sale, purchase, discount, assignment or transfer agreement identifying the asset/receivable/instrument and consideration.
+- Board approvals and signatory authority for corporate borrowers.
+- Security agreement, charge/lien, collateral registry search/registration and any release/enforcement record.
+- Notice of assignment to borrower/account debtor and acknowledgements, where relevant.
+- Evidence of actual payment/consideration and accounting treatment; accounting entries alone are not conclusive proof of legal sale.
+- If securitisation or onward transfer is alleged: pool schedule, transfer/servicing documents, SPV records and recourse/repurchase terms.
+
+### 7. Remaining Nigeria documentary gaps before UK comparison
+
+1. Obtain a current authoritative consolidated Bills of Exchange Act text and verify post-2002 amendment history; PLAC's LFN 2004 compendium is a starting point only.
+2. Request current blank Daylight MFB form and clarify whether its note is intended to comply with s85, whether completed/delivered in practice, and whether retained, endorsed, assigned, discounted or sold.
+3. Ask Access Bank to explain Instant Business Loan conversion into commercial papers/money-market instruments and provide relevant instrument/assignment specimens.
+4. Ask Sterling for operative invoice-discounting documents and clarify true-sale/recourse structure.
+5. Seek complete current customer facility/security packs from GTBank, Access, UBA, UBA overdraft/asset-backed and any selected MFB; unanswered bank requests remain pending but must not block independent research.
+6. Beloxxi case is an export-finance example. Seek another domestic Nigerian bank corporate facility with publicly available note specimen or court record before making broader claims about domestic corporate-note usage.
+
+### 8. Research decision
+
+Nigeria now has a useful, category-spanning evidence base, but statutory consolidation and several product-specific documents remain open. The evidence so far does not support the supplied video's broad claim that ordinary bank loans are generally purchases of borrower promissory notes. It does establish that separate promissory notes can form part of particular financing transactions, and that assignments/subrogation/endorsement can occur later. We should preserve the claim as **not established for ordinary loan origination**, not declare it universally impossible.
+
+**Next:** finish the two highest-value Nigerian gaps (current Act/amendment verification and Daylight/Access/Sterling operative specimens if obtainable). Then move to UK comparison with the same distinctions and evidence standard. No script, interviews or production.
