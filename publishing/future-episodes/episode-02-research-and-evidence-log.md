@@ -686,7 +686,7 @@ A correction is required to the earlier subsection of this log that described se
 
 The team decided not to wait for Access Bank or UBA replies before continuing independent research. Their requests remain pending; no reply is recorded.
 
-**Important correction preserved:** The Nigeria Tax Act 2025 numbering is section 128 (bill of exchange) and section 129 (promissory note), with the latter definition expressly limited to Chapter Five tax purposes. Any older sentence in this log or related notes that attributes the promissory-note definition to section 128 must be treated as superseded and corrected when encountered.
+**Important correction preserved:** The Nigeria Tax Act 2025 numbering is section 127 (bill of exchange) and section 128 (promissory note), with the latter definition expressly limited to Chapter Five tax purposes. Any older sentence in this log or related notes that attributes the promissory-note definition to section 128 must be treated as superseded and corrected when encountered.
 
 **Current next action:** verify the current authoritative text and amendment status of the Nigerian Bills of Exchange Act, including the promissory-note requirements and any relevant cases. Then recheck the exact CBN Consumer Protection Regulations provisions and current status, examine the full relevant Nigeria Tax Act provisions and schedules, and test the Union Bank and Daylight MFB documents against the applicable legal requirements. Keep the lender-type and product limitations visible.
 
@@ -820,3 +820,47 @@ Before calling the Bills of Exchange Act's current status fully verified, locate
 **Research boundary:** Neither document proves that the lender purchased a promissory note from the borrower. The Daylight form suggests a possible separate note obligation; the Union Bank form shows a loan facility and security arrangement. Neither reviewed specimen documents a sale/purchase of a note by the lender.
 
 **Next research action:** Verify the exact wording and current status of the CBN Consumer Protection Regulations 2019 clauses relevant to pre-contract disclosure, KFS, contract review/cooling-off and credit-contract content. Then review the Nigeria Tax Act 2025 chargeable-instrument and loan-capital provisions/schedules, keeping tax treatment separate from negotiability. Seek a dated/blank executed specimen from Daylight only if it materially helps; do not delay the broader work for it.
+
+
+## 2026-12-28 — Critical correction after direct re-check of the official Nigeria Tax Act Gazette
+
+**This entry supersedes the immediately preceding section-number correction.** A direct re-open and line-by-line check of the official National Assembly-hosted Gazette copy of the Nigeria Tax Act 2025 shows the correct numbering:
+
+- **Section 127 — Bill of exchange** (for Chapter Five purposes).
+- **Section 128 — Promissory Note** (for Chapter Five purposes).
+- **Section 136 — Duty on loan capital**; subsection (2) defines loan capital and excludes an overdraft, a loan obtained for a period not exceeding 12 months, and certain on-lending loans (subject to the stated proviso).
+- **Section 137 — Marketable security**; concerns an instrument made for the purpose of issuing marketable securities by/on behalf of a Nigerian company/body.
+- **Section 138 — Appraisements.**
+- The Act's commencement provision states **1 January 2026**.
+
+**Official source:** [Nigeria Tax Act 2025, Official Gazette, National Assembly copy](https://www.nass.gov.ng/documents/download/11249), Act No. 7 of 2025, Gazette No. 117, 26 June 2025. The section arrangement appears at Gazette pages A391–A392; the operative provisions appear at approximately A470–A472; the Ninth Schedule appears at A557–A562.
+
+**Section 128 scope:** It expressly begins “For the purposes of Chapter Five of this Act” and defines promissory note broadly as a document/writing (other than a bank note) containing a promise to pay any sum of money; subsection (2) addresses a promise payable from a particular fund or on a condition/contingency. This is a tax/stamp-duty definition, not the Bills of Exchange Act test for a negotiable promissory note. The correct distinction remains important, but the section number in the prior correction was wrong.
+
+**Ninth Schedule observations:** The Schedule lists promissory notes under the “see Bill of Exchange” heading with an ad valorem rate of 0.1%. It separately lists loan capital duty at 0.125% and records the relevant exclusions for overdrafts and loans not exceeding 12 months. These are stamp-duty schedule classifications/rates; do not infer from them that every loan is a note or security, or that a bank purchases a borrower's note. Any tax interpretation or liability conclusion requires full reading of the charging provisions, schedule columns, exemptions and relevant tax-administration rules.
+
+**Research integrity note:** The previous update incorrectly reversed the section numbers (128/129) and shifted loan capital/marketable security references (137/138). That error is now corrected in this log. When reviewing related documents or summaries, treat the present Gazette-checked numbering as controlling.
+
+## 2026-12-28 — CBN Consumer Protection Regulations 2019: exact provisions rechecked
+
+**Primary source:** [CBN Consumer Protection Regulations, 20 December 2019 (official PDF)](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf). The instrument's introductory scope says it applies to all institutions licensed and/or regulated by CBN. The issuance circular directed regulated institutions to develop internal compliance policies; the official circular is reproduced/indexed with the PDF.
+
+Exact provisions relevant to the documentary question:
+
+- **4.1.1:** documents must be in clear, legible and simple English, minimum font size 10, durable for future reference, identify the institution and consumer, state that the institution is CBN-regulated, and not be misleading/deceptive.
+- **4.1.2:** oral explanation in a language the consumer understands must be provided where requested or where it is reasonably obvious the consumer cannot understand the document.
+- **4.1.4–4.1.6:** written disclosure of all transaction terms; “Terms and Conditions Apply” is permitted only where terms are explained/disclosed accessibly and attention is drawn to them; technical terms must be clearly explained.
+- **4.3.1:** disclose all terms, conditions, features, risks, benefits, fees and charges before contract execution.
+- **4.3.4:** provide a Key Facts Statement in the Annexure A format summarising key information on consumer loans.
+- **4.3.5:** allow at least two days from receipt to review a draft contract before execution, unless waived by the customer in writing.
+- **4.3.6:** three working days after signing a credit contract to cancel without penalty/charges, unless the consumer waives this in writing.
+- **4.4.3:** minimum credit-contract information includes key features/risks, tenor, nature/amount/calculation/timing of interest and fees, APR, rate-variation notice information and complaint escalation information.
+- **4.4.4:** free monthly statements or confirmations for products/account types including loan accounts.
+- **4.5.1:** additional credit-facility disclosures include borrower details, type/purpose, collateral/value, amount/limit, drawdown conditions, moratorium/insurance where relevant, fees, variable-rate information, repayment schedule, early-liquidation terms, total cost and default/late-payment rate.
+- **5.2.2–5.2.3:** assess sustainable repayment capability and ascertain credit history before advancing consumer credit.
+
+**Current-status evidence:** The CBN's 8 February 2024 letter explicitly labels its revised Consumer Protection Regulations 2.0 as an **exposure draft** seeking comments to produce a final draft. CBN's own reforms page continues to describe the 2024 revision as an exposure draft. More importantly, a CBN circular dated 27 November 2025 refers to and directs compliance with the **Consumer Protection Regulations (2019)** for advertising/disclosure matters. This is affirmative evidence that the 2019 instrument continued to be relied upon by CBN in November 2025. It is not a formal legal opinion that every clause remained unchanged or that no later instrument exists; a final replacement circular/instrument search remains prudent.
+
+**Sources:** [CBN 2019 Regulations PDF](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf); [CBN 2024 exposure draft letter](https://www.cbn.gov.ng/Out/2024/CCD/EXPOSURE%20DRAFT%20REVISED%20CONSUMER%20PROTECTION%20REGULATIONS%202.0.pdf); [CBN Reforms and Initiatives page](https://www.cbn.gov.ng/AboutCBN/Reforms.html); [CBN 2025 advertising-compliance circular coverage](https://www.cbn.gov.ng/AboutCBN/Reforms.html) (CBN page identifies the 27 November 2025 circular and its reference to the 2019 Regulations).
+
+**Editorial application:** These are disclosure and consumer-protection requirements; they do not themselves establish that a bank buys a promissory note. They may help assess whether a customer received clear, durable and intelligible documentation, but any claim of non-compliance must be tested against the exact product, consumer status, waivers, date, and evidence of what was provided.
