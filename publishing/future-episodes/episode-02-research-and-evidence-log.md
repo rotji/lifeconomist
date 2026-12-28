@@ -198,7 +198,7 @@ After the Nigeria research is sufficiently grounded, add a separate UK compariso
 
 **Primary source:** [Nigeria Tax Act 2025 — Official Gazette copy hosted by the National Assembly](https://www.nass.gov.ng/documents/download/11249)
 
-The Act's arrangement of sections places section 128, “Promissory Note,” inside **Chapter Five — Taxation of Dutiable Instruments**, Part II — Chargeable Instruments. Section 128(1) says, **for the purposes of Chapter Five**, “promissory note” includes any document or writing (except a bank note) containing a promise to pay any sum of money. Section 128(2) also addresses promises payable from a particular fund or on a condition/contingency. The Act states a commencement date of **1 January 2026**.
+The Act's arrangement of sections places section 128, “Promissory Note,” inside **Chapter Five — Taxation of Dutiable Instruments**, Part II — Chargeable Instruments. **Correction (2026-12-28):** The earlier section numbering in this paragraph was wrong. In the official Act, **section 128 concerns bills of exchange; section 129 concerns promissory notes**. Section 129(1) defines “promissory note” broadly **for the purposes of Chapter Five** (taxation of dutiable instruments), including a document or writing (except a bank note) containing a promise to pay a sum of money; section 129(2) addresses promises payable from a particular fund or on a condition/contingency. The definition is purpose-limited and must not be substituted for the Bills of Exchange Act's negotiable-instrument test. The Act states a commencement date of **1 January 2026**.
 
 **Why this matters:** As of this research date, the Nigeria Tax Act 2025 is a current, important source for the tax/stamp-duty treatment of instruments. But the express limitation “for the purposes of Chapter Five” matters. This broad tax definition must not automatically be substituted for the Bills of Exchange Act's definition of a promissory note as a negotiable instrument, nor used to conclude that every loan agreement is a negotiable instrument, a security, or something a bank purchases. These are different legal questions and may use different statutory definitions for different purposes.
 
@@ -680,3 +680,14 @@ A correction is required to the earlier subsection of this log that described se
 - Document meaningful research, corrections, decisions and next actions in this repository before moving to the next stage. GitHub is the canonical continuity record for this project.
 
 **Next action:** Verify the primary Nigerian statutory and regulatory texts, beginning with the Bills of Exchange Act and the exact CBN provisions. Do not start the script yet.
+
+
+### G. Research continuity update — 28 December 2026
+
+The team decided not to wait for Access Bank or UBA replies before continuing independent research. Their requests remain pending; no reply is recorded.
+
+**Important correction preserved:** The Nigeria Tax Act 2025 numbering is section 128 (bill of exchange) and section 129 (promissory note), with the latter definition expressly limited to Chapter Five tax purposes. Any older sentence in this log or related notes that attributes the promissory-note definition to section 128 must be treated as superseded and corrected when encountered.
+
+**Current next action:** verify the current authoritative text and amendment status of the Nigerian Bills of Exchange Act, including the promissory-note requirements and any relevant cases. Then recheck the exact CBN Consumer Protection Regulations provisions and current status, examine the full relevant Nigeria Tax Act provisions and schedules, and test the Union Bank and Daylight MFB documents against the applicable legal requirements. Keep the lender-type and product limitations visible.
+
+**Standing workflow rule confirmed by the user:** before moving to the next research stage, document meaningful findings, source corrections, decisions, unknowns and next actions in this repository. GitHub is the canonical continuity record. No interviews at this stage; no script or production until the research gates are met.
