@@ -1324,3 +1324,22 @@ A direct inspection of the National Assembly-hosted Official Gazette for the Nig
 **Nigeria conclusion:** high-value public-source checks are complete enough to proceed to UK comparison, while preserving the statutory-currentness, Daylight use, Access conversion and invoice-discounting contract gaps. The broad claim that ordinary Nigerian bank loans are generally purchases of borrower promissory notes remains **not established by reviewed evidence**. No interviews, script or production.
 
 **Next:** begin UK comparison using primary legislation, FCA materials and actual UK lender documentation, maintaining the same distinctions between loan agreement, promissory note, security, receivable assignment and purchase.
+
+
+## 2026-12-28 — Episode 02 UK comparison, Part 1
+
+Started UK comparison after recording the Nigeria research close-out. The UK Bills of Exchange Act 1882 ss83–84 defines a promissory note as an unconditional written, signed promise to pay a certain sum on demand or at a fixed/determinable future time to a specified person/order/bearer and requires delivery to the payee/bearer. Source: https://www.legislation.gov.uk/ukpga/Vict/45-46/61?view=plain.
+
+The Consumer Credit Act 1974 Part V provides pre-contract disclosure, form/content and execution requirements for regulated consumer-credit agreements within scope: ss55, 55A, 55C, 60–63. FCA CONC 4.2.5 requires an adequate pre-contract explanation for regulated credit agreements; FCA consumer-credit guidance describes clear/non-misleading information, time for questions and affordability/creditworthiness assessment. Sources: https://www.legislation.gov.uk/ukpga/1974/39/part/V?view=plain ; https://handbook.fca.org.uk/handbook/conc4/conc4s2 ; https://www.fca.org.uk/firms/consumer-credit-sales-and-advice.
+
+Reviewed public UK personal-loan specimens:
+- MBNA/Lloyds February 2025 fixed-sum loan sample describes a CCA-regulated loan, amount/APR/repayments, bank payment into chosen UK bank account, principal-plus-interest repayment, direct debit and 14-day withdrawal. Text search did not find “promissory” or “assign”. Source: https://www.mbna.co.uk/assets/pdfs/loans/personal-loans-sample-agreement.pdf.
+- Nationwide fixed-sum loan specimen describes amount/APR/repayments, payment into chosen account after processing signed electronic/paper agreement, interest on outstanding balance, and a clause allowing Nationwide to transfer agreement rights/duties to another party on 30 days' written notice. Text search did not find “promissory”. Source: https://www.nationwide.co.uk/-/assets/nationwidecouk/documents/loans/personal-loans-agreement-tcs.pdf.
+
+These are specimens, not executed customer contracts or a representative sample. Nationwide's transfer clause is not proof of an actual assignment/sale or a promissory-note transaction.
+
+Bank of England explains that commercial banks create deposits when they make loans, with constraints including capital, profitability, regulation and settlement. Sources: https://www.bankofengland.co.uk/explainers/how-is-money-created ; https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy.
+
+**Preliminary finding:** the first UK public personal-loan specimens describe conventional fixed-sum loan agreements and payment to the borrower's account; no separate borrower promissory note was located in the reviewed specimen text. This does not establish universal absence or settle all loan products. No evidence in this pass establishes that ordinary UK personal bank loans are generally purchases of borrower promissory notes.
+
+**Next:** examine UK mortgages, overdrafts/credit cards, assignment/receivables and securitisation, and court cases. Then prepare a Nigeria–UK comparison matrix. No interviews, script or production.
