@@ -1727,3 +1727,23 @@ Created [Episode 02 Counterargument and Evidence Stress-Test](publishing/future-
 **Revised conclusion:** banks can invest in corporate promissory-note instruments such as CPs; some specialised lending transactions include borrower notes; notes may be assigned, endorsed, discounted or used as collateral. These valid special cases do not establish that ordinary Nigerian or UK retail bank loans are generally purchases of borrower promissory notes at origination. The broad claim remains **not established** for ordinary retail lending on the evidence reviewed. Do not claim banks never buy notes or that no lending transaction uses one.
 
 **Next:** integrate the stress-test into the Nigeria–UK matrix and audit the supplied video's individual propositions. No further outreach, interviews, script or production.
+
+
+
+## 2026-12-28 — Continue Episode 02 without the external video source
+
+The user confirmed that the YouTube URL previously supplied is Lifeconomist Episode 01, not the external video behind the promissory-note argument, and has chosen to continue Episode 02 research without recovering that external source. The exact-source/transcript audit is therefore **waived as a dependency**, not marked complete. Continue with a proposition-level audit of the claims already captured in this research record. Do not attribute exact quotations, examples, timestamps or citations to the missing video.
+
+### Nigerian Bills of Exchange Act — verification status
+
+The accessible PLAC LFN 2004 text reproduces the Bills of Exchange Act (originally 1917 No. 38) and section 85's statutory definition of a promissory note: an unconditional written promise, signed by the maker, to pay a sum certain on demand or at a fixed/determinable future time to a specified person, order or bearer. Section 86 says a promissory note is inchoate and incomplete until delivery to the payee or bearer. Section 2 defines delivery as transfer of possession, actual or constructive; endorsement is completed by delivery; holder status depends on possession as payee/endorsee or bearer. These provisions reinforce that a repayment promise in a loan agreement is not automatically a negotiable promissory note: the actual instrument, statutory elements and delivery matter. Source: https://lawsofnigeria.placng.org/view2.php?sn=50.
+
+PLAC's own FAQ expressly says the LFN 2004 compilation reflects laws as at 31 December 2002 and has not been revised/updated as a complete compilation. A 1964 No. 20 amendment is visible in the Act's history/text, including amendments concerning prescribed instruments and crossed-cheque provisions. The research has not yet located a definitive official consolidated current text or authoritative complete amendment-history statement for the Bills of Exchange Act. Therefore do not say the Act is unchanged, fully current, or that no later amendments exist. Use sections 85–86 as the text found in the LFN 2004 source, with the consolidation-date limitation clearly disclosed, until authoritative confirmation is obtained. Sources: https://lawsofnigeria.placng.org/faq.php ; https://archive.gazettes.africa/archive/ng/1964/ng-government-gazette-supplement-dated-1964-06-17-no-53-part-a.pdf.
+
+### Tax Act definition must remain purpose-limited
+
+The Nigeria Tax Act 2025 uses sections 128–129 for definitions of bills of exchange and promissory notes **for purposes of Chapter Five** (taxation of dutiable instruments). These definitions must not be substituted for the Bills of Exchange Act's negotiability test or treated as a general definition governing every loan contract. Section numbering correction already recorded remains: s.128 bill of exchange; s.129 promissory note. Source: https://www.nrs.gov.ng/uploads/NIGERIA_TAX_ACT_2025_ef6bb812a5.pdf.
+
+### Working conclusion and next steps
+
+No external video is required to continue the independent legal and documentary research. The current conclusion remains: ordinary retail loan origination by purchase of a borrower's promissory note is **not established by the reviewed evidence**; special corporate CP and export-finance examples demonstrate that note purchases/use can occur in other contexts. Next work: (1) verify whether CBN's 2009 BA/CP guideline remains current or was superseded; (2) finish primary-source verification of IFRS 9 recognition, classification and derecognition and carefully separate accounting derecognition from legal assignment; (3) complete a document-by-document comparison of public Nigerian retail loan terms already collected; (4) consolidate the Nigeria–UK evidence matrix and research gate. Access Bank and UBA requests remain pending; no follow-up outreach. No interviews, script or production.
