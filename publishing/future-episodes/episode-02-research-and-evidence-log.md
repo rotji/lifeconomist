@@ -977,3 +977,69 @@ Sources:
 5. Move to UK comparison only after these Nigerian evidence gaps are properly bounded.
 
 No script, production or interviews at this stage.
+
+
+## 2026-12-28 — Further Nigerian tax-administration circular review and Bills of Exchange Act history checkpoint
+
+### 1. New primary administrative source: NRS Information Circular 2026/04
+
+**Source:** [Nigeria Revenue Service, Information Circular No. 2026/04 — Clarification on Dutiable Instruments, published 29 June 2026](https://www.nrs.gov.ng/uploads/INFORMATION_CIRCULAR_ON_CLARIFICATION_ON_DUTIABLE_INSTRUMENTS_30_05_2026_98e1159e24.pdf).
+
+The circular expressly says it replaces FIRS Information Circular No. 2021/12 of 3 June 2021 and provides guidance on Chapter Five and the Ninth Schedule of the Nigeria Tax Act 2025. It confirms the administration of stamp duties between companies and individuals/corporate entities by NRS, and between individuals/unincorporated parties by the relevant State/FCT tax authority. It describes the 30-day stamping obligation and the evidentiary consequence for unstamped dutiable instruments.
+
+**Instrument definitions and loan capital guidance:**
+- The circular describes a bill of exchange as including drafts, orders, cheques and letters of credit.
+- It describes a promissory note for tax purposes as a written document (other than a bank note) containing a promise to pay any sum of money.
+- It describes loan capital in broad administrative language, excluding overdrafts, loans of not more than 12 months and qualifying on-lending loans.
+- Its illustration uses a company debenture with a five-year tenor (0.125% duty), a ten-month debenture (excluded), a bank overdraft (excluded), and a loan obtained for onward disbursement (with the beneficiary liable under the proviso).
+- Its schedule lists promissory notes at 0.1% ad valorem but leaves the person-liable field blank; do not infer a named liable party from the circular's separate examples.
+- It says ordinary agreements/contracts of all types are generally subject to a fixed ₦1,000 duty, subject to listed exclusions. Whether a particular loan document is chargeable under this general agreement entry, a specific instrument entry, or an exemption requires document-specific tax analysis; do not assume that every loan agreement is charged under every category or double-count duties.
+
+**Important source-text comparison:** the CTC's section 136(1) says loan capital of a company is charged; section 136(2) defines loan capital by reference to debenture stock, other stock, funded debt or debt raised by a corporation, company or body of persons formed/established in Nigeria, with exclusions. The NRS circular's summary uses the phrase “any person, formed or established in Nigeria” but its worked example is a company and the statutory CTC remains the primary law. Where the circular's shorthand is broader than the Act's wording, cite the Act and avoid expanding the legal scope beyond the statutory text. The CTC Ninth Schedule lists the borrower as liable for ordinary loan-capital duty; the circular's “beneficiary of the disbursement” explanation is consistent with the specific on-lending proviso in the Act, but should not be generalised to every ordinary borrower without checking the relevant entry and transaction.
+
+**What this circular does not establish:** It does not state that a bank purchases a borrower's promissory note when granting a loan. Its stamp-duty classification of a promissory note is a tax-administration rule, not proof that a particular loan covenant satisfies the Bills of Exchange Act or that a transfer/purchase occurred.
+
+### 2. Reconciliation of Nigeria Tax Act source versions
+
+The National Assembly Gazette CTC (Act No. 7, Gazette No. 117, 26 June 2025; commencement 1 January 2026) remains the working statutory text for this project. The CTC's relevant provisions are:
+- s123 charge of duties;
+- s124 manner of denoting duty;
+- s125 obligation to stamp;
+- s126 admissibility of evidence;
+- s127 bill of exchange;
+- s128 promissory note;
+- s136 duty on loan capital;
+- s137 marketable security;
+- s138 appraisements.
+
+The NRS-hosted Act PDF surfaced by search has a differently edited/renumbered Chapter Five presentation (including references to s124 and the Eighth Schedule). However, the NRS's own Circular 2026/04 cites **s123**, Chapter Five and the **Ninth Schedule**, aligning with the National Assembly CTC on those key references. This is an additional reason not to rely on the NRS-hosted PDF's extracted/edited text in isolation. Retain the discrepancy as a source-quality issue; do not speculate on its cause.
+
+### 3. Bills of Exchange Act — what is and is not verified
+
+The PLAC-hosted Act text confirms:
+- The Act is the 1917 No. 38 enactment.
+- The text includes an amendment marker **[1964 No. 20]** in section 2's interpretation provision and another amendment marker in the crossed-cheques provisions.
+- Sections 85–91 set out the promissory-note definition, delivery, joint and several notes, presentment, maker liability and application of Part II provisions to notes.
+- Section 85 is the correct statutory definition; a 2026 secondary article incorrectly refers to section 83, so do not repeat that mis-citation.
+- CAMA 2020 section 97 separately addresses bills of exchange and promissory notes made, accepted or endorsed on behalf of a company, referring back to the Bills of Exchange Act. This is a company-signature rule, not a general amendment of the Act's promissory-note test.
+
+**Legislative-history status:** the PLAC text and the Nigeria Law Check transcription both identify their source as LFN 2004, law as at 31 December 2002. No post-2002 amendment or repeal specifically changing the Bills of Exchange Act was located in this research pass. That is **not** proof that no such amendment exists; a comprehensive Gazette/official legislative-history search remains outstanding. Describe the Act as the LFN 2004 text located, with 1964 amendment markers, rather than certify it as a fully current consolidated text.
+
+Sources:
+- [PLAC Bills of Exchange Act, Cap. B8](https://placng.org/lawsofnigeria/print.php?sn=50)
+- [Nigeria Law Check, Bills of Exchange Act s85](https://nigerialawcheck.com/laws/bills-of-exchange-act-cap-b8/85)
+- [Companies and Allied Matters Act 2020, s97 (secondary transcription)](https://ng.brownledger.com/companies-and-allied-matters-act-2020/)
+- [NRS Information Circular 2026/04](https://www.nrs.gov.ng/uploads/INFORMATION_CIRCULAR_ON_CLARIFICATION_ON_DUTIABLE_INSTRUMENTS_30_05_2026_98e1159e24.pdf)
+- [National Assembly Gazette CTC, Nigeria Tax Act 2025](https://nass.gov.ng/documents/download/11249)
+
+### 4. Revised next action
+
+The core statutory and tax-administration review is now sufficiently advanced to begin a structured Nigeria evidence matrix, while keeping the remaining legislative-history check open. Matrix rows should separate:
+1. ordinary consumer personal loans (e.g. GTBank QuickCredit, Access/UBA public consumer products);
+2. salary-backed/digital micro-loans;
+3. overdrafts;
+4. cash-backed loans;
+5. SME/corporate term loans and debentures;
+6. microfinance loans.
+
+For each, record the actual borrower-facing document, any separate note, repayment covenant, security, assignment/transfer language, stamping/tax category, and what evidence would establish an actual sale/purchase. Do not infer one product's structure from another. Continue without waiting for Access Bank/UBA. No script, production or interviews.
