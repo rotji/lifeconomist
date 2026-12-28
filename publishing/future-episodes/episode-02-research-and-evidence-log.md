@@ -1663,3 +1663,24 @@ Created [Episode 02 Security, Securities and Accounting Analysis](episode-02-sec
 **Interpretation:** a borrower's repayment covenant can create a contractual receivable; collateral secures repayment; a regulated security classification is a separate statutory question; accounting recognition is a separate accounting question; a later assignment/securitisation is distinct from origination. The original video's claim cannot be inferred from the broad word “security”, a bank loan asset, or a deposit credit.
 
 **Open items:** authoritative current Nigerian Bills of Exchange Act/amendment history; Daylight MFB specimen's actual use/delivery; Access Bank commercial-paper clause; Sterling operative invoice-discounting contract; specialist UK analysis of RAO article 77 and promissory notes; IFRS 9 derecognition requirements. No interviews, script or production.
+
+
+## 2026-12-28 — Nigerian legal/documentary gap review and UK/IFRS follow-up
+
+Created [Episode 02 Legal and Documentary Gap Review](episode-02-legal-documentary-gap-review.md).
+
+**Nigeria — Bills of Exchange Act:** PLAC's LFN 2004 reproduction provides ss85–86 and 90 (promissory-note definition, delivery and maker's undertaking). PLAC states the LFN 2004 compilation is based on laws as at 31 December 2002 and has not been updated as a complete compilation. A definitive official current consolidated text/amendment history was not located. Do not claim that no later amendments exist.
+
+**Daylight MFB:** the public blank loan-request PDF contains a separate “PROMISORY NOTE” heading and repayment promise, but the form appears old and has no clear revision date. Its wording leaves questions about fixed/determinable payment time and payee formulation; blank form, offer-letter incorporation, completion and delivery prevent a definitive s85 conclusion. Current use, legal status and negotiation/assignment remain unknown.
+
+**Access Bank:** Instant Business Loan terms describe a time loan and contain a clause allowing the lender to convert the facility to overdrafts, advances, commercial papers and other money-market instruments. The terms do not explain mechanics or establish borrower issuance/purchase of a note. Access separately describes invoice discounting as working-capital finance and factoring as sale of receivables/accepted invoices at a discount without recourse; operative contracts remain needed.
+
+**Sterling:** public Invoice Discount Facility description calls it a specialised revolving line of credit for working capital against receivables, with repayment from collections. This supports a lending description, not a proven outright invoice sale; operative agreement remains unavailable.
+
+**UK RAO:** article 77(1)(f) covers other instruments creating/acknowledging indebtedness; article 77(2)(b) expressly excludes cheques and other bills of exchange, banker’s drafts and letters of credit (with statutory qualification). Promissory notes are separately treated in the Bills of Exchange Act 1882. Whether a particular note falls within RAO article 77 remains a specialist construction question; do not assume the bill-of-exchange exclusion automatically answers it.
+
+**IFRS 9:** HMRC's CFM21900 summary describes recognition when party to contractual provisions and derecognition on expiry of contractual cash-flow rights or qualifying transfer. Transfer analysis includes contractual rights/pass-through, risks and rewards, control and continuing involvement. Accounting derecognition is not synonymous with legal assignment or merely labelling a transaction a sale.
+
+**Conclusion:** the reviewed evidence now contrasts lending against receivables (Sterling's public description) with a separate factoring product expressly described by Access as a receivables sale without recourse. Neither, nor the Daylight form or Access conversion clause, establishes the general claim that ordinary borrowers issue notes purchased by banks at loan origination.
+
+**Next:** seek authoritative Nigerian statutory currency confirmation; request current blank Daylight form and practice clarification; obtain Access factoring/IDCP and Sterling invoice-discount operative agreements; obtain specialist UK note/RAO analysis; review IFRS 9 text before transaction-specific derecognition claims. No interviews, script or production.
