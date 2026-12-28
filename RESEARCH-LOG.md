@@ -1348,3 +1348,8 @@ Bank of England explains that commercial banks create deposits when they make lo
 ## 2026-12-28 — Episode 02 UK comparison, Part 2 documented
 
 Created [Episode 02 UK Research Part 2](publishing/future-episodes/episode-02-uk-research-part-2.md), recording mortgage deeds/security, overdraft and credit-card agreements, legal/equitable assignment, loan-note assignment case examples, and securitisation of existing receivables. The analysis distinguishes loan origination, collateral security, later assignment/transfer and securitisation. Public evidence reviewed does not establish general purchase of borrower promissory notes at ordinary UK consumer-loan origination. Next: consolidate Nigeria/UK findings and test the video's use of “security”; no interviews, script or production.
+
+
+## 2026-12-28 — Episode 02 conceptual analysis checkpoint
+
+Created `publishing/future-episodes/episode-02-security-securities-accounting-analysis.md`. This records the distinction between negotiable instruments, contractual receivables, collateral, regulated securities and accounting financial assets; the Nigerian Investments and Securities Act 2025's treatment of corporate notes and specialised government-body promissory-note issuance; UK RAO article 77/FCA PERG; IFRS 9/IAS 32; and Bank of England's explanation of deposit creation through lending. Main conclusion: neither a loan asset nor a deposit credit nor a collateral charge proves that a borrower issued a negotiable note purchased by the bank. Next: resolve the remaining legal/documentary gaps and verify IFRS derecognition and UK note classification before scripting.
