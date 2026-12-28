@@ -162,3 +162,19 @@ Editorial controls:
 - **Outreach pause:** no further bank/lender emails, reminders or contact-form submissions while existing requests remain unanswered. Access Bank and UBA remain pending; GTBank has responded. Reopen only if a recipient replies and a response is needed, or the user expressly changes the instruction.
 - **Interviews:** excluded from the current Episode 02 workflow.
 - **Script/production:** not approved yet. Continue evidence-led research and update the repository before moving stages.
+
+
+## 7. Counterargument stress-test update — important positive evidence
+
+The earlier matrix's qualified conclusion survives, but it must now explicitly acknowledge stronger positive evidence:
+
+- **Commercial paper:** CBN's 18 November 2009 BA/CP Guidelines define CP as an unconditional promise to pay (s2.1.2), require a Commercial Paper Note in the issue documents (s4.2), permit banks to invest, and say a bank investing its own funds records the CP investment on balance sheet and treats it as a loan (s3(b)(iv)). The guidelines address CP purchase/resale and accounting treatment (ss18.4–18.6). FMDQ describes CPs as corporate-issued promissory-note money-market instruments; eligible institutional investors can invest and quoted CPs can trade in the secondary market. Sources: https://www.cbn.gov.ng/OUT/2009/PUBLICATIONS/BSD/GUIDELINE%20ON%20BA%20CP%20%2016.11.%202009.PDF ; https://fmdqgroup.com/exchange/wp-content/uploads/2022/02/Commercial-Papers-FAQs-Jan-2020.pdf.
+- **Bankers' acceptances:** the CBN defines a BA as a draft drawn on and accepted by a bank, with title transferable by endorsement; investors may purchase these obligations at a discount. This is a distinct bank-accepted bill/trade-finance mechanism, not a borrower promissory note purchased by the bank. Same CBN source, s2.1.1.
+- **Discount-window instruments:** CBN's 28 October 2008 Expanded Discount Window guidelines list guaranteed CPs/promissory notes among eligible instruments and describe outright advances and repos for bank liquidity. This is institutional central-bank liquidity, not ordinary retail loan origination. Source: https://www.cbn.gov.ng/OUT/CIRCULARS/BOD/2008/CIRCULAR%20AND%20GUIDELINES%20ON%20THE%20EXPANDED%20DISCOUNT%20WINDOW.PDF.
+- **Specialised loan with a note:** *Beloxxi & Company Ltd & Anor v South Trust Bank & Ors* [2014] NGCA 27 records a corporate export-finance loan with a promissory note and letter agreement; a guarantor later paid and obtained subrogation/assignment rights. Source: https://sheriahub.com/cases/ng/caselaw/beloxxi-company-limited-anor-v-south-trust-bank-ors-l-894-of-2012-2014-ngca-27-27-february-2014.
+- **Draft warning:** CBN's 11 September 2019 BA/CP guideline PDF is visibly marked DRAFT; do not treat it as operative without confirmation. Source: https://www.cbn.gov.ng/Out/2019/BSD/GUIDELINES%20ON%20ISSUANCE%20AND%20TREATMENT%20OF%20BAs%20and%20CPs_September%202019.pdf.
+
+**Revised reading:** Banks can buy/invest in corporate promissory-note instruments such as CPs; some specialised lending transactions include borrower notes; BAs and discount-window operations are additional instrument-based mechanisms. These are valid special cases, but they do not establish that ordinary Nigerian/UK retail personal loans are generally originated by the bank purchasing a note issued by the consumer. The evidence remains **not established for ordinary retail origination**, not “never happens.”
+
+A UK Financial Ombudsman decision, DRN-3152899, is a separate consumer misconception example: a borrower could not unilaterally discharge an existing loan by sending a self-issued promissory note; the decision says the note was a promise to pay, not money/legal tender. It does not speak to origination. Source: https://www.financial-ombudsman.org.uk/decision/DRN-3152899.pdf.
+
