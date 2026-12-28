@@ -1150,3 +1150,16 @@ Reviewed the bank-hosted Union Bank cash-backed facility PDF and the Daylight Mi
 - **Comparison:** the documents differ by institution type and product. Union Bank's reviewed form is a loan offer with repayment and collateral terms; Daylight's form explicitly includes a promissory-note section. Neither proves that a lender purchased a note from the borrower. Do not generalise either example to all Nigerian lending.
 
 **Next:** verify the exact CBN Consumer Protection Regulations 2019 clauses/current status, then read the relevant Nigeria Tax Act 2025 chargeable-instrument and loan-capital provisions/schedules. Preserve the distinction between tax treatment, negotiability, collateral, assignment and purchase. Access Bank/UBA replies remain non-blocking; no interviews, script or production yet.
+
+
+## 2026-12-28 — Correct statutory numbering and verify CBN consumer-protection clauses
+
+A direct line-by-line check of the official National Assembly-hosted Nigeria Tax Act 2025 Gazette copy identified an error in the preceding checkpoint. **Correct numbering:** s127 bill of exchange; s128 promissory note (both for Chapter Five tax purposes); s136 duty on loan capital (with exclusions for overdrafts and loans not exceeding 12 months, plus an on-lending rule); s137 marketable security; s138 appraisements. The Act states commencement on 1 January 2026. The Ninth Schedule lists promissory notes at 0.1% ad valorem and loan capital at 0.125%, subject to the full charging provisions and schedule conditions. The s128 tax definition is expressly purpose-limited and is not the Bills of Exchange Act negotiability test. The previous entry reversing sections 128/129 and shifting 137/138 is superseded.
+
+Source: official Gazette, Nigeria Tax Act 2025, Act No. 7 of 2025, National Assembly-hosted copy: https://www.nass.gov.ng/documents/download/11249.
+
+Rechecked the official CBN Consumer Protection Regulations 2019. Relevant exact clauses include 4.1.1–4.1.6 (document clarity/durability, oral explanation where needed, written disclosure and explanation of technical terms); 4.3.1, 4.3.4–4.3.6 (pre-contract disclosure, consumer-loan KFS, two-day draft review unless waived in writing, three-working-day cooling-off unless waived in writing); 4.4.3–4.4.4 (minimum credit-contract content and free monthly loan statements); 4.5.1 (specific credit-facility disclosures); and 5.2.2–5.2.3 (repayment-capacity and credit-history checks).
+
+The CBN's 8 February 2024 letter calls Revised Consumer Protection Regulations 2.0 an exposure draft. CBN's reforms page and a 27 November 2025 CBN circular reference the 2019 Regulations, supporting the view that the 2019 instrument was still being relied on by CBN in late 2025. Continue checking for any final replacement instrument before making an unqualified current-status claim.
+
+**Next:** finish reading relevant Nigeria Tax Act charging provisions and Ninth Schedule carefully; verify whether any later CBN final revised instrument has been issued; then proceed to the UK comparison only after Nigeria's document and legal analysis is sufficiently grounded. GitHub remains the canonical work record.
