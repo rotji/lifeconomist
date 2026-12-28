@@ -1163,3 +1163,12 @@ Rechecked the official CBN Consumer Protection Regulations 2019. Relevant exact 
 The CBN's 8 February 2024 letter calls Revised Consumer Protection Regulations 2.0 an exposure draft. CBN's reforms page and a 27 November 2025 CBN circular reference the 2019 Regulations, supporting the view that the 2019 instrument was still being relied on by CBN in late 2025. Continue checking for any final replacement instrument before making an unqualified current-status claim.
 
 **Next:** finish reading relevant Nigeria Tax Act charging provisions and Ninth Schedule carefully; verify whether any later CBN final revised instrument has been issued; then proceed to the UK comparison only after Nigeria's document and legal analysis is sufficiently grounded. GitHub remains the canonical work record.
+
+
+## 2026-12-28 — Final Gazette verification of Nigeria Tax Act numbering and schedule scope
+
+A direct check of the official National Assembly-hosted Gazette arrangement and operative text establishes the correct numbering: **s127 bill of exchange; s128 promissory note; s136 duty on loan capital; s137 marketable security; s138 appraisements.** Section 128's definition is expressly for Chapter Five tax purposes. This final Gazette check supersedes earlier contradictory notes in the research chronology; use the Gazette rather than conflicting search snippets or secondary summaries.
+
+The Ninth Schedule lists bill of exchange of other kinds at 0.10% ad valorem and promissory notes (cross-referenced to bills of exchange) at 0.10%. Loan-capital duty is 0.125%, with listed exclusions including bank overdrafts, loans not exceeding 12 months and on-lending arrangements. Section 136 is framed around loan capital of a company and debt raised by a corporation/company/body established in Nigeria; do not apply it indiscriminately to ordinary individual consumer loans. A tax/stamp-duty category or rate does not prove that a particular loan covenant is a negotiable promissory note or that a bank purchases it.
+
+Official source: https://www.nass.gov.ng/documents/download/11249 (Nigeria Tax Act 2025, Act No. 7, Gazette No. 117, 26 June 2025).
