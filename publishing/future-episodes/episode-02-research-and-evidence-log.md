@@ -1684,3 +1684,14 @@ Created [Episode 02 Legal and Documentary Gap Review](episode-02-legal-documenta
 **Conclusion:** the reviewed evidence now contrasts lending against receivables (Sterling's public description) with a separate factoring product expressly described by Access as a receivables sale without recourse. Neither, nor the Daylight form or Access conversion clause, establishes the general claim that ordinary borrowers issue notes purchased by banks at loan origination.
 
 **Next:** seek authoritative Nigerian statutory currency confirmation; request current blank Daylight form and practice clarification; obtain Access factoring/IDCP and Sterling invoice-discount operative agreements; obtain specialist UK note/RAO analysis; review IFRS 9 text before transaction-specific derecognition claims. No interviews, script or production.
+
+
+## 2026-12-28 — Institutional outreach pause
+
+**User decision:** Do not send further emails, contact-form submissions, or follow-up requests to banks or other lenders while the existing requests remain unanswered. Access Bank and UBA requests remain pending. GTBank is the exception so far: it has responded consistently, and its public QuickCredit information has been reviewed. No new outreach is authorised by this research plan.
+
+**Operating rule:** Continue with independent public-source research, legal/regulatory materials, published lender documents, court decisions and accounting standards. Do not treat silence as evidence for or against any legal proposition. Do not send reminders or broaden the outreach list merely to fill documentary gaps. Reconsider contact only if an institution replies and a response is needed, or the user expressly changes this instruction.
+
+**Research consequence:** Record unanswered-document questions as **Unknown / pending response**, not as proof that a document does not exist or is not used. Preserve the distinction between “not located in public materials reviewed” and “confirmed not used by the lender.”
+
+**Next research work:** continue verifying IFRS 9 derecognition and the UK regulatory classification of promissory notes; then prepare a Nigeria–UK evidence matrix with source quality, confidence, limitations and unresolved questions. No interviews, script or production.
