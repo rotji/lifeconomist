@@ -1123,3 +1123,19 @@ Continued the Nigeria-first research for Episode 02, *When You Take a Bank Loan,
 **Next research action:** Verify the current authoritative Nigerian Bills of Exchange Act text and amendment history; then compare its formal requirements with the real lender documents already located. Continue checking the tax Act provisions/schedules and CBN rule status. Bank replies may be incorporated if received, but are not a blocker.
 
 **Standing workflow rule confirmed by the user:** document every meaningful research finding, decision, source correction, uncertainty and next action in GitHub before moving to the next stage. GitHub is the canonical continuity record for resuming work without repeating investigations. No interviews at this stage; no script or production until the evidence gates are met.
+
+
+## 2026-12-28 — Episode 02: Nigerian Bills of Exchange Act and case-law research
+
+Reviewed the PLAC 2004 Laws of Nigeria text of the Bills of Exchange Act (Cap. B8). It reproduces the 1917 Act and displays an amendment reference to 1964 No. 20. PLAC's FAQ confirms the LFN 2004 compilation is revised only to 31 December 2002 and has not been updated as a compilation. No later amendment/repeal was identified in this search, but the post-2002 legislative history remains open; do not claim a conclusive current-status verification.
+
+Key provisions recorded in the Episode 02 evidence log: s2 definitions of delivery, holder and issue; s85 promissory-note formal requirements; s86 delivery to payee/bearer; s90 maker liability; s91 application of relevant bill provisions to notes; and ss31–32 on negotiation/endorsement/delivery as relevant through s91. A loan repayment covenant should not be labelled a negotiable promissory note without testing the actual wording and all relevant requirements.
+
+Three case-law leads were reviewed and documented with limits:
+- *Beloxxi & Company Ltd & Anor v South Trust Bank & Ors* [2014] NGCA 27: a specific corporate/export-finance loan included a separate promissory note and letter agreement; a guarantee/subrogation and later assignment of loan documents were also involved. The decision is useful to distinguish the note, loan, guarantee, subrogation and assignment; it does not prove ordinary retail bank lending is a purchase of borrower notes.
+- *F.S.B. International Bank Ltd v Imano Nigeria Ltd & Anor* (SC 25/1995, 6 July 2000): borrower-issued notes to a seller and bank confirmation/signatures were disputed; the Supreme Court allowed the appeal because the bank had a real defence requiring trial. It is not a final merits ruling that the bank guaranteed/endorsed the notes.
+- *Chief Obaseki v African Continental Bank Ltd & Anor* (FSC 538/1963, 17 November 1965): signature per procuration and actual authority; useful only for agency/signature questions.
+
+**Interpretive update:** Separate promissory notes do occur in some Nigerian corporate-credit transactions, but the cases do not establish universal practice or a general “bank purchases the note” mechanism. The note's creation/delivery at origination must be kept separate from any later transfer/assignment/subrogation.
+
+**Next:** test the Union Bank and Daylight MFB public forms against ss85–86, including whether a payee and delivery are evidenced; then verify exact CBN consumer-protection provisions/current status and relevant Nigeria Tax Act provisions/schedules. Access Bank and UBA replies remain non-blocking. No interviews; no script/production yet.
