@@ -1110,3 +1110,16 @@ All three uploads are user-confirmed. These URLs are now preserved in the [Bank 
 - **Nigeria Tax Act correction:** Corrected the earlier research-log reference: section 129, not section 128, is the Act's promissory-note provision for Chapter Five purposes. Section 128 concerns bills of exchange in that tax chapter. Keep the tax definition distinct from the general negotiable-instrument analysis under the Bills of Exchange Act.
 - **Next work:** Verify the authoritative current Nigerian Bills of Exchange Act text and amendments; recheck exact CBN regulatory wording and status; read relevant Nigeria Tax Act provisions/schedules; then compare authentic public lender forms already located. Access Bank and UBA responses can be integrated later.
 - **Guardrails:** No interviews at this stage; no unsupported claim that a bank purchases a promissory note; unknown means unknown, not non-existence. GitHub remains the canonical continuity record, and meaningful findings/corrections/decisions/next actions are to be documented before moving on.
+
+
+## 2026-12-28 — Episode 02 research checkpoint and documentation rule
+
+Continued the Nigeria-first research for Episode 02, *When You Take a Bank Loan, What Exactly Are You Signing?* Access Bank and UBA requests remain unanswered, but the user decided not to wait for them before proceeding with independent legal/regulatory research.
+
+**Material statutory correction:** The Nigeria Tax Act 2025 provisions were checked again against the official National Assembly Gazette. Section 128 concerns bills of exchange; section 129 concerns promissory notes. The section 129 definition is expressly for Chapter Five (taxation of dutiable instruments) and must not be treated as the general Bills of Exchange Act test for a negotiable promissory note. Earlier references assigning the tax promissory-note definition to section 128 are superseded.
+
+**Research position:** The CBN 2019 credit-facility circular prescribes repayment undertaking wording in covered offer letters/loan agreements; it does not establish that every borrower issues a negotiable note or that the bank purchases one. The CBN Consumer Protection Regulations 2019 provisions on disclosure, KFS, contract review/cooling-off and credit-contract information require exact clause/status verification before any script-level claim. The 2024 revised-regulations document located is an exposure draft, not proof of enacted replacement rules. Union Bank's cash-backed form and Daylight Microfinance Bank's form remain limited product/institution examples requiring provenance, currentness and legal-effect checks.
+
+**Next research action:** Verify the current authoritative Nigerian Bills of Exchange Act text and amendment history; then compare its formal requirements with the real lender documents already located. Continue checking the tax Act provisions/schedules and CBN rule status. Bank replies may be incorporated if received, but are not a blocker.
+
+**Standing workflow rule confirmed by the user:** document every meaningful research finding, decision, source correction, uncertainty and next action in GitHub before moving to the next stage. GitHub is the canonical continuity record for resuming work without repeating investigations. No interviews at this stage; no script or production until the evidence gates are met.
