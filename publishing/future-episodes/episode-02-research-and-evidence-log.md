@@ -1648,3 +1648,18 @@ Created [UK Research Part 2](episode-02-uk-research-part-2.md), covering HM Land
 **UK conclusion remains qualified:** reviewed public documents do not establish that ordinary personal loans, mortgages, overdrafts or credit cards are generally originated by purchasing borrower-issued promissory notes. This is a targeted public-source review, not an exhaustive survey of private contracts or every lender. Geographic scope of Land Registry mortgage guidance is England and Wales; do not generalize to Scotland or Northern Ireland.
 
 **Next:** reconcile Nigeria/UK evidence matrix; inspect the original video's use of “security”; verify UK specified-investment definitions if relevant; keep accounting recognition distinct from legal transfer; preserve unresolved Nigerian statutory/document gaps. No interviews, script or production.
+
+
+## 2026-12-28 — Security, securities and accounting analysis
+
+Created [Episode 02 Security, Securities and Accounting Analysis](episode-02-security-securities-accounting-analysis.md). The analysis distinguishes (1) negotiable promissory notes, (2) contractual debt receivables, (3) collateral/security interests, (4) regulated securities/investments and (5) accounting financial assets.
+
+**New Nigerian primary-law finding:** the Investments and Securities Act 2025 (Act No. 2; Gazette dated 25 March 2025) defines “securities” to include specified corporate notes and separately defines promissory note. Sections 268–307 govern issuance of securities by government bodies/agencies; s278 addresses promissory notes under that Part. Part XVI-B addresses corporate/supranational debt securities. This does not establish that every private retail borrower's repayment covenant is a capital-market security or that a bank purchases such a note at loan origination. Instrument, issuer, statutory context, issuance/offer and applicable SEC rules matter.
+
+**UK framework:** RAO 2001 article 77 includes specified instruments creating/acknowledging indebtedness, subject to exclusions; FCA PERG 2.6 explains the categories. Do not conclude categorically that every promissory note is or is not a specified investment without analysing the actual instrument and interaction with Bills of Exchange Act 1882.
+
+**Accounting:** IFRS 9 recognition occurs when an entity becomes party to the contractual provisions; IAS 32 defines financial assets by contractual rights to receive cash or another financial asset and lists loans receivable and notes receivable as examples. Recognition of a loan receivable does not prove a separate negotiable note or purchase of a note. Bank of England explains deposits created through lending as a bank liability matched by a loan asset; this is monetary/accounting mechanics, not proof of a note purchase.
+
+**Interpretation:** a borrower's repayment covenant can create a contractual receivable; collateral secures repayment; a regulated security classification is a separate statutory question; accounting recognition is a separate accounting question; a later assignment/securitisation is distinct from origination. The original video's claim cannot be inferred from the broad word “security”, a bank loan asset, or a deposit credit.
+
+**Open items:** authoritative current Nigerian Bills of Exchange Act/amendment history; Daylight MFB specimen's actual use/delivery; Access Bank commercial-paper clause; Sterling operative invoice-discounting contract; specialist UK analysis of RAO article 77 and promissory notes; IFRS 9 derecognition requirements. No interviews, script or production.
