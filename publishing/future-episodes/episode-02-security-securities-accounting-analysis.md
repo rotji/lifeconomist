@@ -117,3 +117,42 @@ The original video's possible conflation is now clearer:
 6. If the original video alleges that a particular borrower note is a regulated security, require the actual instrument, issuer, offer/transfer evidence and relevant statutory provision.
 
 No interviews, script, storyboard or production at this stage. Continue evidence-led research and update the main evidence log before moving to production.
+
+
+## 2026-12-28 — IFRS 9 derecognition and UK Article 77 verification
+
+### IFRS 9: initial recognition is not the same question as a later purchase or sale
+
+**Authoritative standard text checked:** Australian Accounting Standards Board (AASB) AASB 9, Chapter 3, which reproduces the IFRS 9 financial-asset recognition and derecognition requirements: https://standards.aasb.gov.au/node/3986. The IFRS Foundation's own post-implementation review paper also summarises the IFRS 9 derecognition model: https://www.ifrs.org/content/dam/ifrs/meetings/2022/september/iasb/ap3-other-matters-raised-in-pir-feedback.pdf.
+
+Key provisions in the AASB 9/IFRS 9 text:
+- **3.1.1 — initial recognition:** an entity recognises a financial asset or liability when, and only when, it becomes party to the instrument's contractual provisions.
+- **3.2.3 — derecognition:** a financial asset is derecognised only when contractual cash-flow rights expire, or the asset is transferred under 3.2.4–3.2.6 and the transfer qualifies.
+- **3.2.4–3.2.5 — transfer:** transfer may involve transferring contractual rights to cash flows, or retaining those rights while assuming a qualifying pass-through obligation. The pass-through conditions include limits on payment obligations, restrictions on sale/pledge, and prompt remittance.
+- **3.2.6–3.2.9 — risks, rewards and control:** assess whether substantially all risks/rewards are transferred or retained; if neither, assess control. If control is retained, recognition continues to the extent of continuing involvement.
+- **3.2.10 — servicing:** an originator can derecognise a transferred asset yet retain a servicing role for a fee. Servicing alone therefore does not establish that the originator still owns the asset.
+- **3.2.15–3.2.17 — failed/partial derecognition:** where substantially all risks and rewards are retained, the asset remains recognised and consideration received is recognised as a financial liability; continuing involvement may require partial recognition.
+
+**Interpretation for this episode:** accounting recognition of a loan receivable when the lender becomes party to the loan contract is not evidence that the lender bought a promissory note from the borrower. Conversely, later accounting derecognition may follow a qualifying transfer of a contractual receivable even where the asset is not a negotiable promissory note. Accounting transfer/derecognition, legal assignment, negotiation of a negotiable instrument, collateral-taking and an outright purchase are related but distinct questions.
+
+A transaction-specific analysis would need the operative contract and transfer documents, identification of the asset/cash flows, consideration, recourse/guarantees, retained risks, transferee's practical ability to sell, and servicing/continuing-involvement terms. Do not infer a true sale merely from the words “sale”, “assignment” or “transfer” in a product summary.
+
+**Source limitation:** the AASB portal provides the full accessible text of AASB 9, an IFRS-converged standard; this research note is not a formal confirmation of the exact Nigerian-adopted text or any bank's accounting policy. Before making a Nigeria-specific accounting compliance claim, check the applicable Financial Reporting Council of Nigeria adoption/endorsement and the bank's published accounting policy.
+
+### UK RAO Article 77: what the primary text does and does not say
+
+**Primary legislation:** Financial Services and Markets Act 2000 (Regulated Activities) Order 2001, Article 77, point-in-time text checked: https://www.legislation.gov.uk/uksi/2001/544/article/77/2025-12-10. The current legislation search result also showed the text with changes known to be in force through 3 November 2026: https://www.legislation.gov.uk/uksi/2001/544/2026-02-23/data.xht?view=snippet&wrap=true.
+
+Article 77(1) covers debentures, debenture stock, loan stock, bonds, certificates of deposit and “any other instrument creating or acknowledging indebtedness”, subject to its exclusions and Article 78. Article 77(2)(b) excludes a cheque or other bill of exchange, a banker's draft or a letter of credit (with an express qualification for a bill of exchange accepted by a banker). The text does **not** expressly name promissory notes in that exclusion.
+
+**FCA perimeter guidance:** FCA PERG 2.6.11 describes Article 77 as the category of specified investments relating to private debt instruments, including its catch-all for instruments creating or acknowledging indebtedness; it distinguishes this from the public-sector debt category in Article 78. https://handbook.fca.org.uk/handbook/perg2/perg2s6
+
+**Careful interpretation / unresolved point:** a promissory note is a distinct instrument under the Bills of Exchange Act 1882, not simply another name for a bill of exchange. The fact that Article 77(2)(b) excludes bills of exchange does not, by itself, establish that every promissory note is excluded. Equally, Article 77's catch-all does not justify declaring every note a regulated debenture without analysing the instrument, issuer, terms, context, relevant exclusions and the regulated activity being considered. The sources reviewed do not settle the classification of a particular consumer borrower's note. Treat this as a specialist UK perimeter question requiring instrument-specific legal analysis, not as a settled general proposition.
+
+**Further distinction:** “specified investment” classification is not the same thing as proving that a bank purchased the instrument, nor does classification alone establish that a particular person carried on a regulated activity. The actual transaction and activity must be identified.
+
+### Updated research position
+
+The accounting and UK perimeter checks strengthen the central methodological rule: do not collapse a loan receivable, a contractual debt, a negotiable promissory note, a security interest, an assignment, a sale and a regulated investment into one category. The original claim must identify the actual instrument and transaction before legal or accounting labels can be applied.
+
+**Next:** prepare the Nigeria–UK evidence matrix with confidence labels and unresolved questions. Keep the Nigeria Bills of Exchange Act current-status caveat, the UK Article 77 note-classification caveat, and the absence of operative bank transfer documents visible. No further institutional outreach while existing requests are unanswered; no interviews, script or production.
