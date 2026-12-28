@@ -503,3 +503,20 @@ For Access Bank standard Personal Loan and UBA Personal Loan, request:
 Ask for documents only in a public, blank or formally releasable form. Do not request customer-specific executed contracts or personal information. Record the date, channel, department and exact response. A bank's failure to respond is not evidence that a particular instrument exists or does not exist.
 
 The next work product should be a document request and comparison record, followed by analysis of whichever complete pack is obtained first. No script approval follows merely from sending a request.
+
+
+## 15. Production constraint confirmed — no interviews at this stage
+
+**Decision confirmed by user (2026-12-28):** Episode 02 will not include newly recorded interviews at this stage. Do not plan, schedule, solicit or conduct interviews as part of the current research/production workflow unless the user later changes this decision.
+
+This does **not** weaken the evidence-led documentary approach. The current approach is:
+- use primary legal and regulatory sources, with exact citations and relevant passages shown on screen;
+- use authentic, publicly available bank product documents and blank specimen contracts where obtainable;
+- use official regulator/bank publications, court decisions and other attributable source material;
+- use real-world contextual footage or photographs only where relevant, properly licensed and not presented as proof of a legal claim;
+- use original explanatory graphics to clarify the legal and accounting mechanisms after they have been verified;
+- attribute every material claim and distinguish established facts, interpretation, limitations and unresolved questions.
+
+Do not substitute an interview with an invented expert voice, fabricated quotation, AI-generated person presented as real, or an out-of-context clip. Publicly available recorded statements or professional presentations are not to be sourced as interview substitutes at this stage; any later use of such clips requires a separate decision, rights/context review and user approval.
+
+The immediate next task remains obtaining blank, current and formally releasable loan-document specimens from Access Bank, then UBA. A document request is still in scope; an interview request is not.
