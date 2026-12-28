@@ -614,3 +614,69 @@ The purpose of the outreach is to obtain blank, current and formally releasable 
 
 **Next step:** Allow Access Bank and UBA time to respond. Review any reply or documents against the common checklist, update this log with the exact material received, and avoid repeating the same unanswered GTBank questions unless new evidence or a new contact route becomes available. No script, narration, storyboard or production is approved by this outreach update.
 
+
+
+## 18. Nigerian legal and regulatory framework — continuation checkpoint (2026-12-28)
+
+**Decision:** Do not wait for Access Bank or UBA before continuing Episode 02 research. Their requests remain open and can be incorporated later. Continue with independently available Nigerian primary law, CBN materials and public lender documents. No script or production is approved.
+
+### A. CBN Consumer Protection Regulations 2019 — provisions flagged for verification
+
+**Primary source:** [CBN Consumer Protection Regulations 2019 (PDF)](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf)
+
+The prior research review flagged provisions concerning clear and non-misleading customer documents, pre-contract disclosures, Key Facts Statements for consumer loans, review of draft contracts, cooling-off rights and minimum information in credit contracts (including tenor, interest, fees/charges, APR and complaint escalation).
+
+**Status and caution:** These are provisions identified in the 2019 text, not findings that any named bank complied or breached them. Before scripting, re-open the official PDF and verify each exact clause, wording, scope, waiver conditions, applicability to digital credit, and current legal status. A missing KFS on a public product webpage does not establish that a KFS was not supplied to an individual borrower.
+
+Official source: https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
+
+### B. 2024 revised-regulation exposure draft
+
+A CBN document titled *Exposure Draft of the Revised Consumer Protection Regulations 2.0*, dated 8 February 2024, was identified.
+
+**Classification:** Proposal/exposure draft, not evidence by itself that revised regulations were enacted. Do not cite proposed provisions as binding law unless a final instrument and commencement are located.
+
+### C. CBN prescribed repayment undertaking for credit facilities
+
+**Primary source:** [CBN — New Offer Letter Clause for Credit Facilities, 26 August 2019](https://www.cbn.gov.ng/out/2019/bsd/circular%20on%20new%20clause%20for%20credit%20facilities.pdf)
+
+The circular was previously reviewed as directing banks to include prescribed repayment-undertaking wording in covered offer letters/loan agreements, tied to signing and drawing on a facility, with related default and set-off provisions.
+
+**What it supports:** The regulator prescribed contractual repayment wording for the covered bank credit documentation.
+
+**What it does not support:** It does not establish that every borrower issues a negotiable promissory note, that the bank purchases such a note, or that all products use identical documentation. Recheck exact wording, addressees, scope and effective date against the PDF before scripting.
+
+### D. Nigeria Tax Act 2025 — section-number correction
+
+**Primary source:** [Nigeria Tax Act 2025 — National Assembly-hosted Gazette copy](https://www.nass.gov.ng/documents/download/11249)
+
+A correction is required to the earlier subsection of this log that described section 128 as the “Promissory Note” provision. The later review identified:
+- Section 128: bill of exchange definition (tax chapter context).
+- Section 129: promissory note definition, expressly for the purposes of Chapter Five.
+- Section 137: loan capital.
+- Section 138: instruments made for issuing marketable securities.
+- Commencement stated in the Act: 1 January 2026.
+
+**Interpretive safeguard:** The Chapter Five tax definition must not automatically be treated as the general Bills of Exchange Act definition of a negotiable promissory note, nor as proof that every loan agreement is a security or that a bank purchases it. The exact provisions and schedules must be checked in the official Gazette copy before any legal explanation is scripted.
+
+**Required housekeeping:** Correct the earlier section 128 reference wherever it appears in this evidence log; retain this note so the correction and its reason remain traceable.
+
+### E. Current research sequence and decision
+
+1. Continue verifying the Nigerian Bills of Exchange Act: authoritative text, amendment history, definition and formal requirements for promissory notes, including delivery and maker liability.
+2. Recheck the CBN 2019 Consumer Protection Regulations clause-by-clause and establish current status/scope; distinguish them from the 2024 exposure draft.
+3. Read the relevant Nigeria Tax Act 2025 provisions and schedules, keeping tax/stamp-duty definitions separate from negotiability and securities classification.
+4. Compare authentic public lender documents already located, including the Union Bank cash-backed facility form and Daylight Microfinance Bank loan form. Treat each as a limited product/institution example; verify provenance and date/currentness.
+5. Keep Access Bank and UBA outreach open. Add their responses if/when received; do not wait for them to continue independent research.
+6. Only after the legal and document analysis is sufficiently grounded, decide whether the Nigeria evidence supports a script and what UK comparison is still needed.
+
+### F. Editorial guardrails reaffirmed
+
+- No interviews at this stage.
+- No claim that a bank purchases a promissory note unless transaction-specific documents establish a purchase/transfer and its legal effect.
+- Do not equate a repayment covenant, promissory note, collateral/security instrument, assignment, debt-recovery agency appointment, loan asset or deposit liability.
+- Absence of a public document or a bank reply is **unknown**, not proof of non-existence.
+- Every chain/arrow diagram in future explanatory material must be followed by a plain-language paragraph explaining the mechanism.
+- Document meaningful research, corrections, decisions and next actions in this repository before moving to the next stage. GitHub is the canonical continuity record for this project.
+
+**Next action:** Verify the primary Nigerian statutory and regulatory texts, beginning with the Bills of Exchange Act and the exact CBN provisions. Do not start the script yet.
