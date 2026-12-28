@@ -168,3 +168,14 @@ The user has selected a **Nigeria-first** investigation, followed by UK comparis
 **No interviews at this stage (user decision, 2026-12-28).** Do not plan or conduct interviews as part of the current Episode 02 workflow. Do not substitute invented expert voices, fabricated quotations, AI-generated people presented as real, or out-of-context speaking clips. Any later change to this constraint requires a separate user decision.
 
 No script, storyboard, narration or production is approved. The research gates in the companion evidence log remain in force.
+
+
+## 11. Nigeria research close-out — 2026-12-28
+
+The Nigeria-first public-source assessment now covers consumer loans, overdrafts, cash-/asset-backed facilities, SME/corporate lending, microfinance, relevant CBN rules, the Bills of Exchange Act starting text, the Nigeria Tax Act 2025 and the Beloxxi Court of Appeal case. The companion evidence log contains the detailed source-by-source assessment and remaining limitations.
+
+**Important statutory correction:** The National Assembly-hosted Official Gazette confirms Nigeria Tax Act 2025 s127 (bill of exchange), s128 (promissory note, for Chapter Five tax purposes only), s136 (loan capital), s137 (instrument for issuing marketable securities) and s138 (appraisements). Commencement is 1 January 2026. Earlier conflicting section references are superseded.
+
+**Nigeria conclusion:** reviewed evidence does not establish that ordinary Nigerian bank loans are generally purchases of borrower promissory notes. Specific transactions may include separate promissory notes; assignments, subrogation and endorsements may occur in particular structures. The Bills of Exchange Act's current consolidated status remains not conclusively certified; Daylight's undated note form's current use/legal qualification is unknown; Access's commercial-paper conversion clause is ambiguous; and invoice-discounting legal form requires operative contracts. These limits must remain visible in any later script.
+
+**Decision:** Proceed to UK comparison. No interviews, script, storyboard, narration or production is approved.
