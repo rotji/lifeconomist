@@ -1343,3 +1343,8 @@ Bank of England explains that commercial banks create deposits when they make lo
 **Preliminary finding:** the first UK public personal-loan specimens describe conventional fixed-sum loan agreements and payment to the borrower's account; no separate borrower promissory note was located in the reviewed specimen text. This does not establish universal absence or settle all loan products. No evidence in this pass establishes that ordinary UK personal bank loans are generally purchases of borrower promissory notes.
 
 **Next:** examine UK mortgages, overdrafts/credit cards, assignment/receivables and securitisation, and court cases. Then prepare a Nigeria–UK comparison matrix. No interviews, script or production.
+
+
+## 2026-12-28 — Episode 02 UK comparison, Part 2 documented
+
+Created [Episode 02 UK Research Part 2](publishing/future-episodes/episode-02-uk-research-part-2.md), recording mortgage deeds/security, overdraft and credit-card agreements, legal/equitable assignment, loan-note assignment case examples, and securitisation of existing receivables. The analysis distinguishes loan origination, collateral security, later assignment/transfer and securitisation. Public evidence reviewed does not establish general purchase of borrower promissory notes at ordinary UK consumer-loan origination. Next: consolidate Nigeria/UK findings and test the video's use of “security”; no interviews, script or production.
