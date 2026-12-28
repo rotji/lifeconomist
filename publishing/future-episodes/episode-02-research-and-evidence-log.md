@@ -1156,3 +1156,88 @@ The downloadable four-page file reviewed does **not** include the full terms it 
 - Does GTBank assign or transfer QuickCredit receivables in the ordinary course, and if so what exactly is transferred?
 
 **Next research action:** pause expansion to further consumer banks for now. Resolve the Access STPL “conversion” clause and seek one complete current consumer-loan document pack (preferably Access STPL or UBA) if the banks respond. Then compare this consumer evidence with overdraft, cash-backed and corporate/SME facilities. Keep the conclusion narrow: the public consumer packs reviewed do not show a bank purchase of a borrower promissory note; the absence of a public note specimen is not proof none is used. No interviews, script or production yet.
+
+
+## 2026-12-28 — Nigeria evidence matrix, Part 2: overdrafts and cash-/asset-backed facilities
+
+### Scope
+
+Reviewed current public product pages and available bank-published forms/terms for UBA personal overdraft, Stanbic IBTC digital overdraft, Access Bank Cash-Backed Loan, UBA Asset-Backed Loan, and Union Bank Cash-Backed Facility (older public specimen). This is a document review, not a survey of all Nigerian banks and not a legal opinion. Public marketing pages, blank forms and older PDFs are not substitutes for the complete executed customer-specific facility/security documents.
+
+### A. Overdrafts
+
+**UBA Personal Overdraft**
+- Current product page: https://www.ubagroup.com/nigeria/personal-banking/loans-payments/overdraft/
+- Describes a short-term facility allowing an overdraft up to ₦3 million on a current account for up to six months.
+- Customer repays 5% of amount borrowed every 30 days when salary is paid; remaining outstanding amount is due at the end of six months.
+- Eligibility is salary-linked and requires a UBA account; product page says at least three months' salary payments through UBA.
+- No downloadable complete offer/facility agreement, security form or separate promissory note was located on the product page. Mark instrument/document question unknown.
+
+**Stanbic IBTC Digital Overdraft**
+- Bank-published terms: https://www.stanbicibtcbank.com/static_file/Nigeria/nigeriabank/Downloads/Overdraft_Ts%26Cs.pdf
+- PDF is an older publication (search indexing dates it around 2017); confirm whether it remains in use before describing it as current.
+- Defines the facility as an overdraft made available by marking a maximum credit limit on the customer's account.
+- Amounts drawn are due within 30 days; facility is payable on demand and bank may demand all amounts at any time without prior notice.
+- Payments apply first to interest, then fees/charges, then principal; bank may reduce limit on notice; set-off rights against other accounts; legal recovery and credit-bureau reporting.
+- No separate promissory note appears in the short terms document.
+- This illustrates a contractual account-credit facility and repayment obligation, not evidence of a bank purchase of a borrower note.
+
+**CBN disclosure guidance caution**
+- The CBN's April 21, 2026 revised Guide to Charges PDF includes an overdraft disclosure checklist (borrower identity, purpose, limit, APR, variable-rate notifications, late-payment policy, collateral, insurance, repayment/call-in rights and tenor), but the circular at the front expressly labels the document an **EXPOSURE DRAFT** and invited comments by May 8, 2026. Do not cite that checklist as a binding final rule.
+- The extant 2020 CBN Guide to Charges is separately hosted by CBN and took effect 1 January 2020. It replaces the 2017 Guide. No final 2026 replacement was established in this pass. The 2020 Guide is about charges and should not be misrepresented as a complete substantive overdraft-contract code.
+- Sources: https://www.cbn.gov.ng/out/2019/ccd/guide%20to%20charges%20by%20banks%20other%20financial%20and%20non-financial%20institutions%20eff%20jan%201%202020.pdf ; 2026 exposure draft https://www.cbn.gov.ng/Out/2026/CCD/Signed%20Guide%20to%20Charges%20April%202026.pdf.
+
+### B. Cash-/asset-backed facilities
+
+**Access Bank Cash-Backed Loan**
+- Current public page: https://www.accessbankplc.com/personal/borrowing/cash-backed-loan
+- Digital loan for Access customers with qualifying fixed-deposit investments; maximum tenor 12 months; advertised eligibility up to 85% of investment value and a ₦10m product cap.
+- Account is credited after successful request. Repayment is due every 30 days; loan becomes automatically due on pre-liquidation or maturity of the investment; repayment is automatically deducted. If the account is unfunded, recovery may be made from later inflows and/or the investment used as collateral.
+- Public page does not provide the complete accepted digital agreement, lien/charge form or a separate promissory note. Do not infer the legal form or perfection of security from the marketing page alone.
+- It is clearly described as a loan secured by a fixed-deposit investment, not a purchase of the customer's investment or a promissory note.
+
+**UBA Asset-Backed Loan**
+- Current public page: https://www.ubagroup.com/nigeria/personal-banking/loans-payments/asset-backed-loan/
+- Describes a secured credit facility against fixed deposits, Treasury Bills or Federal Government Bonds; tenor up to 12 months with rollover option; customer retains the investment and continues earning returns.
+- Listed documentation includes loan application, customer request letter, original investment certificate, letter of lien/set-off, memorandum of charge over investment, credit-bureau reports and CBN CRMS. FAQ also lists executed lien/set-off/charge and offer-letter acceptance.
+- This provides unusually clear evidence that the product is structured as a loan secured by a charge/lien over identified investments. It does not establish that UBA buys the customer's T-bill/bond or that the customer issues a promissory note. The actual charge document and facility agreement are not publicly linked on the page.
+- The fact that Treasury Bills or Federal Government Bonds may be collateral is not evidence of a sale to the bank; the page says they are pledged and not liquidated.
+
+**Union Bank Cash-Backed Facility — older public specimen**
+- Public PDF: https://unionbankng.unionbankng.p.azurewebsites.net/wp-content/uploads/2020/11/CASH-BACKED-APPLICATION-FORM-FD-_-TBILLS.pdf
+- The form identifies itself as cash-backed application for target savings products and includes a borrower declaration agreeing to an offer letter.
+- Offer/acceptance section expressly allows facility type to be ticked as **(A) overdraft or (B) time loan**. It states a loan facility is offered, specifies amount, purpose, tenor, repayment, floating interest and a 1% management fee.
+- Security/comfort: lien on a specified fixed-deposit/investment account and a letter of set-off/comfort. Conditions precedent include borrower acceptance and execution of bank lien form.
+- Later pages provide broad set-off rights and expressly authorize the bank to lien the deposit/investment and use pledged cash investment to set off/liquidate principal and accrued interest in default.
+- The form is an older specimen (2020 URL path); current product status and current terms not confirmed. It does not show a separate promissory note in the reviewed pages.
+- The form demonstrates that cash-backed products can be documented as a loan (with facility type chosen as overdraft or time loan) secured by lien/set-off over deposit/investment. It does not establish that the bank purchases the deposit, investment or a note.
+
+### C. Cross-product matrix
+
+| Product | Facility form evidenced | Repayment/security | Separate promissory note located? | Evidence of bank purchase of borrower note? |
+|---|---|---|---|---|
+| UBA personal overdraft | Overdraft on current account; short-term limit | 5% every 30 days from salary; balance at six months | Not located; full contract unavailable | No |
+| Stanbic digital overdraft | Limit marked on account; drawn amount due within 30 days; payable on demand | Account funding, set-off, demand and recovery clauses | Not in short terms PDF | No |
+| Access Cash-Backed Loan | Digital loan against qualifying fixed deposit | 30-day repayment; automatic debit; recourse to inflows/investment | Not located; full digital contract unavailable | No |
+| UBA Asset-Backed Loan | Secured credit facility | Fixed deposits/T-bills/Federal Government bonds pledged; lien/set-off and memorandum of charge | Not located in public pack | No |
+| Union Bank Cash-Backed Facility | Offer can be overdraft or time loan | Lien on fixed deposit/investment, letter of set-off, bank lien form, default set-off against pledged investment | Not in reviewed form | No |
+
+### D. Interpretation and boundaries
+
+1. An overdraft is described in the reviewed documents as a facility/limit on a customer's account, with a debt arising when funds are drawn or the account is overdrawn. The repayment duty is contractual and may be payable on demand or by a stated schedule. These materials do not identify a borrower-issued promissory note as a necessary feature.
+2. Cash-/asset-backed credit is described as a loan secured by a lien, set-off right or memorandum of charge over the customer's deposit/investment. The customer may retain the investment and continue earning returns (UBA ABL) or the bank may apply it to the debt on default/maturity (Access/Union examples).
+3. A lien, set-off, pledge or charge is a security/recourse mechanism. It is not, without more, a sale or purchase of the underlying asset or of a promissory note.
+4. Where a Treasury Bill or government bond is pledged as collateral, the bank may acquire security rights over it; that does not establish outright ownership or purchase. The charge/memorandum, custody/registration arrangements, enforcement terms and any transfer records are needed to establish the precise rights.
+5. No separate promissory note was located in the public documents reviewed for these overdraft/cash-backed products. This is limited negative evidence, not proof that no note is used in every customer transaction.
+6. No reviewed source establishes that the bank purchases a borrower's promissory note at origination.
+
+### E. Open evidence requests
+
+For UBA overdraft: request current offer letter, facility agreement, repayment mandate, security documents and confirmation whether a separate note is executed.
+For Access Cash-Backed Loan: request blank specimen of digital terms/acceptance record, lien/charge form and confirmation whether any separate note is created.
+For UBA Asset-Backed Loan: request blank offer letter, facility agreement, memorandum of charge and lien/set-off form; clarify how T-bills/bonds are held/registered while pledged and what happens on default.
+For Union Bank: confirm whether the 2020 cash-backed form is still in use and obtain current terms and lien/security forms.
+
+### F. Next stage
+
+Move to SME/corporate term lending and microfinance, where debentures, guarantees and separate promissory notes may occur more often and must be distinguished from consumer lending. Keep the conclusion product-specific. No script, production or interviews.
