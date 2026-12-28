@@ -1043,3 +1043,116 @@ The core statutory and tax-administration review is now sufficiently advanced to
 6. microfinance loans.
 
 For each, record the actual borrower-facing document, any separate note, repayment covenant, security, assignment/transfer language, stamping/tax category, and what evidence would establish an actual sale/purchase. Do not infer one product's structure from another. Continue without waiting for Access Bank/UBA. No script, production or interviews.
+
+
+## 2026-12-28 — Nigeria evidence matrix, Part 1: ordinary consumer personal loans and salary-linked digital credit
+
+### Scope and method
+
+This checkpoint compares public borrower-facing material for GTBank QuickCredit, Access Bank Personal Loan, Access Bank Small Ticket Personal Loan (STPL), and UBA Personal Loan. It is a document-availability and contract-structure review, not a legal opinion and not a representative survey of all Nigerian banks. Public product pages and blank/sample forms are not equivalent to the executed agreement a particular customer accepts.
+
+For each product, distinguish:
+1. application/onboarding information;
+2. offer/approval and acceptance;
+3. repayment covenant and payment mandate;
+4. security/collateral;
+5. assignment/transfer language;
+6. any separate promissory note or negotiable instrument;
+7. evidence of actual transfer/purchase after origination.
+
+### A. GTBank QuickCredit — digital personal credit
+
+**Public source:** [GTBank QuickCredit product page](https://www.gtbank.com/personal-banking/loans/quick-credit). Public product information and terms were previously reviewed and recorded in the GTBank QuickCredit section of this evidence log.
+
+**Previously documented product information:** loan amount ₦5,000–₦10 million; maximum tenor 12 months; stated monthly interest 2.95%; one-off 1% credit insurance and 1% management fee; equal monthly instalments; early pre-liquidation permitted without penalty. Application/acceptance is through USSD (*737*51*51#), Internet Banking or GTWorld, with terms acceptance and authentication. Salary/income domiciliation, lien/set-off/account deduction and possible third-party recovery are described in the terms.
+
+**Document evidence available:** public product terms and digital acceptance pathway. No blank KFS, full downloadable customer-specific agreement/offer specimen or separate promissory note was located in the prior review. GTBank customer-service chat did not answer whether a separate note or instrument is created/retained. This remains **unknown**, not “no note exists”.
+
+**Interpretation:** digital acceptance of loan terms and a repayment undertaking establish contractual credit obligations; they do not by themselves establish issuance or purchase of a negotiable promissory note. Use of a third-party recovery agent does not, by itself, establish sale or assignment of the underlying debt.
+
+### B. Access Bank Personal Loan — conventional salary-backed retail facility
+
+**Current public product page:** [Access Bank Personal Loan](https://www.accessbankplc.com/personal/borrowing/personal-loan). It describes a personal loan with up to 36 months' tenor; amount based on a percentage of net annual salary (75% where terminal benefit applies, 50% where it does not); credit-life insurance; application, employer confirmation, ID, BVN, credit checks and a lien/set-off letter.
+
+**Current downloadable public form:** [Access Bank Personal Loan Application Form](https://www.accessbankplc.com/access/media/Media-PDF-Attachment/Personal-Loan-Application-Form.pdf). The four-page PDF includes:
+- personal/identity and employment details, requested amount and tenor;
+- employee authorisation and employer undertaking to domicile salary and terminal benefits;
+- a statement that the loan is governed by the application and attached terms, with written acceptance/offer to follow;
+- a clause allowing Access Bank to transfer its interest in the facility together with security to another lender/bank/institution without first seeking the borrower's permission;
+- set-off and account-combination wording.
+
+The downloadable four-page file reviewed does **not** include the full terms it says are attached; the separate offer letter/facility agreement and security documentation were not available in this public pack. No promissory-note heading or separate note appears in the form pages reviewed.
+
+**Interpretation:** the form provides evidence of an application and employer/salary support, a contemplated offer letter and a contractual permission for transfer of the bank's interest/security. It does not establish that a transfer actually occurred, that the borrower issued a negotiable note, or that the bank purchased one at origination. The missing attached terms/offer mean the full contract cannot be assessed.
+
+### C. Access Bank Small Ticket Personal Loan (STPL) — digital salary-linked credit
+
+**Current product page:** [Access Bank Small Ticket Personal Loans](https://www.accessbankplc.com/personal/borrowing/small-ticket-personal-loans). It describes a digital product available through QuickBucks, USSD and AccessMore; no collateral or conventional paperwork is advertised; tenor is 12 months; eligibility is linked to salary inflows into Access Bank. The page states up to 400% of monthly salary subject to ₦10 million, and its FAQ states 7% monthly interest for the Salary Advance line, 1% management fee and 1.2% credit-life insurance, with a 12-month/360-day tenor. Treat Salary Advance and STPL labels carefully; the page groups them in places.
+
+**Current linked terms:** [Small Ticket Personal Loan Terms and Conditions](https://www.accessbankplc.com/access/media/documents/Small-Ticket-Personal-Loan-T-C.pdf). The eight-page terms identify the facility as a **time loan**. They provide for 360 days/12 monthly instalments, 7% monthly interest, 1% management fee, 1.2% credit-life insurance, salary domiciliation, and authorisation to debit the customer's account and, if unfunded, BVN-linked accounts at Access and/or other banks. The agreement describes electronic application and acceptance through USSD, ATM, AccessMore, Internet Banking and QuickBucks.
+
+**Key clauses:**
+- The borrower covenants to repay by signing the offer letter/loan agreement and drawing on the loan, mirroring the CBN 2019 prescribed repayment-undertaking language.
+- It gives the bank rights of set-off/account combination and contains an assignment clause: the borrower cannot assign its rights/obligations without permission, while the bank may assign rights, title, interest and obligations in whole or part without borrower consent.
+- Clause under “Other Conditions” says the lender reserves a right to convert the facility to “overdraft, advances, commercial papers and other money market instruments available to the Lender”.
+- The borrower waives the three-day cooling-off period to enable disbursement.
+- It contains a broad confidentiality waiver related to set-off/recovery and provides for electronic communications.
+- The document does not contain a separately headed promissory note in the pages reviewed; a text search for “promissory” found no match.
+
+**KFS:** [Access STPL Key Facts Statement](https://www.accessbankplc.com/access/media/documents/Small-Ticket-Personal-Loan_Key-Facts-Statement.pdf), explicitly says it is not an offer/contract and carries a March 2024 disclosure date. It provides a ₦100,000 sample: 360-day tenor, 7% monthly rate, 54.02% APR, total repayment ₦153,282.39, total cost of credit ₦53,282.39, including ₦1,200 insurance and ₦1,000 management fee. It also states the cooling-off waiver and early liquidation without additional fee. Because this KFS is dated March 2024 and says final terms may vary, it is not proof that those exact amounts apply to every current borrower.
+
+**Important interpretive issue:** the clause allowing the bank to convert the facility to overdraft, advances, commercial papers or other money-market instruments is unusually broad and needs explanation from Access Bank. It does **not** on its face say that the borrower issues a commercial paper/promissory note, nor does it evidence a purchase of a borrower instrument. We need to ask what “convert” means operationally and legally, what instrument/document is created (if any), whether borrower consent or a new acceptance is required, and whether the original facility/repayment obligation changes. Do not infer the answer from the wording alone.
+
+### D. UBA Personal Loan — salary-earner facility
+
+**Current public product page:** [UBA Personal Loan](https://www.ubagroup.com/nigeria/personal-banking/loans-payments/personal-loan/). It advertises a ₦200,000 minimum and ₦30 million maximum, tenor up to 60 months, one-off 1% management fee, up to 60% debt-service ratio, and eligibility requiring a salary account with UBA and an approved employer. It says that following approval the customer executes an offer letter detailing the loan terms and requirements, after which funds are disbursed into the salary account.
+
+**Public application form:** [UBA Consumer Loan Application Form (PDF)](https://www.ubagroup.com/nigeria/wp-content/uploads/sites/3/2022/07/Consumer-Loan-Application-Form-reviewed.pdf). This is a 2-page form with fields for personal/employment data, loan type (personal loan, salary advance or UBA revolving overdraft), amount, tenor, purpose, account information, existing borrowings, collateral, repayment frequency/mode, declarations and applicant signature. The file is in a July 2022 URL path and should be treated as an older specimen until UBA confirms current use.
+
+**What is missing:** no current blank offer letter, complete facility agreement, KFS, repayment mandate, security instrument or promissory note specimen was found in the reviewed public pack. A search of the product page and form text did not identify a promissory-note reference. This is not proof that no such document is used in an individual transaction.
+
+**Interpretation:** the public product description supports a sequence of application → approval → executed offer letter → disbursement to salary account. The application form alone is not the contract and cannot establish the full legal rights acquired by UBA. No purchase/assignment of a borrower note is established.
+
+### E. Cross-product evidence matrix
+
+| Product | Public application / offer evidence | Repayment / security | Assignment / transfer | Separate promissory note located? | Evidence of bank purchase of borrower note? |
+|---|---|---|---|---|---|
+| GTBank QuickCredit | Digital terms acceptance; no blank complete offer specimen found | Salary/income domiciliation, lien/set-off and account deduction | Not established in prior public review | Not located; unknown | No |
+| Access Personal Loan | Application form; says attached terms and written offer follow; attached terms not in downloaded file | Salary/terminal-benefit domiciliation, lien/set-off | Form permits transfer of bank's interest and security | Not in form reviewed; full agreement missing | No |
+| Access STPL | Full digital terms and separate March 2024 KFS; electronic acceptance | Salary domiciliation, debit/sweep, BVN-linked account recovery, set-off | Bank may assign rights/title/interest/obligations | No separate note in terms reviewed | No |
+| UBA Personal Loan | Application form and current page describing executed offer letter after approval | Salary account disbursement; form records repayment mode and other borrowings | Not established in reviewed public pack | Not located; full offer missing | No |
+
+### F. Findings, confidence and limits
+
+**Supported by documents:**
+1. The reviewed conventional personal-loan forms and digital salary-linked terms are framed as loan applications, offer letters, time loans/facilities, repayment covenants and account/salary repayment arrangements.
+2. Access STPL and Access conventional personal-loan forms expressly contemplate assignment/transfer of the bank's rights or interest in the facility (and, for the conventional form, associated security).
+3. Access STPL's public terms permit electronic acceptance and contain a broad clause about converting the facility to overdrafts, advances, commercial papers or other money-market instruments.
+4. No separate promissory note was located in the specific public forms/terms reviewed for these consumer products.
+
+**Not established:**
+1. That no borrower ever signs a separate promissory note in any of these banks' personal-loan transactions.
+2. That assignment wording proves an assignment actually happened.
+3. That assignment of a bank's facility rights is equivalent to negotiation/sale/purchase of a promissory note.
+4. That the Access STPL conversion clause means the borrower issues a commercial paper or negotiable instrument.
+5. That the bank's accounting entry, credit to the customer's account, set-off rights or collection mandate proves purchase of a note.
+
+**Priority follow-up questions for Access Bank (arising from the actual public terms):**
+- What precisely does the clause allowing conversion of STPL into overdrafts, advances, commercial papers and other money-market instruments mean?
+- Does conversion require a new agreement, fresh customer acceptance or a separately executed instrument?
+- Does the STPL borrower execute a separate promissory note, bill of exchange or other negotiable instrument? If yes, may Access provide a blank specimen and explain its legal role?
+- Under the assignment clause, what exactly may be assigned (receivable/debt, contractual rights, security, obligations, or a separate instrument), and has any such assignment taken place in the ordinary STPL product?
+- Does the borrower receive a copy of the final accepted terms, KFS and acceptance record?
+
+**Priority follow-up questions for UBA:**
+- Is the July 2022 Consumer Loan Application Form still current?
+- What is the complete set of documents executed after approval (offer letter, facility agreement, repayment mandate, security and any separate note)?
+- Does the customer execute a promissory note or bill of exchange for the ordinary Personal Loan?
+- Can UBA provide blank specimens of the current offer letter/KFS/terms, with personal data removed?
+
+**Priority follow-up questions for GTBank:**
+- Does QuickCredit acceptance create only a contractual repayment obligation, or is any separate promissory note/bill/negotiable instrument executed or electronically issued?
+- What record of the customer's acceptance is generated and supplied to the borrower?
+- Does GTBank assign or transfer QuickCredit receivables in the ordinary course, and if so what exactly is transferred?
+
+**Next research action:** pause expansion to further consumer banks for now. Resolve the Access STPL “conversion” clause and seek one complete current consumer-loan document pack (preferably Access STPL or UBA) if the banks respond. Then compare this consumer evidence with overdraft, cash-backed and corporate/SME facilities. Keep the conclusion narrow: the public consumer packs reviewed do not show a bank purchase of a borrower promissory note; the absence of a public note specimen is not proof none is used. No interviews, script or production yet.
