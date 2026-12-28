@@ -198,7 +198,7 @@ After the Nigeria research is sufficiently grounded, add a separate UK compariso
 
 **Primary source:** [Nigeria Tax Act 2025 — Official Gazette copy hosted by the National Assembly](https://www.nass.gov.ng/documents/download/11249)
 
-The Act's arrangement of sections places section 128, “Promissory Note,” inside **Chapter Five — Taxation of Dutiable Instruments**, Part II — Chargeable Instruments. **Correction (2026-12-28):** The earlier section numbering in this paragraph was wrong. In the official Act, **section 128 concerns bills of exchange; section 129 concerns promissory notes**. Section 129(1) defines “promissory note” broadly **for the purposes of Chapter Five** (taxation of dutiable instruments), including a document or writing (except a bank note) containing a promise to pay a sum of money; section 129(2) addresses promises payable from a particular fund or on a condition/contingency. The definition is purpose-limited and must not be substituted for the Bills of Exchange Act's negotiable-instrument test. The Act states a commencement date of **1 January 2026**.
+The Act's arrangement of sections places **section 128, “Promissory Note,”** inside **Chapter Five — Taxation of Dutiable Instruments**, Part II — Chargeable Instruments. **Final correction after direct inspection of the National Assembly-hosted Official Gazette (2026-12-28):** the correct numbering is **section 127 — Bill of exchange; section 128 — Promissory Note**. Section 128(1) defines “promissory note” broadly **for the purposes of Chapter Five** (taxation of dutiable instruments), including a document or writing (except a bank note) containing a promise to pay a sum of money; section 128(2) addresses promises payable from a particular fund or on a condition/contingency. The definition is purpose-limited and must not be substituted for the Bills of Exchange Act's negotiable-instrument test. The Act states a commencement date of **1 January 2026**.
 
 **Why this matters:** As of this research date, the Nigeria Tax Act 2025 is a current, important source for the tax/stamp-duty treatment of instruments. But the express limitation “for the purposes of Chapter Five” matters. This broad tax definition must not automatically be substituted for the Bills of Exchange Act's definition of a promissory note as a negotiable instrument, nor used to conclude that every loan agreement is a negotiable instrument, a security, or something a bank purchases. These are different legal questions and may use different statutory definitions for different purposes.
 
@@ -650,11 +650,12 @@ The circular was previously reviewed as directing banks to include prescribed re
 
 **Primary source:** [Nigeria Tax Act 2025 — National Assembly-hosted Gazette copy](https://www.nass.gov.ng/documents/download/11249)
 
-A correction is required to the earlier subsection of this log that described section 128 as the “Promissory Note” provision. The later review identified:
-- Section 128: bill of exchange definition (tax chapter context).
-- Section 129: promissory note definition, expressly for the purposes of Chapter Five.
-- Section 137: loan capital.
-- Section 138: instruments made for issuing marketable securities.
+A correction is required to the earlier subsection of this log. Direct inspection of the National Assembly-hosted Official Gazette confirms:
+- Section 127: bill of exchange definition (tax chapter context).
+- Section 128: promissory note definition, expressly for the purposes of Chapter Five.
+- Section 136: duty on loan capital; subsection (2) defines loan capital and excludes overdrafts, loans not exceeding 12 months and certain on-lending loans.
+- Section 137: instruments made for issuing marketable securities.
+- Section 138: appraisements.
 - Commencement stated in the Act: 1 January 2026.
 
 **Interpretive safeguard:** The Chapter Five tax definition must not automatically be treated as the general Bills of Exchange Act definition of a negotiable promissory note, nor as proof that every loan agreement is a security or that a bank purchases it. The exact provisions and schedules must be checked in the official Gazette copy before any legal explanation is scripted.
@@ -686,7 +687,7 @@ A correction is required to the earlier subsection of this log that described se
 
 The team decided not to wait for Access Bank or UBA replies before continuing independent research. Their requests remain pending; no reply is recorded.
 
-**Important correction preserved:** The Nigeria Tax Act 2025 numbering is section 127 (bill of exchange) and section 128 (promissory note), with the latter definition expressly limited to Chapter Five tax purposes. Any older sentence in this log or related notes that attributes the promissory-note definition to section 128 must be treated as superseded and corrected when encountered.
+**Important correction preserved:** The Nigeria Tax Act 2025 numbering is section 127 (bill of exchange) and section 128 (promissory note), with the latter definition expressly limited to Chapter Five tax purposes. Section 136 concerns loan capital; section 137 concerns instruments for issuing marketable securities; section 138 concerns appraisements. The final numbering was checked directly against the National Assembly-hosted Official Gazette. Any older sentence in this log or related notes that attributes the promissory-note definition to section 129 must be treated as superseded and corrected when encountered.
 
 **Current next action:** verify the current authoritative text and amendment status of the Nigerian Bills of Exchange Act, including the promissory-note requirements and any relevant cases. Then recheck the exact CBN Consumer Protection Regulations provisions and current status, examine the full relevant Nigeria Tax Act provisions and schedules, and test the Union Bank and Daylight MFB documents against the applicable legal requirements. Keep the lender-type and product limitations visible.
 
@@ -1441,3 +1442,87 @@ Obtain and examine:
 Nigeria now has a useful, category-spanning evidence base, but statutory consolidation and several product-specific documents remain open. The evidence so far does not support the supplied video's broad claim that ordinary bank loans are generally purchases of borrower promissory notes. It does establish that separate promissory notes can form part of particular financing transactions, and that assignments/subrogation/endorsement can occur later. We should preserve the claim as **not established for ordinary loan origination**, not declare it universally impossible.
 
 **Next:** finish the two highest-value Nigerian gaps (current Act/amendment verification and Daylight/Access/Sterling operative specimens if obtainable). Then move to UK comparison with the same distinctions and evidence standard. No script, interviews or production.
+
+
+## 2026-12-28 — Close-out of priority Nigerian legal/document gaps (official Gazette and lender-document recheck)
+
+### 1. Nigeria Tax Act 2025 — final authoritative section numbering corrected
+
+**Primary source:** [National Assembly-hosted Official Gazette, Nigeria Tax Act 2025 (Act No. 7 of 2025)](https://www.nass.gov.ng/documents/download/11249), Gazette No. 117, 26 June 2025.
+
+A direct re-check of the official Gazette confirms the correct numbering:
+- **s127 — Bill of exchange** (for Chapter Five stamp-duty purposes).
+- **s128 — Promissory Note** (for Chapter Five stamp-duty purposes).
+- **s136 — Duty on loan capital.** Subsection (2) defines loan capital and excludes overdrafts, loans obtained for a period not exceeding 12 months, and certain on-lending loans.
+- **s137 — Marketable security.** Instrument made for the purpose of issuing marketable securities by/on behalf of a Nigerian company/body.
+- **s138 — Appraisements.**
+
+The Act states **1 January 2026** as its commencement date. The Gazette's section arrangement (A391–A392) and operative text (around A470–A472) agree. The previous conflicting numbering in earlier notes was caused by relying on inconsistent secondary transcriptions/page numbering; this entry and the corrected passages above supersede them. Crucially, s128 says “for the purposes of Chapter Five”; it is a tax/stamp-duty definition, not a replacement for the Bills of Exchange Act test for a negotiable promissory note. Do not infer that a document qualifying under the broad tax definition is necessarily negotiable or that a bank purchased it.
+
+**Additional tax-law point:** s136's loan-capital exclusions distinguish overdrafts, short-term loans (not exceeding 12 months) and specified onward-lending arrangements for this Chapter Five duty. These tax categories do not themselves classify a loan as a promissory note or prove purchase of an instrument.
+
+### 2. Bills of Exchange Act — current-status verification remains qualified
+
+**Starting text:** [PLAC Bills of Exchange Act, Cap. B8, LFN 2004](https://www.placng.org/lawsofnigeria/view2.php?sn=50). The searchable LFN 2004 compilation is explicitly an older consolidation, with source history indicating law as at 31 December 2002. It reproduces the Act originally enacted in 1917 and includes the 1964 amendment notation in section 2's interpretation text.
+
+The targeted public search did not locate a later amendment specifically changing the promissory-note provisions (ss85–91), nor a newer official consolidated text. This is **not** proof that no later amendment or relevant judicial development exists. A complete amendment-history certification or current official consolidation was not located. A modern CAMA 2020 provision (s97) refers to the Bills of Exchange Act in relation to corporate bills/promissory notes, but that reference is not itself an amendment or re-enactment of the Bills of Exchange Act. Record the statutory baseline as **LFN 2004 text / law stated as at 31 December 2002; later change not identified in this targeted search; current consolidated status not conclusively certified**.
+
+The relevant Bills of Exchange Act screening points remain:
+- s85(1): unconditional written promise; made by one person to another; maker's signature; payment on demand or at a fixed/determinable future time; sum certain in money; payable to a specified person, that person's order or bearer.
+- s85(2): a note payable to the maker's own order is not a note within the section until endorsed by the maker.
+- s85(3): inclusion of a pledge/collateral-security provision does not by itself invalidate a note.
+- s86: delivery to the payee or bearer is necessary; until delivery, the note is inchoate/incomplete.
+- s90: maker engages to pay according to the note's tenor.
+- s91: bill provisions apply to notes with necessary modifications, subject to exceptions.
+- s98: compatible common-law/merchant-law rules continue to apply.
+
+Do not script a definitive “current law” claim solely from the old consolidation. If the statutory issue becomes legally decisive, obtain a Nigerian legal practitioner’s current-law confirmation and check relevant reported cases.
+
+### 3. Daylight MFB — form and current product status
+
+**Sources:** [Daylight MFB Loan Request Letter (PDF)](https://www.daylightmfb.com/images/Loan_request_letter.pdf); [Daylight MFB current public website](https://www.daylightmfb.com/).
+
+The current public website still lists micro, group, SME and asset-acquisition loan products, with product features including guarantors, stock freeze-down, security deposits and direct vendor payment for asset acquisition. The PDF remains hosted on the bank's domain and contains a separately headed “PROMISORY NOTE” section. Search indexing describes the PDF as an older document (about a decade old); the PDF itself has no visible issue/revision date. Therefore the bank's current existence/products are visible, but **the current use of this specific PDF form is not confirmed**.
+
+The form's text:
+- states a general promise to repay principal, interest and charges;
+- contains a separate “PROMISORY NOTE” heading and a blank promise to repay “principal plus interest”;
+- leaves the amount blank;
+- refers to daily/weekly/monthly repayment as agreed in the offer letter;
+- provides one general borrower name/signature/date block after the application, note and repayment text.
+
+This is not enough to conclude that a completed version necessarily satisfies every Bills of Exchange Act s85 element. In particular, the actual completed sum, fixed/determinable payment time, unconditional character, exact payee/order/bearer wording, maker's signature attributable to the note, and delivery to the payee/bearer need examination. The PDF's title alone does not make it a valid negotiable note. It is a **public example of expressly labelled promissory-note wording**, with current use and statutory qualification unverified. No evidence of negotiation, endorsement, discount, sale or assignment of the note was found.
+
+### 4. Access Bank Instant Business Loan — conversion clause clarified as unresolved, not evidence of a note
+
+**Source:** [Access Bank Instant Business Loan Terms and Conditions (Oct 2022 PDF)](https://www.accessbankplc.com/access/media/Media-PDF-Attachment/Instant-Business-Loan-T-C-Oct-2022.pdf).
+
+The October 2022 terms describe the product as a **time loan**, set a 180-day tenor, state repayment from account inflows and debit mandates, require an executed offer letter and (for a corporate borrower) board resolution, and describe guarantees, lien/set-off and direct debit support. The terms say that signing the offer/loan agreement and drawing on the loan creates a covenant to repay as due. They also contain a clause reserving the lender's right to convert the facility to “overdraft, advances, commercial papers and other money market instruments available to the Lender” (clause 12, PDF text around line 81).
+
+The conversion clause is ambiguous. The document does not explain whether it means a product/facility reclassification, a change in funding instrument, or issuance of a separate security/instrument; it does not identify a borrower promissory note or say that the bank purchases one. The same document describes ordinary loan disbursement and repayment obligations. Its assignment clause allows Access Bank to assign facility rights/title/interest/obligations without borrower consent; this is contractual permission, not evidence that an assignment or sale occurred. No “promissory note” wording was found in the accessible text.
+
+Access's separate published FAQ describes Instant Business Loan as a digital MSME loan requested through QuickBucks and says successful requests are credited to the customer's Access account. It is useful product context, but does not resolve the conversion clause or prove the legal form of every transaction. Source: https://investorrelations.accessbankplc.com/AccessBankGroup/media/Documents/Instant-Business-Loan-FAQs.pdf.
+
+**Conclusion:** preserve this as an unresolved contractual drafting question. Do not use it as evidence of commercial-paper issuance or note purchase.
+
+### 5. Invoice discounting — better public product evidence, but operative contract still missing
+
+**Sterling Bank:** [SME Loan Products](https://sterling.ng/sme/loan-products/) describes contract finance as structured loans and lists invoice discounting. Its documentation list requests a schedule of confirmed invoices to be discounted, amounts, purchase orders and due dates confirmed by the principal. [Sterling Corporate Loans](https://sterling.ng/corporate/loans/) describes its Invoice Discount Facility as a specialised revolving line of credit to fund accounts receivable; borrowers draw against newly created receivables, disbursement is capped at a percentage of invoices, and repayment is from receivable collections. This language supports a receivables-backed credit-line description, but does not establish true sale/absolute assignment or the recourse terms.
+
+**Stanbic IBTC:** [Invoice Discounting product page](https://www.stanbicibtcbank.com/nigeriabank/business/products-and-services/finance-your-business/business-loans/see-all-loans/invoice-discounting) says the business can draw money against invoices for completed contracts before the creditor pays; advertises a maximum advance/loan percentage, domiciliation of proceeds with the bank, no tangible collateral requirement, and a personal guarantee statement from company owners. This is presented as an invoice-discounting facility/loan, not as a published outright purchase agreement. The page does not provide the operative facility, assignment or recourse contract.
+
+**Conclusion:** invoice discounting is a distinct receivables-finance product. Public descriptions indicate advances/credit against invoices and collection of invoice proceeds. Without the operative documents, do not conclude whether a particular product is a true sale, assignment by way of security, recourse loan, or non-recourse purchase.
+
+### 6. Nigeria gap status and decision
+
+| Gap | Result | Status |
+|---|---|---|
+| Current Bills of Exchange Act text/amendments | LFN 2004 text and relevant sections checked; no later amendment to note provisions located in targeted search; no definitive updated official consolidation found | Partly closed; current-law certification remains open |
+| Daylight MFB note form | Explicit note heading confirmed; form undated/older; required s85 elements and actual delivery not established | Partly closed; current use/legal qualification unknown |
+| Access conversion clause | Exact clause and loan context checked; no explanation or note/purchase specimen | Open; ambiguous |
+| Sterling invoice discounting | Public product/collection mechanics reviewed; operative contract and recourse terms absent | Partly closed |
+| Domestic corporate note example | Beloxxi Court of Appeal export-finance case remains a concrete example; no additional comparable domestic specimen found in this targeted pass | Partly closed |
+
+**Nigeria research decision:** The high-value public-source checks are complete enough to move to a UK comparison, while clearly preserving these unresolved points. The evidence still does not establish the broad claim that ordinary Nigerian bank loans are generally purchases of borrower promissory notes. It does establish that specific transactions can include notes, and that loan assignments, subrogation and instrument endorsement can occur in particular structures. No universal claim should be made.
+
+**Next:** begin UK comparison using primary legislation, FCA materials and actual UK lender documentation, keeping the same distinctions between loan agreement, note, security, receivable assignment and purchase. No interviews, script or production.
