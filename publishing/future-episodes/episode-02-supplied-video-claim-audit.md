@@ -56,3 +56,13 @@ On 2026-12-28, the project and conversation file search was run for the original
 **Required input to complete this stage:** the user must reattach the original video, provide its public URL, or provide the transcript/notes containing the claims and references. Once supplied, inspect the complete source, capture the exact propositions and references, then update this audit and the evidence matrix. Do not ask the user to repeat the research conclusions already documented.
 
 No change to the substantive research finding is made by this retrieval checkpoint.
+
+
+
+## 6. User decision — proceed without the external video
+
+On 2026-12-28, the user confirmed that the YouTube URL supplied in the conversation is the completed Lifeconomist Episode 01, not the external video discussed in this audit. The user has chosen to continue Episode 02 research without the external video link.
+
+**Status change:** exact transcript-level attribution is no longer a prerequisite for continuing the project. The table above remains a **proposition-level preliminary audit** of claims already captured in the research brief. It is not a verified transcript-level audit. Do not attribute exact wording, context, qualifiers, examples, timestamps or citations to the missing source. Do not delay independent research because the external video cannot be recovered. Revisit exact-source comparison only if the video or transcript becomes available later.
+
+The substantive finding remains unchanged: reviewed evidence does not establish that ordinary Nigerian/UK retail bank loans are generally purchases of borrowers' promissory notes at origination. Special cases (corporate commercial paper, specific corporate finance documents, later assignment/discounting and collateral use) must be explained accurately and kept distinct.
