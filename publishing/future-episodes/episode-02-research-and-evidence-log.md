@@ -1637,3 +1637,14 @@ This is directly relevant to Episode 2's accounting question, but it does not by
 5. Then produce a Nigeria–UK comparison matrix and record what remains unknown before any script decision.
 
 No interviews, script, storyboard, narration or production.
+
+
+## 2026-12-28 — Episode 02 UK comparison, Part 2: mortgages, revolving credit, assignment and securitisation
+
+Created [UK Research Part 2](episode-02-uk-research-part-2.md), covering HM Land Registry mortgage-deed guidance and a Skipton mortgage deed specimen; FCA rules for overdrafts; Chase, TSB and RBS credit-card agreement specimens; Law of Property Act 1925 s136; *Good v HMRC* [2023] EWCA Civ 114; *Man v Hazelend LLP* [2023] EWHC 221 (Comm); and HMRC/FCA securitisation materials.
+
+**Findings:** a mortgage deed grants a property security interest and is distinct from the underlying loan agreement; overdrafts and cards are revolving/current-account credit agreements with product-specific rules; contractual transfer clauses do not prove an actual transfer; legal/equitable assignment and assignment by way of security must be distinguished; existing mortgage, loan and card receivables can be transferred/sold to an SPV in a securitisation, while the originator may remain servicer. A later receivables sale/securitisation is not evidence that the borrower issued a promissory note purchased at loan origination.
+
+**UK conclusion remains qualified:** reviewed public documents do not establish that ordinary personal loans, mortgages, overdrafts or credit cards are generally originated by purchasing borrower-issued promissory notes. This is a targeted public-source review, not an exhaustive survey of private contracts or every lender. Geographic scope of Land Registry mortgage guidance is England and Wales; do not generalize to Scotland or Northern Ireland.
+
+**Next:** reconcile Nigeria/UK evidence matrix; inspect the original video's use of “security”; verify UK specified-investment definitions if relevant; keep accounting recognition distinct from legal transfer; preserve unresolved Nigerian statutory/document gaps. No interviews, script or production.
