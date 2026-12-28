@@ -138,22 +138,11 @@ Potential visuals:
 
 Show the institution, document title, date, clause/page and source URL in a readable source label. Use a crop or callout to guide attention, but preserve enough surrounding text to avoid changing the meaning. Never present a sample form as the user's own contract or as universal documentation.
 
-### B. Real people and expert voices
-The user identified a gap in Episode 01: no real interviews or people speaking directly to the subject. For Episode 02, investigate whether a genuine expert voice would materially strengthen the explanation.
+### B. Interviews and speaking contributors — not in current scope
 
-Potential contributors:
-- Nigerian banking/legal practitioner familiar with lending documentation and negotiable instruments.
-- Banking/compliance professional able to explain the lender's documentation and process.
-- Academic or researcher in banking law, financial regulation or accounting.
-- Consumer-protection or borrower-rights expert who can explain disclosure and customer understanding.
+**Decision confirmed by the user (2026-12-28): no interviews at this stage.** Do not plan, solicit, schedule, record or include interviews in the current Episode 02 workflow. Do not treat recorded professional appearances or public speaking clips as automatic interview substitutes; any later use would require a separate decision and review.
 
-Possible formats:
-- A short original interview recorded for Lifeconomist.
-- A properly licensed excerpt from a public lecture, regulator hearing, parliamentary proceeding, conference or interview.
-- An official regulator's own explanatory video or recorded public statement.
-- A brief, accurately attributed quotation read by the narrator, if no usable speaking footage exists.
-
-Do not invent a professional endorsement, fabricate an interview, use an unrelated person as if they support the claim, or make an expert appear to say words they did not say. Preserve context and identify the speaker, role, event/source and date. Obtain consent or confirm applicable reuse rights before recording or publishing interview material.
+The current evidence-led approach uses official legal and regulatory documents, authentic bank and lender materials, real-world contextual footage or photographs where relevant and rights-cleared, original explanatory graphics, narration, and readable on-screen source references. Every material claim must remain traceable to its source. Real-world footage is context, not proof of a legal proposition.
 
 ### C. Real-world context footage and images
 Potential visuals, only where relevant:
@@ -194,7 +183,7 @@ Do not draft a final narration or storyboard until:
 6. Accounting treatment is checked against authoritative accounting/banking sources.
 7. A counterargument and the limits of the evidence are recorded.
 8. A visual evidence plan identifies which real documents, people, footage and original diagrams genuinely support each intended claim.
-9. Any proposed interview or reused clip has a credible source, accurate attribution and a rights/consent plan.
+9. Any reused clip, photograph or document image has a credible source, accurate attribution and a rights/provenance plan. Interviews are excluded from the current production scope.
 
 After the Nigeria research is sufficiently grounded, add a separate UK comparison section. Only then decide whether a broader global comparison adds value.
 
@@ -520,3 +509,108 @@ This does **not** weaken the evidence-led documentary approach. The current appr
 Do not substitute an interview with an invented expert voice, fabricated quotation, AI-generated person presented as real, or an out-of-context clip. Publicly available recorded statements or professional presentations are not to be sourced as interview substitutes at this stage; any later use of such clips requires a separate decision, rights/context review and user approval.
 
 The immediate next task remains obtaining blank, current and formally releasable loan-document specimens from Access Bank, then UBA. A document request is still in scope; an interview request is not.
+
+
+## 16. GTBank QuickCredit — individual-customer public-material review
+
+**Review date:** 2026-12-28  
+**Institution:** Guaranty Trust Bank (GTBank), Nigeria  
+**Product selected for this case:** QuickCredit for individual customers.  
+**Scope boundary:** This record concerns individual-customer QuickCredit only. It does not describe QuickCredit for Business, MaxAdvance, MaxPlus, Salary Advance, mortgages or all GTBank lending. An earlier MaxAdvance clarification path was superseded when the research was deliberately restarted around QuickCredit.
+
+### A. Official product source and published commercial terms
+
+**Official source:** [GTBank — QuickCredit](https://www.gtbank.com/personal-banking/loans/quick-credit)
+
+During the public-page review, the following product information was reported:
+
+| Item | Published information as reviewed |
+|---|---:|
+| Loan amount | ₦5,000–₦10,000,000 |
+| Maximum tenor | 12 months |
+| Interest | 2.95% per month |
+| Credit insurance fee | 1% one-off |
+| Management fee | 1% one-off |
+| Repayment | Equal monthly instalments |
+| Pre-liquidation | Permitted without penalty |
+
+These are product-page figures as reviewed on 2026-12-28, not a personalised quote or confirmation that the same rates apply to every borrower. The reviewed public material did not display an effective date or revision date. Verify the live page and operative terms again before any on-screen use.
+
+### B. Digital application and acceptance process described publicly
+
+The public application guidance describes these routes:
+
+- **USSD:** Dial `*737*51*51#`, follow the prompts, confirm the displayed amount and authenticate using the 737 PIN.
+- **Internet Banking:** Select the QuickCredit application, agree to the terms and conditions, complete the security steps and submit.
+- **GTWorld:** Select QuickCredit, enter the requested loan details, agree to the terms and apply.
+
+The published material describes customer agreement/acceptance of facility terms through the digital channels. It does **not** explain the underlying technical evidence trail, how the accepted terms/version and authentication event are recorded or retained, or how a customer can later obtain a copy or confirmation.
+
+### C. Contract and repayment-document findings
+
+The public material reviewed indicates that the borrower accepts the facility terms. It also contains a provision described by the user as waiving the need to review facility documents within 48 hours of receipt. Preserve the exact clause and its surrounding text before quoting it or interpreting its legal effect.
+
+The reviewed public material does not establish whether digital acceptance is the entire contractual process or whether a separate offer letter, loan agreement or other document is generated.
+
+No public confirmation or blank specimen was located for a separate:
+- promissory note;
+- bill of exchange;
+- repayment undertaking;
+- security instrument; or
+- other standalone repayment document.
+
+The terms refer to salary/income domiciliation as security or repayment comfort and describe the Bank's lien, set-off and account-deduction rights. These mechanisms must not be conflated with a negotiable instrument or a separately issued security. Their precise legal character should be assessed from the complete operative wording and applicable Nigerian law.
+
+**Evidence classification:** Public product/terms information reviewed; the existence or non-existence of a separate instrument remains **unknown**. Failure to locate a specimen is not proof that no such document is used in any QuickCredit transaction or other GTBank product.
+
+### D. Recovery agency, assignment and transfer — unresolved
+
+The published terms reportedly:
+- allow transfer of a defaulting account to a third-party debt-recovery agency; and
+- state that the terms bind the borrower and are not assignable.
+
+The reviewed wording does not resolve whether the recovery provision concerns appointment of an agent to collect on the Bank's behalf, assignment of contractual rights, transfer/sale of the underlying receivable, or another arrangement. The borrower-side non-assignment clause does not, by itself, answer whether or how the Bank may assign its own rights.
+
+Do not describe transfer to a recovery agency as a sale of the loan or assignment of the receivable without additional contractual, legal or transaction evidence.
+
+### E. Missing public evidence and GTBank contact outcome
+
+The public material reviewed did not provide or establish:
+1. an effective date or revision history for the operative QuickCredit terms;
+2. a Key Facts Statement (KFS) or blank KFS specimen;
+3. a blank offer letter, complete loan agreement or facility-document specimen;
+4. whether the digital acceptance process is the complete contract-formation process;
+5. how acceptance, authentication, the displayed offer and the applicable terms version are recorded and retained;
+6. how a customer obtains a durable copy or confirmation of the accepted terms;
+7. whether a separate promissory note, bill of exchange or other repayment/security instrument is used; or
+8. whether the Bank can assign/sell the underlying receivable or transfer contractual rights, as distinct from using a recovery agent.
+
+In the GTBank chat, after the product was narrowed to individual-customer QuickCredit, the response stated that the publicly available terms and product information could be found, but the requested blank agreement documents, KFS, version details and separate-instrument confirmation were not available to it, and it could not refer the request to an internal team. This records the outcome of that support interaction; it is **not** a formal legal confirmation from GTBank that the missing documents or instruments do not exist.
+
+### F. Product-specific working conclusion
+
+The public QuickCredit material describes a digital personal-credit product, digital acceptance of facility terms, monthly repayment, salary/income-related repayment support and Bank recovery rights. It does not publicly demonstrate that the borrower issues a separate promissory note which GTBank purchases.
+
+Equally, the public material is insufficient to conclude that no separate instrument is used, that digital acceptance is the only operative contract document, or that the Bank cannot assign or sell its receivable. Those questions remain **unknown**.
+
+This example therefore does not substantiate the supplied video's broad “bank purchases the borrower's promissory note” claim. It does not disprove that such an arrangement could occur under a different product, contract or transaction.
+
+## 17. Nigerian bank-document outreach tracker — 2026-12-28
+
+The purpose of the outreach is to obtain blank, current and formally releasable product documents, not private executed customer contracts. Requests are evidence-gathering steps, not proof of any legal proposition.
+
+| Institution | Product/scope being pursued | Contact status as reported | Evidence/result so far |
+|---|---|---|---|
+| Access Bank | Personal-loan documentation request; the precise scope/channel of the submitted message was not independently captured in this log | User reports message sent; no reply reported as of 2026-12-28 | Earlier public research already contains a partial STPL pack and an incomplete standard Personal Loan pack. The new outreach response is pending. |
+| UBA | Standard Personal Loan documentation | User reports request sent; no reply reported as of 2026-12-28 | Earlier public research contains a product page and older application form, but no complete current KFS/offer/facility-agreement pack. Response pending. |
+| GTBank | Individual-customer QuickCredit | Product clarified and public information reviewed; no additional blank documents supplied; support chat said it could not refer the request internally | Product-specific public findings recorded in Section 16. Outstanding points remain unknown. |
+
+**Outreach controls and interpretation:**
+- Record the actual submission date, channel, recipient/team, exact product and wording when known; do not infer a channel or delivery confirmation.
+- Ask for blank or formally releasable specimens only. Do not request or publish BVNs, account numbers, signatures, customer names or executed private contracts.
+- A non-response, inability to refer a request, or absence of a public document is not evidence that a document or legal arrangement does not exist.
+- Compare responses using the same questions: current version/effective date, KFS, offer and agreement, acceptance method and evidence retention, separate repayment/security instruments, assignment/transfer rights, and disbursement evidence.
+- Do not generalise one product's documentation to the whole bank or to Nigerian banking generally.
+
+**Next step:** Allow Access Bank and UBA time to respond. Review any reply or documents against the common checklist, update this log with the exact material received, and avoid repeating the same unanswered GTBank questions unless new evidence or a new contact route becomes available. No script, narration, storyboard or production is approved by this outreach update.
+
