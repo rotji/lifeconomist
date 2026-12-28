@@ -178,3 +178,28 @@ The earlier matrix's qualified conclusion survives, but it must now explicitly a
 
 A UK Financial Ombudsman decision, DRN-3152899, is a separate consumer misconception example: a borrower could not unilaterally discharge an existing loan by sending a self-issued promissory note; the decision says the note was a promise to pay, not money/legal tender. It does not speak to origination. Source: https://www.financial-ombudsman.org.uk/decision/DRN-3152899.pdf.
 
+
+
+## 12. Updated status — proceed without the missing external video (2026-12-28)
+
+The user elected to continue research without the external video's link. The preliminary proposition-level audit remains useful, but no exact quotation, timestamp, context or citation may be attributed to that missing source. The supplied YouTube URL was confirmed to be the completed Lifeconomist Episode 01.
+
+### Confidence and legal status updates
+
+| Proposition | Evidence status | Confidence / limitation |
+|---|---|---|
+| Ordinary Nigerian retail bank loans are generally purchases of borrower promissory notes at origination | Not established by reviewed product documents, CBN materials or public examples | Moderate confidence in this qualified negative finding; public operative contracts for Access/UBA remain unavailable and no universal claim is justified |
+| Banks can invest in corporate commercial paper documented by a CP note | Supported by CBN's 2009 BA/CP framework historically, CBN 2022/23 guidelines referencing compliance with the 11 September 2019 framework, and SEC 2024/25 CP rules | High that CP is a distinct regulated market instrument; authenticated final copy of the CBN 2019 guideline still needs confirmation because the hosted PDF found is marked DRAFT |
+| A particular loan can include a separate promissory note | Supported by the specialised Beloxxi corporate export-finance case and an undated Daylight MFB public form | High that such examples exist; low confidence about current use of Daylight form and no inference to ordinary retail practice |
+| A contractual repayment covenant automatically constitutes a negotiable promissory note | Not supported; Bills of Exchange Act LFN 2004 source requires statutory elements and delivery | High as a statement of the distinction, subject to the Act-consolidation caveat; PLAC says the LFN 2004 compilation reflects law as at 31 December 2002 and is not comprehensively updated |
+| Accounting recognition of a loan receivable proves purchase of a note | False inference; IFRS 9 recognition follows becoming party to contractual provisions; derecognition has separate transfer/risk/reward/control tests | High for IFRS 9 conceptual distinction; exact Nigerian adoption and any named bank policy not certified |
+| Later assignment, sale, securitisation, subrogation or servicing proves original note purchase | Not established; these are legally/accountingly distinct events | High as a methodological distinction; actual transfer documents are absent |
+| Every promissory note is a security | Overbroad; statutory definitions vary by jurisdiction and purpose | High that the statement cannot be generalised; individual instrument classification remains fact-specific |
+
+### Updated next actions
+
+1. Complete a side-by-side public-document comparison for GTBank QuickCredit, Access Small Ticket Personal Loan/Payday Loan, UBA Personal Loan, Daylight MFB form, and any relevant overdraft/card or invoice-finance examples already collected. Record only document wording actually available; distinguish product page, application form, KFS, offer letter, facility agreement, security and note.
+2. Keep the Access/UBA requests pending without follow-up.
+3. Seek an authenticated final copy/status for the CBN 11 September 2019 BA/CP guideline; do not call the CBN-hosted DRAFT PDF operative.
+4. Retain the Bills of Exchange Act consolidation caveat and IFRS 9 Nigerian-adoption caveat.
+5. Decide the research readiness gate after the document comparison. No interviews, script or production yet.
