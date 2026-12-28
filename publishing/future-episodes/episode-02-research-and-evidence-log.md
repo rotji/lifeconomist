@@ -877,3 +877,103 @@ The official Gazette's Ninth Schedule lists:
 **Critical scope point:** Section 136 is not a general stamp-duty rule for every personal loan. It is framed around loan capital of a company and defines the covered debt by reference to debt raised by a corporation, company or body established in Nigeria, subject to its exclusions. It should not be casually applied to an ordinary individual consumer loan. Similarly, the promissory-note schedule entry is a tax classification/rate; it does not prove that a particular repayment clause is a negotiable promissory note under the Bills of Exchange Act, and does not establish that the bank bought the instrument.
 
 **Primary source:** Official Gazette, Nigeria Tax Act 2025, Act No. 7, Gazette No. 117, 26 June 2025: https://www.nass.gov.ng/documents/download/11249. The Gazette arrangement of sections and operative text have been cross-checked directly. Use the official Gazette over search snippets or secondary summaries where their numbering conflicts.
+
+
+## 2026-12-28 — Nigeria Tax Act: certified-copy reconciliation, stamp-duty mechanics and CBN status
+
+### 1. Source hierarchy and numbering discrepancy discovered
+
+A further source check found that the Nigeria Revenue Service (NRS) website currently links to a PDF of the Nigeria Tax Act 2025 whose Chapter Five numbering differs from the copy released by the National Assembly as the **Certified True Copy (CTC)** in January 2026.
+
+- **National Assembly CTC / final approved copy for print:** the accessible PDF is linked from the 4 January 2026 Premium Times page titled “DOWNLOAD: Certified True Copies of Nigeria's new Tax Laws”. The House of Representatives' 5 January 2026 public statement says the Acts certified and released by the National Assembly are the only authentic and authoritative versions, and asks the public to disregard other versions not certified by the National Assembly.
+- **NRS-hosted PDF:** the official NRS tax-law page links to a PDF that shows a different Chapter Five numbering (for example, bill of exchange at s128 and promissory note at s129, with later provisions shifted). This discrepancy is recorded, not silently harmonised.
+
+**Working source rule for this project:** use the National Assembly-released CTC/final approved copy as the controlling text for this research, while retaining a note that the NRS-hosted copy currently differs. Do not present the discrepancy as proof of fraud or make claims about how it arose. If the law is to be relied on in a legal proceeding or a high-stakes legal opinion, obtain a certified copy directly from the National Assembly/Clerk and legal advice.
+
+Sources:
+- [House of Representatives statement on release of CTCs and authoritative versions, 5 January 2026](https://von.gov.ng/house-of-reps-releases-tax-acts-to-public/)
+- [Premium Times page linking the National Assembly-released final approved copy, 4 January 2026](https://www.premiumtimesng.com/news/top-news/847380-download-certified-true-copies-of-nigerias-new-tax-laws.html)
+- [Direct PDF copy linked from that CTC download page](https://media.premiumtimesng.com/wp-content/files/2026/01/Final-Approved-Copy-for-Print-NIGERIA-TAX-ACT-2025.pdf)
+- [NRS tax-law page and its linked NRS-hosted Nigeria Tax Act PDF](https://www.nrs.gov.ng/tax-laws/nigeria-tax-act)
+
+### 2. Chapter Five provisions in the National Assembly CTC
+
+The CTC/final approved copy gives the following relevant numbering:
+
+- **s123 — Charge of duties:** imposes stamp duties at the Ninth Schedule rates on instruments first executed in Nigeria, or executed outside Nigeria but relating to property, matters or things done in Nigeria, subject to the Act's exemptions.
+- **s124 — Manner of denoting duty:** permits tax stamps, a die, electronic/digital tagging, electronic receipt, certificate or another method determined by the relevant tax authority.
+- **s125 — Obligation to stamp:** a chargeable instrument executed in Nigeria is to be stamped no later than 30 days after execution by the person required to pay the duty. Subsection (2) contains rules identifying persons responsible for duty in specified transactions, including a person taking security.
+- **s126 — Admissible evidence:** an unstamped dutiable instrument is generally inadmissible in court, judicial/arbitration proceedings and for evidentiary requirements, with a stated exception for criminal proceedings.
+- **s127 — Bill of exchange:** a broad, Chapter Five-specific definition, including drafts, orders, cheques, letters of credit and other documents/writings entitling or purporting to entitle a person to payment by another.
+- **s128 — Promissory Note:** expressly limited to Chapter Five purposes; includes a document or writing (other than a bank note) containing a promise to pay any sum of money. Subsection (2) also covers promises payable from a particular fund or on a condition/contingency.
+- **s136 — Duty on loan capital:** imposes ad valorem duty on loan capital of a company. The definition covers debenture stock, other stock, funded debt or other debt raised by a corporation, company or body established in Nigeria, with exclusions for overdrafts, loans obtained for a period not exceeding 12 months and specified on-lending arrangements.
+- **s137 — Marketable security:** concerns an instrument made for the purpose of issuing marketable securities by or on behalf of a company/body established in Nigeria.
+- **s138 — Appraisements.**
+- **s139–s142:** address duplicates/counterparts, multiple transactions in one instrument, multiple instruments for one transaction, and non-monetary consideration.
+
+**Ninth Schedule:**
+- Promissory note (see bill of exchange): **0.1% ad valorem**.
+- Bill of exchange of any other kind (local and foreign): **0.10% ad valorem**.
+- Capital duty on loan capital: **0.125% ad valorem**, with listed exclusions for overdrafts, loans not exceeding 12 months and qualifying on-lending arrangements.
+- Capital duty on loan capital issued wholly or partly to convert/consolidate existing capital: **0.1%**, lender shown as liable.
+
+The Ninth Schedule row for a promissory note does not clearly populate a separate “person liable to pay duty” field in the extracted CTC table; do not invent that detail. Section 125 and applicable tax-administration rules need to be considered for a specific instrument.
+
+**Stamp-duty interpretation safeguards:**
+1. A tax definition for Chapter Five is not the Bills of Exchange Act's test for a negotiable promissory note. The two statutes have different purposes and definitions.
+2. A 0.1% stamp-duty classification for a promissory note does not prove that a particular loan agreement or repayment covenant is a promissory note.
+3. A stamp-duty entry for loan capital does not prove that a bank purchases a borrower's note. It is a tax rule for qualifying loan capital and is conceptually separate from sale, negotiation, assignment, endorsement or purchase.
+4. Section 136 is not a general tax charge on every individual consumer loan. Its defined scope is corporate/body debt and it expressly excludes specified categories; do not apply it to a natural-person QuickCredit/consumer loan without a specific legal basis.
+5. Section 137's marketable-security provision is not a blanket classification of ordinary loan agreements as marketable securities.
+6. The Act repeals the former Stamp Duties Act from commencement; the Nigeria Tax Act commencement date printed in the CTC is **1 January 2026**. The official CTC is therefore the primary text for the post-commencement framework, subject to checking subsequent amendments and regulations.
+
+### 3. Tax Act effect on the episode's central claim
+
+The Tax Act is relevant because it separately recognises and charges certain instruments, including promissory notes and qualifying loan capital. It does **not** say that every ordinary bank loan is a purchase of a promissory note. The legal sequence still needs to be established from the actual documents:
+
+- What instrument did the borrower execute?
+- Was it merely a loan agreement/covenant, or a separate note meeting the Bills of Exchange Act test?
+- Who was the named payee/holder and was the instrument delivered?
+- Did any endorsement, negotiation, assignment, sale or purchase occur?
+- What consideration and legal rights moved, and at what point?
+
+A stamp-duty rate or tax classification cannot answer those transaction-specific questions by itself.
+
+### 4. CBN Consumer Protection Regulations — current-status update
+
+The official CBN website continues to host the **Consumer Protection Regulations dated 20 December 2019**. The 2024 CBN revision located remains described by CBN as an exposure draft. A final replacement instrument was not located in this search.
+
+Affirmative evidence of continued CBN reliance on the 2019 Regulations:
+- CBN's **27 November 2025** circular on advertising compliance expressly cites the Consumer Protection Regulations (2019) and directs regulated institutions to comply with the relevant disclosure/fair-marketing requirements.
+- CBN's **Nigeria Payments System Vision 2028** publication (2026) refers to the 2019 Regulations as part of the operational consumer-protection framework.
+- CBN's Reforms and Initiatives page still describes the revised consumer-protection regulations as an exposure draft.
+
+This supports describing the 2019 Regulations as a framework CBN continued to reference in 2025–2026. It is not a formal legal certificate that no later final amendment exists; retain a final-instrument search as an open check before making an absolute current-status statement.
+
+**Exact clauses rechecked in the official 2019 PDF:**
+- **4.1.1–4.1.6:** clear, legible, durable documents; institution/customer identification; no misleading/deceptive documents; oral explanation where requested or needed; written disclosure of terms; explanation of technical terms.
+- **4.3.1 and 4.3.4–4.3.6:** pre-contract disclosure; consumer-loan KFS; at least two days to review a draft contract unless waived in writing; three working days after signing to cancel without penalty/charges unless waived in writing.
+- **4.4.3–4.4.4:** minimum credit-contract content, including tenor, interest/fees, APR and complaints information; free monthly statements for loan accounts.
+- **4.5.1:** detailed credit-facility disclosures, including borrower, credit type/purpose, collateral, amount/limit, drawdown conditions, fees, repayment schedule, early liquidation, total cost and default rates.
+- **5.2.2–5.2.3:** sustainable repayment-capability and credit-history checks before granting consumer credit.
+
+Sources:
+- [CBN Consumer Protection Regulations 2019](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf)
+- [CBN 27 November 2025 advertising-compliance circular](https://www.cbn.gov.ng/Out/2025/CD/COMPLIANCE%20WITH%20REGULATORY%20PROVISIONS%20ON%20ADVERTISEMENT%20AND%20IMMEDIATE%20WITHDRAWAL%20OF%20NON-COMPLIANT%20ADVERTISEMENTS.pdf)
+- [CBN Reforms and Initiatives page](https://www.cbn.gov.ng/AboutCBN/Reforms.html)
+- [CBN Nigeria Payments System Vision 2028](https://www.cbn.gov.ng/Out/2026/CCD/Nigeria%20Payments%20System%20Vision%202028.pdf)
+
+### 5. Updated research conclusion and next actions
+
+**What is now supported:** the CTC tax law recognises promissory notes as dutiable instruments and separately addresses qualifying loan capital and marketable-security instruments. The CBN consumer-protection rules prescribe significant disclosure requirements for covered consumer credit.
+
+**What is not established:** none of these tax or consumer-protection provisions establishes that an ordinary Nigerian bank loan is, by legal necessity, a purchase by the bank of a promissory note issued by the borrower.
+
+**Next research actions:**
+1. Obtain or verify the CTC directly from the National Assembly and resolve the differing section numbering in the NRS-hosted PDF; preserve the discrepancy in the source register.
+2. Check for subsequent amendments/regulations to Chapter Five and the Ninth Schedule after 1 January 2026.
+3. Finish the Bills of Exchange Act amendment-history check.
+4. Complete the Nigeria-first evidence synthesis: distinguish consumer personal loans, SME/corporate loans, overdrafts, cash-backed loans and microfinance products.
+5. Move to UK comparison only after these Nigerian evidence gaps are properly bounded.
+
+No script, production or interviews at this stage.
