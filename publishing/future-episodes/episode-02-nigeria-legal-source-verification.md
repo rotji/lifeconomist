@@ -97,3 +97,26 @@ For the episode, keep the conceptual distinction: IFRS 9 recognition occurs when
 8. No transaction-specific signed Access Bank or UBA documents have yet been supplied. Their requests remain pending; no additional follow-up outreach is authorised.
 
 **Next:** integrate this checkpoint into the main Episode 02 evidence log and matrix, correct superseded Nigeria Tax Act section references in the canonical research log, then continue to the evidence synthesis/readiness gate. No interviews, script or production yet.
+
+
+## 8. Supplementary source-status verification — 2026-12-29
+
+### Bills of Exchange Act: what the 1964 amendment actually changed
+
+The 1964 source has now been located in the Federal Government of Nigeria Gazette archive. The 17 June 1964 Extraordinary Gazette (No. 53, Vol. 51, Part A) publishes the **Bills of Exchange Act, 1964**, titled “An Act to amend the law relating to Bills of Exchange; and for purposes connected therewith.” The amendment's operative provisions concern payment by bankers of unendorsed cheques and other prescribed instruments, protection of collecting bankers, and the definition of “prescribed instrument”; it is not evidence that the substantive promissory-note definition in the 1917 Act was rewritten. The 1964 Act's section 5 provides for commencement by ministerial order, so the Gazette publication date alone should not be described as its commencement date unless the relevant order is also established. The PLAC LFN 2004 text incorporates the 1964 references in its consolidated text, including around interpretation and crossed-cheque provisions. Sources: Gazette 17 June 1964 https://archive.gazettes.africa/archive/ng/1964/ng-government-gazette-supplement-dated-1964-06-17-no-53-part-a.pdf ; Senate debates on the Bill https://ir.nilds.gov.ng/bitstream/handle/123456789/544/Senate%20Debates%201964-1965%20Volume%2013%20d.pdf?isAllowed=y&sequence=3 ; PLAC Act text https://www.lawsofnigeria.placng.org/print.php?sn=50.
+
+**What this resolves:** at least one identifiable amendment to the Bills of Exchange Act is documented and its subject matter is now clear. The research still has not located an authoritative official consolidated current text or a complete official amendment/commencement history through 2026. The proper statement remains: the accessible LFN 2004 text includes the 1964 amendment material, but it is not a certified current consolidation. We should not say the Act has had no other amendments or that ss.85–86 are definitively untouched by every subsequent law without a full legislative-history check.
+
+### CBN 2019 BA/CP Guidelines: primary-source status strengthened, currentness bounded
+
+A second CBN-hosted copy of the Guidelines, dated **11 September 2019**, has been opened and inspected. It carries the CBN institutional heading and is not visibly marked DRAFT. Its content expressly states that the guidelines are issued under section 33(1)(b) of the CBN Act 2007. It defines CP as an unconditional promise to pay, says a bank investing its own funds in CP reports the investment on balance sheet and treats it as a loan, and requires a Commercial Paper Note among standard CP documentation (section 4.2). The document also explains that investors purchase CP at a discounted value through the issuing/payment-agent process and hold/redeem it at maturity.
+
+CBN's 2022/2023 Monetary, Credit, Foreign Trade and Exchange Guidelines, section 3.3.7, expressly directs banks to continue complying with the 11 September 2019 BA/CP Guidelines. This is strong official corroboration that CBN treated the 2019 text as applicable in the 2022/2023 policy period. It is **not by itself proof of unchanged status in every later year through 2026**. A separate CBN-hosted copy is visibly watermarked DRAFT, so cite the clean CBN-hosted copy and the 2022/23 cross-reference, and explain the duplicate-file discrepancy if relevant. No later CBN rescission or replacement was identified in this targeted search, but absence of a located rescission is not proof none exists. Sources: clean CBN-hosted copy https://www.cbn.gov.ng/out/2019/bsd/guidelines%20on%20issuance%20and%20treatment%20of%20bas%20and%20cps_september%202019%20%28002%29.pdf ; CBN 2022/23 Guidelines https://www.cbn.gov.ng/Out/2022/MPD/Credit%20Guidelines%202022%20-2023%2020.05.2022.pdf.
+
+### Updated confidence
+
+- The 1964 amendment's subject matter is now verified from the archived Gazette; complete current amendment/commencement history remains open.
+- The CBN 2019 BA/CP Guidelines have a clean primary-source copy and an explicit CBN 2022/23 compliance cross-reference. Confidence is high that CBN treated the framework as applicable in 2022/23; later status through 2026 remains unconfirmed.
+- The episode can accurately use CP as a documented counterexample of a distinct corporate note issuance and bank investment, but must not label it proof of ordinary retail personal-loan note purchase.
+
+**Research gate:** these two items no longer block conceptual analysis. Retain their stated limitations in the final evidence matrix. Proceed to the accounting mechanics workstream; do not represent the legal source history as fully closed.
