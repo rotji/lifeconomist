@@ -159,3 +159,24 @@ No further bank outreach is authorised while Access Bank/UBA requests remain pen
 ## 9. Research decision
 
 This comparison is sufficient to proceed to synthesis and an evidence-readiness review. It is not sufficient to claim every Nigerian personal-loan contract is note-free or to identify the legal form of an individual bank's loan without the executed product documents. Keep the conclusion narrow and evidence-led.
+
+
+## 10. Source verification update — 29 December 2026
+
+### Movable collateral: statutory basis clarified
+
+The CBN's current National Collateral Registry page states that the **Secured Transactions in Movable Assets Act 2017 (STMA)** provides the statutory backing for the Registry. The CBN Registry and its FAQ explain that movable collateral may remain in the borrower's possession, that a security agreement creates the security interest, and that registration of a financing statement perfects it. The FAQ expressly says individuals may grant security over consumer goods and movable property, and that land/immovable property is dealt with under separate conveyancing/land-registry laws. The STMA 2017 should therefore be cited as the principal statutory basis; the 2015 CBN Regulations are relevant operational/regulatory material but should not be presented as the sole or current statutory foundation. The CBN 2014 PDF copy is historical and should not be used alone to state the current law.
+
+Sources: CBN National Collateral Registry page https://www.cbn.gov.ng/DFD/ncr.html ; NCR FAQ https://ncr.gov.ng/home/faq ; STMA 2017 text https://placng.org/i/wp-content/uploads/2019/12/Secured-Transactions-in-Movable-Assets-Act-2017.pdf.
+
+### Securitisation: 2026 legal-practice confirmation and consumer-loan relevance
+
+The 2026 Chambers Global Practice Guide, “Securitisation — Nigeria”, identifies the **SEC Rules on Securitisation 2015**, SEC Consolidated Rules 2013, **Investments and Securities Act 2025**, and CAMA 2020 (as amended) among the applicable laws/regulations. It specifically identifies mortgage loans and receivables under consumer contracts, including car loans and personal loans, as common Nigerian securitisation asset types. It describes transfer of those receivables and associated risks to an SPV, the SPV's issuance of ABS to investors, and the possibility that the originator continues as servicer with SEC approval.
+
+This is important because it gives current specialist secondary-source support for the proposition that consumer/personal-loan receivables can be securitised in Nigeria. It remains a legal-practice guide, not proof that a named bank has securitised a particular portfolio. It also reinforces the distinction between (a) the original borrower's loan, (b) later transfer of the receivable to the SPV, and (c) ABS notes issued by the SPV to investors. It is not evidence that the original bank purchased a promissory note from each borrower at loan origination.
+
+Source: Chambers Global Practice Guide, Securitisation 2026 — Nigeria, especially §§1.1–1.3, 2.1–2.7 and 3.1–3.3: https://chambers.com/practice-guides/guides/securitisation/nigeria/law-and-practice.
+
+### Updated assessment of Transaction 4
+
+The previous evidence gap “a Nigerian transaction-specific prospectus/offer document or bank-specific transfer example” remains open, but the conceptual structure and Nigerian legal-market relevance are now better supported. We can say that Nigerian securitisation law/practice recognises mortgage and consumer/personal-loan receivables as possible/common asset classes; we cannot identify a named bank's completed transaction without a public transaction document or audited disclosure.
