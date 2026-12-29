@@ -1896,3 +1896,10 @@ Created [Episode 02 Script Architecture](episode-02-script-architecture.md) afte
 The editorial scope is deliberately bounded: explain what ordinary loan terms create; distinguish repayment covenant from negotiable promissory note; separate collateral, commercial paper and later receivables transfer; and explain that servicing, ownership, recourse/default risk and IFRS derecognition are distinct. It does not claim that every Nigerian personal-loan borrower signs or does not sign a separate note.
 
 The architecture sets a provisional 5:30–6:30 runtime target and requires the eventual narration to be read aloud and timed. No visual assets are commissioned and no production is approved at this stage. The next work item is the first narration draft, followed by factual, structural and spoken-readability review.
+
+
+## 29 December 2026 — First narration draft opened
+
+Created [Episode 02 First Narration Draft v0.1](episode-02-script-draft-v0.1.md), containing only the opening hook/section (target 0:00–0:35). The narration introduces a recognisable personal-loan acceptance scenario, asks what the borrower has agreed to, and distinguishes a loan repayment promise from a promissory note without asserting that a particular bank uses one.
+
+The draft includes visual/editing direction, a provisional spoken-duration check, accuracy safeguards and a review gate. The remaining narration is intentionally not drafted yet: the opening should first be reviewed for recognisability to a Nigerian viewer, clarity and non-sensational tone. The future-episodes index now links the draft and marks the opening as awaiting review. No production assets have been commissioned.
