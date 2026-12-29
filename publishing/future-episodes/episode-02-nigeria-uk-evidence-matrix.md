@@ -203,3 +203,17 @@ The user elected to continue research without the external video's link. The pre
 3. Seek an authenticated final copy/status for the CBN 11 September 2019 BA/CP guideline; do not call the CBN-hosted DRAFT PDF operative.
 4. Retain the Bills of Exchange Act consolidation caveat and IFRS 9 Nigerian-adoption caveat.
 5. Decide the research readiness gate after the document comparison. No interviews, script or production yet.
+
+
+## 13. Nigeria legal-source verification update — 2026-12-29
+
+The new [Nigeria Legal-Source Verification checkpoint](episode-02-nigeria-legal-source-verification.md) strengthens and qualifies the matrix:
+
+- **Bills of Exchange Act:** accessible LFN 2004 text ss.85–86 sets the promissory-note elements and delivery requirement. PLAC says the compilation reflects law as at 31 December 2002 and is not a fully updated consolidation. Current complete amendment history remains unresolved.
+- **Nigeria Tax Act 2025:** National Assembly-hosted copy numbering is s.127 bill of exchange and s.128 promissory note, with s.128 limited to Chapter Five tax purposes. Earlier s.129 references are superseded. A separately hosted NRS PDF shows shifted numbering; use the National Assembly-hosted Act for this checkpoint and preserve the discrepancy.
+- **Investments and Securities Act 2025:** s.357 recognises promissory notes and corporate-issued notes within the statutory securities framework. This supports securities-market examples, not a claim that every retail loan covenant is a security.
+- **CBN BA/CP framework:** a non-watermarked CBN-hosted copy of the 11 September 2019 guidelines was located; CBN 2022/23 Guidelines s.3.3.7 refers banks to that framework. A duplicate CBN-hosted PDF is marked DRAFT and no signed issuance record was found. CP is a real, distinct corporate money-market instrument in which banks can invest.
+- **Consumer protection:** CBN's 27 November 2025 circular refers to the 2019 Consumer Protection Regulations as existing requirements, supporting continued relevance. Public absence of a KFS is not evidence that a particular borrower did not receive one.
+- **IFRS 9:** IFRS Foundation and CBN sources confirm relevance to Nigerian banks. Accounting recognition/derecognition does not prove negotiability or purchase of a separate note.
+
+These findings do not change the qualified conclusion: ordinary Nigerian retail loans are not shown by the public evidence reviewed to be generally originated through purchase of a separate borrower promissory note. Do not make universal claims. Keep pending Access/UBA documentation and the statutory consolidation limitation visible.
