@@ -1435,3 +1435,12 @@ Created [Episode 02 Nigeria Legal-Source Verification](publishing/future-episode
 **CP framework:** a non-watermarked CBN-hosted copy of the 11 September 2019 BA/CP Guidelines was located, and CBN 2022/23 Guidelines s.3.3.7 refers banks to that framework. A duplicate CBN PDF is marked DRAFT; no signed issuance record found. **Consumer protection:** CBN's 27 November 2025 circular refers to the 2019 Consumer Protection Regulations as existing requirements. **Accounting:** IFRS Foundation Nigeria profile and CBN sources confirm IFRS application to banks, making IFRS 9 relevant; accounting recognition/derecognition does not establish note purchase or negotiability.
 
 Next: correct older superseded statutory references in canonical files, integrate this checkpoint into the evidence matrix, and complete evidence-readiness assessment. No further outreach while Access/UBA requests remain pending; no interviews, script or production.
+
+
+## 2026-12-29 — Episode 02: legal-source status refinement
+
+The 17 June 1964 Federal Government Gazette containing the Bills of Exchange Act 1964 was located. Its subject is banker payment of unendorsed cheques/prescribed instruments and protection of collecting bankers, not a demonstrated rewrite of the core promissory-note definition. Section 5 makes commencement dependent on a ministerial order; the relevant order and complete current amendment history have not yet been located. Details and source links are in [Episode 02 Nigeria Legal-Source Verification](publishing/future-episodes/episode-02-nigeria-legal-source-verification.md#8-supplementary-source-status-verification--2026-12-29).
+
+A clean, non-watermarked CBN-hosted copy of the 11 September 2019 BA/CP Guidelines was inspected. It invokes CBN Act s.33(1)(b), defines CP as an unconditional promise, requires a Commercial Paper Note, and describes a bank's own-funds CP investment as an on-balance-sheet loan. CBN's 2022/23 Guidelines s.3.3.7 directs banks to continue complying with the 2019 framework. This verifies official recognition for the 2022/23 policy period, but not necessarily unchanged status through 2026. Another CBN-hosted duplicate is visibly marked DRAFT; preserve the source-provenance note.
+
+The two source questions no longer block the conceptual analysis but remain bounded limitations. Next workstream: accounting mechanics. No new bank outreach, interviews, script or production.
