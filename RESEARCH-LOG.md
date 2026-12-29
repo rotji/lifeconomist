@@ -1467,3 +1467,12 @@ Created [Episode 02 Four-Transaction Comparison](publishing/future-episodes/epis
 Source refinement: the CBN National Collateral Registry identifies the Secured Transactions in Movable Assets Act 2017 as the Registry's statutory basis. A 2026 specialist Nigerian securitisation guide identifies consumer-contract receivables, including personal loans, as securitisation asset classes. This supports the conceptual model but does not prove a named bank's completed transaction. Current SEC rule status and a transaction-specific Nigerian example remain open.
 
 Working conclusion: reviewed public evidence does not establish that ordinary Nigerian retail personal loans are generally originated by purchase of a separate borrower promissory note. Avoid universal claims. Access Bank Partnerships and UBA requests remain pending; no additional outreach, interviews, script or production.
+
+
+## 2026-12-29 — Episode 02 evidence-readiness review
+
+Created [Episode 02 Evidence-Readiness Review](publishing/future-episodes/episode-02-evidence-readiness-review.md). Verdict: **YELLOW — strong research foundation, not cleared for final script**. The review checks the central claims, Nigeria bank-document evidence, legal and accounting sources, counterarguments, securitisation examples, SEC Rules status under ISA 2025 and remaining blockers.
+
+New transaction examples: SEC-filed CERPAC Receivables Funding SPV Plc Series 3 Pricing Supplement (2021), showing SPV bonds backed by assigned CERPAC receivables (not bank personal loans); and a legal-adviser announcement of a completed US$60m Nigerian fintech car-loan receivables securitisation (2024), without underlying transaction documents in the announcement. These establish relevant Nigerian securitisation examples but not bank purchase of borrower notes at ordinary loan origination.
+
+Next: inspect the full CERPAC shelf prospectus and seek publicly available underlying documents for the 2024 car-loan securitisation. Continue waiting for Access Bank Partnerships and UBA without follow-up. No interviews or production.
