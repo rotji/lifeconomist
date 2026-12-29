@@ -257,3 +257,12 @@ The four structures are now compared: ordinary personal loan; loan secured by co
 Source refinement: CBN's National Collateral Registry identifies the Secured Transactions in Movable Assets Act 2017 as its statutory basis; the registry FAQ explains security agreements, financing-statement registration and the distinction between movable collateral and land. A 2026 specialist Nigerian securitisation guide identifies consumer-contract receivables, including personal loans, as securitisation asset classes. This supports the legal-market relevance of the model, but it is not transaction evidence for any named bank. SEC securitisation rules' current status and a named transaction remain to be verified.
 
 The qualified conclusion is unchanged: public evidence reviewed does not establish that ordinary Nigerian retail personal loans are generally originated by purchase of a separate borrower promissory note. Do not claim this never occurs.
+
+
+## 18. Evidence-readiness review and transaction examples — 2026-12-29
+
+Created [Episode 02 Evidence-Readiness Review](episode-02-evidence-readiness-review.md). Readiness is YELLOW: the conceptual, legal and accounting explanation is well supported, but current representative borrower paperwork remains insufficient to clear a final script or a universal statement about what Nigerian personal-loan borrowers sign.
+
+Transaction evidence now includes the SEC-filed CERPAC Receivables Funding SPV Plc Series 3 Pricing Supplement (2021), which discloses SPV bonds backed by assigned CERPAC receivables (not bank personal loans), and a legal-adviser announcement (13 Jan 2024) of a US$60m Nigerian fintech car-loan receivables securitisation (underlying transaction documents not included). These support the existence of Nigerian receivables securitisation, not the claim that banks buy promissory notes from ordinary borrowers at loan origination.
+
+SEC Rules status remains cautious: 2015 Rules are SEC-hosted and cited in 2026 specialist practice material, but the exact transitional/amendment status under ISA 2025 was not formally confirmed. The readiness review sets out publication wording and remaining blockers.
