@@ -1803,3 +1803,14 @@ A clean, non-watermarked CBN-hosted copy of the 11 September 2019 BA/CP Guidelin
 Created [Episode 02 Accounting Mechanics: Bank Loans and Deposits](episode-02-accounting-mechanics-bank-loans-and-deposits.md). It sets out the bank's loan receivable as a contractual financial asset, the customer deposit as the bank's financial liability, and simplified double-entry examples for loan origination and principal repayment. It distinguishes same-bank payments from interbank settlement, principal from interest, bank lending from non-bank lending, and original recognition from later assignment/securitisation. It also explains why IFRS recognition of a loan asset does not prove a separate negotiable note was issued or purchased.
 
 This is a conceptual first-pass model. It does not claim to reproduce the internal ledger of a named Nigerian bank or establish the documents signed by a particular borrower. The exact accounting treatment depends on the contract, product, facts and applicable IFRS requirements. Next: cross-check the model against CBN/IFRS sources and build the four-transaction comparison before the research-readiness gate. No script or production yet.
+
+
+## 2026-12-29 — Four-transaction comparison completed
+
+Created [Episode 02 Four-Transaction Comparison](episode-02-four-transaction-comparison.md). It compares (1) ordinary personal lending, (2) collateralised lending, (3) purchase/investment in separately issued commercial paper or a promissory-note instrument, and (4) later assignment/securitisation of existing loan receivables.
+
+The comparison distinguishes the contractual repayment claim, collateral/security rights, a separately issued CP Note, and later transferred receivables/ABS notes. It includes a simplified origination entry, CBN movable-collateral framework, CBN BA/CP issuance/investment mechanics, SEC securitisation framework and IFRS 9 transfer/derecognition distinctions. Each flow is followed by a plain-language explanation.
+
+**Working conclusion:** the public evidence reviewed does not establish that ordinary Nigerian retail personal loans are generally originated by the originating bank purchasing a separate borrower promissory note. CP investment and later securitisation are genuine but distinct structures. This is not a universal claim that no retail loan ever uses a separate note. Access Bank and UBA documents remain pending; no additional outreach, interviews, script or production.
+
+Next: conduct an evidence-readiness review, check the current status of SEC securitisation rules, and seek transaction-specific public evidence for a Nigerian receivables transfer before deciding whether the episode can move to scripting.
