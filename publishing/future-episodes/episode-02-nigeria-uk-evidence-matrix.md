@@ -217,3 +217,14 @@ The new [Nigeria Legal-Source Verification checkpoint](episode-02-nigeria-legal-
 - **IFRS 9:** IFRS Foundation and CBN sources confirm relevance to Nigerian banks. Accounting recognition/derecognition does not prove negotiability or purchase of a separate note.
 
 These findings do not change the qualified conclusion: ordinary Nigerian retail loans are not shown by the public evidence reviewed to be generally originated through purchase of a separate borrower promissory note. Do not make universal claims. Keep pending Access/UBA documentation and the statutory consolidation limitation visible.
+
+
+## 14. Legal-source status refinement — 2026-12-29
+
+See [Nigeria Legal-Source Verification, section 8](episode-02-nigeria-legal-source-verification.md).
+
+- The 17 June 1964 Federal Government Gazette has now been located. The Bills of Exchange Act 1964 amended banker payment/collection rules for prescribed instruments; it is not evidence of a change to the core promissory-note definition. Section 5 made commencement dependent on a ministerial order; the order has not yet been located. The complete current amendment history therefore remains open.
+- A clean CBN-hosted copy of the 11 September 2019 BA/CP Guidelines was verified. It is not visibly marked DRAFT, states its CBN Act s.33(1)(b) authority, defines CP as an unconditional promise, requires a Commercial Paper Note, and describes bank investment treatment. CBN's 2022/23 Guidelines s.3.3.7 expressly referenced continued compliance. This corroborates applicability during that policy period, but not necessarily unchanged status through 2026. A duplicate CBN PDF is visibly marked DRAFT; retain the provenance discrepancy.
+- These findings strengthen the CP counterexample as a distinct corporate note issuance and bank-investment structure. They do not establish that ordinary retail personal loans are generally purchases of borrower notes.
+
+Proceed to accounting mechanics with these limitations visible; do not claim legal-source history is fully closed.
