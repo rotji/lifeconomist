@@ -2,13 +2,13 @@
 
 **Purpose:** Preserve connected questions discovered during production of the first bank-money documentary so they can be researched and developed later without interrupting the active production.
 
-**Status:** Research briefs only. Neither episode is approved for scripting, production, or publication.
+**Status:** Episode 02 research is complete enough for a bounded script draft; Episode 03 remains a research brief. Neither episode is approved for production or publication.
 
 ## Related episodes
 
 | Episode | Working title | Status | Central question |
 |---|---|---|---|
-| 02 | [What Does a Borrower Actually Sign?](episode-02-what-does-a-borrower-sign.md) · [Nigeria-first research log](episode-02-research-and-evidence-log.md) | Active research — Nigeria first | What legal obligation does a Nigerian borrower create, what does the lender acquire, and does the transaction involve a purchased promissory note/security? |
+| 02 | [What Does a Borrower Actually Sign?](episode-02-what-does-a-borrower-sign.md) · [Nigeria-first research log](episode-02-research-and-evidence-log.md) · [Script architecture](episode-02-script-architecture.md) | Research substantially complete; bounded script draft next | What legal obligation does a Nigerian borrower create, what does the lender acquire, and does the transaction involve a purchased promissory note/security? |
 | 03 | [If Banks Create Deposits, Why Do They Need Reserves?](episode-03-bank-deposits-reserves-and-settlement.md) | Research brief | How do deposits, central-bank reserves, and interbank payment settlement relate? |
 
 ## Relationship to the active production
@@ -36,4 +36,4 @@ Do not expand Episode 01 to absorb these investigations. Cross-reference them on
 
 ## Active priority
 
-Episode 01 production is complete and published to YouTube, LinkedIn and TikTok (links and verification qualifiers are in its production record). Episode 02 is now the active research task, beginning with Nigeria. Do not begin scripting or production until the legal sources, actual documents, counterarguments and evidence plan meet the research gates in its brief and research log. Episode 03 remains a parked research brief.
+Episode 01 production is complete and published to YouTube, LinkedIn and TikTok (links and verification qualifiers are in its production record). Episode 02 is now moving from research into a bounded first narration draft, guided by its [script architecture](episode-02-script-architecture.md). The research does not support universal claims about all Nigerian personal-loan documents. Production remains gated on script review and user approval. Episode 03 remains a parked research brief.
