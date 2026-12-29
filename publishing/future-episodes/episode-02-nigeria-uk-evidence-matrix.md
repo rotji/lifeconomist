@@ -235,3 +235,14 @@ Proceed to accounting mechanics with these limitations visible; do not claim leg
 Created [Episode 02 Accounting Mechanics: Bank Loans and Deposits](episode-02-accounting-mechanics-bank-loans-and-deposits.md). It explains the contractual loan receivable and matching deposit liability, simplified origination/principal repayment entries, payment settlement, interest/impairment, non-bank lending and later transfer/derecognition. It expressly separates accounting recognition from the legal question of whether a separate negotiable promissory note exists or was purchased.
 
 This is a conceptual model, not a named bank's ledger or transaction-specific accounting opinion. The four-transaction explanatory comparison is the next step. Keep legal-source limitations and pending Access/UBA documentation visible.
+
+
+## 16. Four-transaction comparison — 2026-12-29
+
+Created [Episode 02 Four-Transaction Comparison](episode-02-four-transaction-comparison.md), covering ordinary personal loans, collateralised loans, CP/note investment and later assignment/securitisation.
+
+Key distinction: a loan receivable is a contractual repayment right; collateral creates an additional security right; a CP Note is a separately issued corporate instrument purchased by an investor; and securitisation/assignment transfers existing receivables after origination, with an SPV potentially issuing its own ABS notes. These are not interchangeable legal/accounting events.
+
+The comparison integrates CBN movable-collateral requirements, the 2019 BA/CP Guidelines (with 2022/23 CBN cross-reference and source-status caveat), Nigeria SEC securitisation rules (current amendment status still to verify), and IFRS 9 transfer/derecognition principles. It includes the limits of each example and outstanding Access/UBA evidence requests.
+
+Working conclusion remains qualified: reviewed public evidence does not establish that ordinary Nigerian retail personal loans are generally originated through purchase of a separate borrower promissory note. Do not make a universal negative claim.
