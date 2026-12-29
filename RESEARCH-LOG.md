@@ -1424,3 +1424,14 @@ Access Bank responded positively to the Lifeconomist research enquiry, thanking 
 Created [Nigerian Retail-Loan Document Comparison](publishing/future-episodes/episode-02-nigerian-retail-loan-document-comparison.md), consolidating the already-reviewed public documents for GTBank QuickCredit, Access Bank STPL/Payday/standard Personal Loan, UBA Personal Loan, Daylight MFB and Sterling invoice discounting. The comparison distinguishes product descriptions, applications, KFS, offer/acceptance, facility agreements, security/set-off, assignment and negotiable promissory notes, and labels gaps rather than treating public absence as proof of non-existence.
 
 Access Bank has redirected the request to Partnerships; the formal referral has been sent and is pending. UBA remains pending. No further outreach was made. Next: source verification and research-readiness review, then decide whether the evidence supports a carefully qualified script. No interviews, script or production yet.
+
+
+## 2026-12-29 — Episode 02 Nigeria legal-source verification
+
+Created [Episode 02 Nigeria Legal-Source Verification](publishing/future-episodes/episode-02-nigeria-legal-source-verification.md). Key verified points: accessible Bills of Exchange Act LFN 2004 ss.85–86 distinguish a negotiable promissory note from a generic repayment covenant and require delivery, but PLAC warns the compilation reflects law as at 31 December 2002 and is not a current consolidated text. Current complete amendment history remains unresolved.
+
+**Statutory correction:** the National Assembly-hosted Nigeria Tax Act 2025 copy gives s.127 (bill of exchange) and s.128 (promissory note for Chapter Five tax purposes). Earlier s.129 references are superseded. The NRS-hosted PDF located in research shows shifted numbering; this discrepancy is recorded and the National Assembly-hosted copy is used for the current checkpoint.
+
+**CP framework:** a non-watermarked CBN-hosted copy of the 11 September 2019 BA/CP Guidelines was located, and CBN 2022/23 Guidelines s.3.3.7 refers banks to that framework. A duplicate CBN PDF is marked DRAFT; no signed issuance record found. **Consumer protection:** CBN's 27 November 2025 circular refers to the 2019 Consumer Protection Regulations as existing requirements. **Accounting:** IFRS Foundation Nigeria profile and CBN sources confirm IFRS application to banks, making IFRS 9 relevant; accounting recognition/derecognition does not establish note purchase or negotiability.
+
+Next: correct older superseded statutory references in canonical files, integrate this checkpoint into the evidence matrix, and complete evidence-readiness assessment. No further outreach while Access/UBA requests remain pending; no interviews, script or production.
