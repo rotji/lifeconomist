@@ -1823,3 +1823,14 @@ Created [Episode 02 Four-Transaction Comparison](episode-02-four-transaction-com
 A source-verification update was added to the comparison. It clarifies that the Secured Transactions in Movable Assets Act 2017 is the statutory foundation for Nigeria's National Collateral Registry, with CBN registry/FAQ material explaining security agreements and registration. It also adds 2026 specialist legal-practice support that mortgage and consumer-contract receivables (including personal loans) are securitisation asset classes in Nigeria. This strengthens the conceptual Nigerian relevance of later securitisation, but does not identify a named bank transaction. The SEC transaction-specific evidence gap remains open.
 
 Working conclusion: reviewed public evidence does not establish that ordinary Nigerian retail personal loans are generally originated by the bank purchasing a separate borrower promissory note. CP investment and later securitisation are genuine but different structures. No universal negative claim. Access Bank Partnerships and UBA requests remain pending; no further outreach, interviews, script or production.
+
+
+## 2026-12-29 — Evidence-readiness review completed (YELLOW)
+
+Created [Episode 02 Evidence-Readiness Review](episode-02-evidence-readiness-review.md). The review assesses the core claims, bank-document evidence, Nigerian legal sources, accounting explanation, counterarguments and production-readiness blockers.
+
+Two transaction-specific securitisation examples strengthen the fourth-transaction research: (1) SEC-filed CERPAC Receivables Funding SPV Plc Series 3 Pricing Supplement (10 September 2021), a primary document describing an SPV bond backed by assigned CERPAC receivables (not bank personal loans); and (2) a 13 January 2024 legal-adviser announcement of a completed US$60m Nigerian car-loan receivables securitisation by a fintech, without the underlying prospectus/transfer agreement publicly disclosed in the announcement. These demonstrate Nigerian receivables securitisation structures but do not establish that ordinary retail bank loans are originated through purchase of borrower promissory notes.
+
+The review also records a cautious SEC Rules status assessment under the Investments and Securities Act 2025: the 2015 SEC Rules remain SEC-hosted and are cited by 2026 specialist practice material, but definitive transitional/amendment status was not confirmed by a formal SEC notice. The review verdict is **YELLOW — strong research foundation, not cleared for final script**. The representative current borrower-document evidence gate remains open. Access Bank Partnerships and UBA requests remain pending; no further outreach, interviews or production.
+
+Next: inspect the full CERPAC shelf prospectus and, if publicly available, the 2024 car-loan securitisation prospectus/transaction documents; continue waiting for existing Access/UBA replies without follow-up.
