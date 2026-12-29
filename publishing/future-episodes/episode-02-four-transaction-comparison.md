@@ -180,3 +180,38 @@ Source: Chambers Global Practice Guide, Securitisation 2026 — Nigeria, especia
 ### Updated assessment of Transaction 4
 
 The previous evidence gap “a Nigerian transaction-specific prospectus/offer document or bank-specific transfer example” remains open, but the conceptual structure and Nigerian legal-market relevance are now better supported. We can say that Nigerian securitisation law/practice recognises mortgage and consumer/personal-loan receivables as possible/common asset classes; we cannot identify a named bank's completed transaction without a public transaction document or audited disclosure.
+
+
+## 11. Transaction 4 refinement — what a receivables transfer does (29 December 2026)
+
+### CERPAC as a documented Nigerian example
+
+The 2021 SEC-filed Series 3 Pricing Supplement confirms that CERPAC Receivables Funding SPV Plc issued ₦1.25bn 14.50% bonds, with net proceeds used to pay a Subsequent Purchase Price to Continental Transfert Technique Limited (identified as sponsor/servicer/seller). The bonds are secured by a floating charge over the SPV's rights, title, benefits and interest in receivables assigned to it under an RSPA. The pricing supplement incorporates the 2018 Base Shelf Prospectus and trust deeds, but does not reproduce the full RSPA.
+
+DLM's 2019 transaction report on the earlier CERPAC future-flow structure describes the RSPA as transferring the seller's rights, title and interest in existing and future receivables to the SPV. It describes bond/equity proceeds funding the purchase price and the seller continuing as servicer under a separate Servicing Agreement. Collections are routed through designated transaction accounts and swept to the bond collection account. Seller collateral is described as security for the seller's obligations to generate and deliver future receivables and perform its transaction obligations.
+
+**Important limitation:** the DLM report is not the executed sale or servicing agreement. We cannot specify all repurchase, warranty, recourse, notice, perfection or payer-default allocation terms. Seller collateral securing performance obligations must not be portrayed as a guarantee of every underlying payer's debt.
+
+Sources:
+- SEC Series 3 Pricing Supplement: https://home.sec.gov.ng/documents/1090/CERPAC2.pdf
+- DLM CERPAC transaction report: https://dlm.group/wp-content/uploads/2020/09/CERPAC-First-Future-Flow-Securitisation-in-the-Nigerian-Debt-Capital-Market-_V4-19072019_Final.pdf
+
+### Shekel/SixPoint forward-flow facility
+
+Shekel Mobility's official 7 December 2026 announcement separates a US$20m forward-flow receivables purchase facility from a separate US$20m package of credit facilities. SixPoint Capital is identified as the receivables-purchase provider. The public announcement does not disclose the executed agreement, eligibility rules, assignment/perfection process, recourse, repurchase triggers, servicing waterfall, default-loss allocation or IFRS derecognition conclusion.
+
+Source: https://www.shekelmobility.com/ng/blog/shekel-mobility-secures-40-million-inventory-financing
+
+### IFRS 9: accounting does not follow automatically from the word “sale”
+
+IFRS 9 requires an entity to determine whether contractual cash-flow rights have expired or been transferred, whether the arrangement is a qualifying pass-through, and whether substantially all risks and rewards have been transferred or retained. If neither, control and continuing involvement are assessed. If substantially all risks and rewards are retained, the transferred asset remains recognised and consideration received is recognised as a financial liability. Continued servicing is compatible with a transfer in an appropriate structure and is not, by itself, proof that the originator retains ownership.
+
+Sources:
+- AASB 9 Chapter 3 (official Australian standard setter reproduction): https://standards.aasb.gov.au/node/3449
+- EU-adopted IFRS 9: https://www.legislation.gov.uk/eur/2016/2067/annex/division/IFRS/adopted?view=plain
+
+### Mechanism for the episode
+
+Loan/credit contract creates borrower obligation and originator receivable → a later transaction transfers specified receivables/cash-flow rights to a purchaser or SPV → the originator may continue as servicer → collections are routed according to the transaction waterfall.
+
+**Plain-language mechanism:** the borrower owes money under the original loan contract before any sale of the receivable. The lender/platform may later sell or transfer its right to receive some or all of those payments. It can still collect the instalments as a servicer. The documents determine who owns the receivable, what risk the seller retains and what happens if the borrower does not pay. Accounting derecognition is then assessed separately under IFRS 9.
