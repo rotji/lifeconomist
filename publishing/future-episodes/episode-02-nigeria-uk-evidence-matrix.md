@@ -228,3 +228,10 @@ See [Nigeria Legal-Source Verification, section 8](episode-02-nigeria-legal-sour
 - These findings strengthen the CP counterexample as a distinct corporate note issuance and bank-investment structure. They do not establish that ordinary retail personal loans are generally purchases of borrower notes.
 
 Proceed to accounting mechanics with these limitations visible; do not claim legal-source history is fully closed.
+
+
+## 15. Accounting mechanics workstream opened — 2026-12-29
+
+Created [Episode 02 Accounting Mechanics: Bank Loans and Deposits](episode-02-accounting-mechanics-bank-loans-and-deposits.md). It explains the contractual loan receivable and matching deposit liability, simplified origination/principal repayment entries, payment settlement, interest/impairment, non-bank lending and later transfer/derecognition. It expressly separates accounting recognition from the legal question of whether a separate negotiable promissory note exists or was purchased.
+
+This is a conceptual model, not a named bank's ledger or transaction-specific accounting opinion. The four-transaction explanatory comparison is the next step. Keep legal-source limitations and pending Access/UBA documentation visible.
