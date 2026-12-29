@@ -191,3 +191,46 @@ Sources:
 - SEC executed transactions register: https://sec.gov.ng/for-operators/keep-track-of-capital-market-data/executed-transactions/
 - SEC CERPAC 2018 shelf prospectus link (currently inaccessible in retrieval): https://sec.gov.ng/documents/1029/CERPAC_Supplementary-Shelf-Prospectus_7May2018.pdf
 - SEC CERPAC 2021 Series 3 supplement: https://home.sec.gov.ng/documents/1090/CERPAC2.pdf
+
+
+## 12. Primary-source review of the CERPAC Series 3 transaction — 29 December 2026
+
+The SEC-hosted Series 3 Pricing Supplement was re-opened and checked directly. It provides stronger evidence than the summary previously recorded:
+
+- It is dated 10 September 2021 and names CERPAC Receivables Funding SPV Plc as issuer and Continental Transfert Technique Limited as sponsor/servicer/seller.
+- It offers ₦1.25 billion of 14.50% Series 3 fixed-rate bonds under a ₦40 billion medium-term note programme.
+- The net bond proceeds are to pay the “Subsequent Purchase Price” to the seller.
+- The bonds are secured by a floating charge over the SPV's rights, title, benefits and interest in receivables assigned to it under a Receivables Sale and Purchase Agreement.
+- The supplement says the receivables security is to be registered under the Secured Transactions in Movable Assets Act 2017.
+- Bond settlement is by electronic funds transfer through CBN inter-bank funds transfer, NEFT or RTGS.
+- It incorporates the 7 May 2018 Base Shelf Prospectus, programme trust deed, addendum, Series 3 trust deed and issuer accounts by reference. The base prospectus itself has not yet been retrieved/read.
+
+The supplement's management discussion describes the acquired receivables as CERPAC form/card-related cash flows and reports purchased receivables and SPV bond liabilities. This is a clear, document-backed illustration of an SPV purchasing receivables and issuing bonds. It is not a personal-loan portfolio and does not show borrower promissory notes being purchased at original loan drawdown.
+
+Primary source: SEC-hosted CERPAC Series 3 Pricing Supplement, especially final terms and security at pp. 1–6, management discussion at pp. 9–10, and transaction timetable at p. 13: https://home.sec.gov.ng/documents/1090/CERPAC2.pdf.
+
+## 13. ISA 2025 savings provision — refined interpretation
+
+The text of ISA 2025 s356(3) was checked directly. It states that every order, requirement, certificate, notice, circular, direction, decision, authorisation, consent, application, request or “thing” made, issued, given or done under the repealed ISA 2007, if in effect at commencement of the 2025 Act, continues in effect as if made under the corresponding provisions of the new Act. Section 355(1)(g) empowers SEC to prescribe how securitisation transactions are regulated; s355(4) permits SEC to amend or revoke rules/regulations to give effect to the 2025 Act.
+
+This provides a statutory savings mechanism that may preserve existing SEC instruments, but whether the 2015 Rules on Securitisation are saved in full and whether any amendments/replacement instruments have since been issued still requires confirmation from SEC's current rules register or a formal SEC notice. The fact that the Rules remain hosted by SEC and are cited by a 2026 specialist practice guide is corroborative, not a definitive regulator ruling.
+
+Primary source: Investments and Securities Act 2025, ss355–356: https://sec.gov.ng/documents/1326/INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025_1.pdf.
+
+## 14. Shekel Mobility / SixPoint forward-flow evidence — publication boundaries
+
+Shekel Mobility's own announcement dated 7 December 2026 confirms a US$40m package comprising (a) a US$20m forward-flow receivables purchase facility from SixPoint Capital and (b) a separate US$20m in credit facilities from regional banking and lending partners. It describes SixPoint as a private-credit manager that finances fintech loan books using off-balance-sheet, bankruptcy-remote structures. BusinessDay independently reports the same facility split.
+
+This is a current Nigerian-market example of a private-credit investor agreeing to purchase eligible receivables generated through an operating platform. It is not evidence that all listed credit-facility providers purchase receivables; only SixPoint is identified as the forward-flow purchaser. It is also not a published executed purchase agreement, so legal assignment, recourse, true-sale, eligibility, risk retention, servicing and IFRS derecognition details remain unknown.
+
+Sources:
+- Shekel Mobility official announcement, 7 December 2026: https://www.shekelmobility.com/ke/blog/shekel-mobility-secures-40-million-inventory-financing
+- BusinessDay, 7 December 2026: https://businessday.ng/companies/article/shekel-mobility-secures-40m-financing-to-expand-auto-dealer-credit-across-africa/
+
+## 15. Updated readiness decision
+
+The fourth transaction now has stronger Nigerian examples: a primary SEC-filed SPV receivables-backed bond transaction (CERPAC, 2021), a completed car-loan receivables securitisation announcement (2024, non-attributable fintech), and a current forward-flow receivables purchase facility linked to vehicle-dealer lending (Shekel/SixPoint, 2026). These make the later-transfer/purchase concept demonstrable rather than purely theoretical.
+
+The core blocker remains the original borrower's current bank documentation. This episode's central claim concerns what an ordinary personal-loan borrower signs at origination, not whether receivables can be bought later. Do not allow stronger securitisation examples to substitute for the missing loan-offer/contract/note evidence.
+
+**Verdict remains YELLOW.** Research may support a bounded explanatory outline, but not a definitive universal claim or final script.
