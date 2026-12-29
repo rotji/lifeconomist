@@ -234,3 +234,56 @@ The fourth transaction now has stronger Nigerian examples: a primary SEC-filed S
 The core blocker remains the original borrower's current bank documentation. This episode's central claim concerns what an ordinary personal-loan borrower signs at origination, not whether receivables can be bought later. Do not allow stronger securitisation examples to substitute for the missing loan-offer/contract/note evidence.
 
 **Verdict remains YELLOW.** Research may support a bounded explanatory outline, but not a definitive universal claim or final script.
+
+
+## 16. Final receivables-transfer mechanics review — 29 December 2026
+
+### A. CERPAC: what the transaction documents actually show
+
+The 2021 SEC-filed Series 3 Pricing Supplement confirms that CERPAC Receivables Funding SPV Plc issued ₦1.25bn of 14.50% bonds; Continental Transfert Technique Limited is identified as sponsor/servicer/seller; net proceeds fund a “Subsequent Purchase Price” payable to the seller; and the bonds are secured by a floating charge over the SPV's rights, title, benefits and interests in receivables assigned to it under a Receivables Sale and Purchase Agreement (RSPA). The supplement expressly incorporates the 2018 Base Shelf Prospectus, programme and series trust deeds, but those underlying documents are not reproduced in the supplement.
+
+A separate DLM transaction report on the earlier CERPAC future-flow structure gives more detail about the original arrangement: it describes an RSPA under which CTTL sold, assigned and transferred its rights, title and interest in existing and future CERPAC receivables to the SPV; bond and equity proceeds funded the purchase price; CTTL continued administering collections as servicer under a separate Servicing Agreement; and collections were directed into transaction accounts, with funds swept to the bond collection account. The report also describes seller collateral securing CTTL's obligations to generate and deliver future receivables and perform its obligations.
+
+This is a strong illustration of the distinct roles of seller/originator, purchaser/SPV, servicer and bond investors. It also shows that a seller can remain the servicer after a disclosed receivables transfer. However, the DLM report is a transaction-adviser report, not the executed RSPA or servicing agreement. It does not allow us to determine every legal assignment, notice, repurchase, warranty, recourse or default-loss allocation clause. In particular, seller collateral securing performance/generation obligations should not be simplified into a claim that the seller guarantees every underlying payer's default.
+
+Sources:
+- SEC-filed CERPAC Series 3 Pricing Supplement (10 Sep 2021): https://home.sec.gov.ng/documents/1090/CERPAC2.pdf
+- DLM, CERPAC First Future Flow Securitisation transaction report (21 Aug 2019), especially pp. 8–10: https://dlm.group/wp-content/uploads/2020/09/CERPAC-First-Future-Flow-Securitisation-in-the-Nigerian-Debt-Capital-Market-_V4-19072019_Final.pdf
+
+### B. Shekel/SixPoint: what is and is not disclosed
+
+Shekel Mobility's official announcement dated 7 December 2026 explicitly separates a US$20m forward-flow receivables purchase facility from a separate US$20m package of credit facilities provided by regional banking/lending partners. It identifies SixPoint Capital as the forward-flow purchaser and describes its broader mandate as financing fintech loan books through off-balance-sheet, bankruptcy-remote structures. The public announcement does not provide the executed purchase agreement, eligible receivable criteria, transfer/notice method, recourse, repurchase triggers, servicing terms, default-loss allocation or an accounting derecognition conclusion.
+
+Treat this as evidence that a forward-flow receivables purchase facility was announced in connection with a platform generating dealer-finance receivables. Do not claim that all named lenders are receivables purchasers, that every individual dealer note is purchased, or that the public announcement proves a completed legal true sale of every eligible asset.
+
+Source: Shekel Mobility official announcement, 7 Dec 2026: https://www.shekelmobility.com/ng/blog/shekel-mobility-secures-40-million-inventory-financing
+
+### C. Legal transfer, servicing, recourse and accounting are separate questions
+
+For any receivables-purchase example, the documentary audit should ask:
+1. **What asset is transferred?** The contractual right to receive specified cash flows, an identified receivable/pool, or a beneficial interest/pass-through right?
+2. **Who owns or controls it after transfer?** What do the sale/assignment agreement, asset schedule, notices, trust/SPV documents and applicable perfection rules establish?
+3. **Who collects?** A seller/originator may remain servicer under a separate agreement. Collection activity alone does not prove ownership.
+4. **Who bears borrower/payer default risk?** Read credit-risk retention, guarantees, repurchase triggers, eligibility warranties, indemnities and reserve/credit-enhancement provisions. A seller's obligation to repurchase an ineligible or defective receivable is not necessarily a guarantee of all borrower defaults.
+5. **What is the accounting result?** IFRS 9 requires a separate transfer/derecognition assessment. A contractual transfer is not automatically accounting derecognition.
+
+IFRS 9 paragraphs 3.2.3–3.2.8 provide the core framework: derecognition occurs when cash-flow rights expire or the financial asset is transferred and qualifies; a transfer can involve direct transfer of contractual cash-flow rights or a qualifying pass-through; the transferor assesses whether substantially all risks and rewards have been transferred or retained; where neither applies, control and continuing involvement matter. If substantially all risks and rewards are retained, the asset generally remains recognised and consideration received is recognised as a financial liability. This means that “sale”, “assignment”, “off-balance-sheet” and “derecognition” should not be treated as interchangeable labels without transaction-specific evidence.
+
+Accessible standard text: Australian Accounting Standards Board, AASB 9, Chapter 3 (paragraphs 3.2.3–3.2.23): https://standards.aasb.gov.au/node/3449 ; EU-adopted IFRS 9 text: https://www.legislation.gov.uk/eur/2016/2067/annex/division/IFRS/adopted?view=plain . These are official standard-setting/legal reproductions of IFRS 9 text; the IFRS Foundation's own overview remains the primary general reference: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/ .
+
+### D. Mechanism illustration for narration/graphics
+
+Originator creates a loan/receivable → a later agreement transfers eligible receivables to an SPV or funding purchaser → the original originator may continue servicing collections → cash is routed under the transaction waterfall to the purchaser/SPV and, where applicable, its investors.
+
+**Plain-language mechanism:** the borrower first incurs a repayment obligation under the original credit contract. That creates a receivable for the original lender/platform. A later, separate transaction may transfer that receivable or its cash-flow rights to another entity for a purchase price. The original lender/platform can still handle billing and collections as a paid servicer, while the contractually entitled purchaser/SPV receives the economic benefit of the transferred cash flows. Whether the seller remains exposed to losses depends on the actual warranties, guarantees, repurchase duties, retained interests and risk-sharing terms—not merely on who sends the repayment reminders.
+
+### E. Final evidence audit and readiness decision
+
+The final research stage has answered the remaining conceptual questions sufficiently for an accurate explanatory treatment:
+- **What is transferred?** In the CERPAC example, the disclosed transaction describes assignment/transfer of rights, title and interest in existing and future receivables; the exact operative clauses remain in the unavailable RSPA and incorporated documents.
+- **Who collects?** CERPAC's seller continued as servicer under a separate Servicing Agreement; collections were routed through designated transaction accounts.
+- **Who bears default risk?** The public CERPAC summaries disclose reserve accounts, over-collateralisation, seller collateral and performance obligations, but do not give enough of the operative contracts to allocate every payer-default risk. Shekel/SixPoint's public announcement does not disclose its allocation.
+- **Can the originator continue servicing?** Yes. CERPAC is a documented Nigerian example where the seller also served as servicer after the receivables transfer.
+- **Does the accounting follow automatically from the legal label?** No. IFRS 9 applies its own risks/rewards/control/continuing-involvement tests.
+
+**Updated verdict: YELLOW — ready for a carefully bounded script/outline, not for a universal conclusion about all Nigerian bank personal-loan paperwork.** The receivables-purchase research gap is sufficiently closed for an educational explanation, with the limits above. The separate borrower-document gap remains open: no complete, representative, current standard personal-loan offer/contract/acceptance pack and executed separate promissory note (if any) has been obtained from a major bank. We can proceed only if the episode is framed around documents and examples actually reviewed, says what remains unknown, and avoids claiming that all ordinary bank loans are or are not note purchases. Keep the option open to revise if Access Bank Partnerships or UBA responds; do not follow up while pending.
