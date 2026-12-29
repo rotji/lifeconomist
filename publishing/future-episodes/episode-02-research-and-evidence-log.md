@@ -1814,3 +1814,12 @@ The comparison distinguishes the contractual repayment claim, collateral/securit
 **Working conclusion:** the public evidence reviewed does not establish that ordinary Nigerian retail personal loans are generally originated by the originating bank purchasing a separate borrower promissory note. CP investment and later securitisation are genuine but distinct structures. This is not a universal claim that no retail loan ever uses a separate note. Access Bank and UBA documents remain pending; no additional outreach, interviews, script or production.
 
 Next: conduct an evidence-readiness review, check the current status of SEC securitisation rules, and seek transaction-specific public evidence for a Nigerian receivables transfer before deciding whether the episode can move to scripting.
+
+
+## 2026-12-29 — Four-transaction comparison and source refinement
+
+Created [Episode 02 Four-Transaction Comparison](episode-02-four-transaction-comparison.md), comparing ordinary personal lending, collateralised lending, separately issued CP/note investment, and later assignment/securitisation of existing receivables. The comparison distinguishes contractual repayment rights, collateral rights, CP Notes and SPV-issued ABS notes; includes the loan/deposit journal example; and explains payment, collateral, transfer and accounting mechanics in plain language.
+
+A source-verification update was added to the comparison. It clarifies that the Secured Transactions in Movable Assets Act 2017 is the statutory foundation for Nigeria's National Collateral Registry, with CBN registry/FAQ material explaining security agreements and registration. It also adds 2026 specialist legal-practice support that mortgage and consumer-contract receivables (including personal loans) are securitisation asset classes in Nigeria. This strengthens the conceptual Nigerian relevance of later securitisation, but does not identify a named bank transaction. The SEC transaction-specific evidence gap remains open.
+
+Working conclusion: reviewed public evidence does not establish that ordinary Nigerian retail personal loans are generally originated by the bank purchasing a separate borrower promissory note. CP investment and later securitisation are genuine but different structures. No universal negative claim. Access Bank Partnerships and UBA requests remain pending; no further outreach, interviews, script or production.
