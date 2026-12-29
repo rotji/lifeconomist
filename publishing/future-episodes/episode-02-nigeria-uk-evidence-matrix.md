@@ -246,3 +246,14 @@ Key distinction: a loan receivable is a contractual repayment right; collateral 
 The comparison integrates CBN movable-collateral requirements, the 2019 BA/CP Guidelines (with 2022/23 CBN cross-reference and source-status caveat), Nigeria SEC securitisation rules (current amendment status still to verify), and IFRS 9 transfer/derecognition principles. It includes the limits of each example and outstanding Access/UBA evidence requests.
 
 Working conclusion remains qualified: reviewed public evidence does not establish that ordinary Nigerian retail personal loans are generally originated through purchase of a separate borrower promissory note. Do not make a universal negative claim.
+
+
+## 17. Four-transaction comparison and source update — 2026-12-29
+
+See [Episode 02 Four-Transaction Comparison](episode-02-four-transaction-comparison.md).
+
+The four structures are now compared: ordinary personal loan; loan secured by collateral; investment/purchase of separately issued CP or note; and later assignment/securitisation of an existing receivable. The comparison separates loan claims from security interests, issuer notes from borrower loan covenants, and original loan origination from later SPV/ABS structures.
+
+Source refinement: CBN's National Collateral Registry identifies the Secured Transactions in Movable Assets Act 2017 as its statutory basis; the registry FAQ explains security agreements, financing-statement registration and the distinction between movable collateral and land. A 2026 specialist Nigerian securitisation guide identifies consumer-contract receivables, including personal loans, as securitisation asset classes. This supports the legal-market relevance of the model, but it is not transaction evidence for any named bank. SEC securitisation rules' current status and a named transaction remain to be verified.
+
+The qualified conclusion is unchanged: public evidence reviewed does not establish that ordinary Nigerian retail personal loans are generally originated by purchase of a separate borrower promissory note. Do not claim this never occurs.
