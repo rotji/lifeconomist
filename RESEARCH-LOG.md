@@ -1451,3 +1451,10 @@ The two source questions no longer block the conceptual analysis but remain boun
 Created [Episode 02 Accounting Mechanics: Bank Loans and Deposits](publishing/future-episodes/episode-02-accounting-mechanics-bank-loans-and-deposits.md). The note records the conceptual double-entry model for bank loan origination and principal repayment; distinguishes loan assets, deposit liabilities, interest, impairment, same-bank payments, interbank settlement, non-bank lending and later assignment/securitisation; and explains why IFRS recognition does not prove a separate negotiable promissory note was issued or purchased.
 
 Next: cross-check the accounting explanation and build the four-transaction comparison (ordinary personal loan; collateralised loan; purchase/investment in CP or a note; later assignment/securitisation). No script, interviews or production yet.
+
+
+## 2026-12-29 — Episode 02 four-transaction comparison
+
+Created [Episode 02 Four-Transaction Comparison](publishing/future-episodes/episode-02-four-transaction-comparison.md). The document distinguishes ordinary personal loans, collateralised loans, purchase/investment in separately issued CP/promissory-note instruments, and later assignment/securitisation of existing receivables. It covers who owes whom, which rights are acquired, document roles, deposit/payment mechanics, accounting recognition, collateral enforcement, CP issuance/investment, SPV/ABS structures and IFRS 9 derecognition.
+
+**Working conclusion:** public evidence reviewed does not establish that ordinary Nigerian retail personal loans are generally originated by the bank purchasing a separate borrower promissory note. CP purchases and later receivables transfers are real but distinct structures. Avoid saying a separate note is never used. Next: evidence-readiness review and verification of current SEC securitisation-rule status/transaction-specific public evidence. Access Bank and UBA requests remain pending; no further outreach, interviews, script or production.
