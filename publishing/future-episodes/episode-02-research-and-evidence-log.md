@@ -1834,3 +1834,14 @@ Two transaction-specific securitisation examples strengthen the fourth-transacti
 The review also records a cautious SEC Rules status assessment under the Investments and Securities Act 2025: the 2015 SEC Rules remain SEC-hosted and are cited by 2026 specialist practice material, but definitive transitional/amendment status was not confirmed by a formal SEC notice. The review verdict is **YELLOW — strong research foundation, not cleared for final script**. The representative current borrower-document evidence gate remains open. Access Bank Partnerships and UBA requests remain pending; no further outreach, interviews or production.
 
 Next: inspect the full CERPAC shelf prospectus and, if publicly available, the 2024 car-loan securitisation prospectus/transaction documents; continue waiting for existing Access/UBA replies without follow-up.
+
+
+## 2026-12-29 — Evidence review refined with Nigerian transaction examples
+
+Expanded [Episode 02 Evidence-Readiness Review](episode-02-evidence-readiness-review.md) with a direct review of the SEC-filed CERPAC Series 3 Pricing Supplement and the ISA 2025 savings provision. The CERPAC document identifies the SPV, seller/servicer, ₦1.25bn Series 3 bond issue, Subsequent Purchase Price, assigned receivables under a Receivables Sale and Purchase Agreement, security over SPV receivables rights and electronic settlement. The underlying receivables are CERPAC card-related flows, not personal loans. The 2018 Base Shelf Prospectus is incorporated by reference but remains unread because its linked PDF could not be retrieved.
+
+Also added the Shekel Mobility/SixPoint Capital 7 December 2026 example: a US$40m package split into a US$20m forward-flow receivables purchase facility by SixPoint and a separate US$20m credit-facility package from regional lenders. The executed purchase agreement and detailed legal/accounting mechanics are not public in the announcement. Do not describe every listed credit provider as a receivables purchaser.
+
+ISA 2025 ss355–356 now assessed more precisely: s356(3) contains a general savings mechanism for things done under the repealed 2007 Act; it may preserve existing SEC instruments, but the exact continued status/amendments of the 2015 Securitisation Rules still requires formal SEC confirmation or current rules-register evidence.
+
+The verdict remains **YELLOW**. Later receivables purchases/securitisations are now supported by stronger Nigerian transaction examples, but the central evidence gap—representative current borrower documentation for an ordinary personal loan—remains open. No final script, interviews or production. Continue waiting for existing Access Bank Partnerships and UBA requests without follow-up.
