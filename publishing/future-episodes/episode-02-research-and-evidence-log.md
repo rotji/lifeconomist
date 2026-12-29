@@ -1845,3 +1845,45 @@ Also added the Shekel Mobility/SixPoint Capital 7 December 2026 example: a US$40
 ISA 2025 ss355–356 now assessed more precisely: s356(3) contains a general savings mechanism for things done under the repealed 2007 Act; it may preserve existing SEC instruments, but the exact continued status/amendments of the 2015 Securitisation Rules still requires formal SEC confirmation or current rules-register evidence.
 
 The verdict remains **YELLOW**. Later receivables purchases/securitisations are now supported by stronger Nigerian transaction examples, but the central evidence gap—representative current borrower documentation for an ordinary personal loan—remains open. No final script, interviews or production. Continue waiting for existing Access Bank Partnerships and UBA requests without follow-up.
+
+
+## 29 December 2026 — Final receivables-transfer mechanics and IFRS 9 audit
+
+Completed the final research stage recommended in the evidence-readiness review.
+
+### CERPAC: distinguish the 2021 Series 3 issue from the earlier transaction structure
+
+Read the 2021 SEC-filed CERPAC Series 3 Pricing Supplement. It confirms the ₦1.25bn 14.50% Series 3 bond issue, identifies Continental Transfert Technique Limited as sponsor/servicer/seller, says net proceeds pay a Subsequent Purchase Price to the seller, and secures the bonds with a floating charge over the SPV's rights in receivables assigned under an RSPA. The supplement incorporates the 2018 Base Shelf Prospectus and programme/series trust deeds, which contain further defined terms but are not reproduced in the pricing supplement.
+
+Located and reviewed DLM's 2019 CERPAC future-flow transaction report. It describes the RSPA as transferring the seller's rights, title and interest in existing and future CERPAC receivables to the SPV for a purchase price funded by bond/equity proceeds. It separately describes the seller continuing as servicer under a Servicing Agreement, with collections routed through transaction accounts and swept to the bond collection account. It also describes seller collateral securing obligations to generate/deliver future receivables and perform the seller's obligations.
+
+Editorial limitation: DLM's report is a transaction-adviser report, not the executed RSPA/servicing agreement. Do not claim that we have inspected the operative clauses on recourse, repurchase, warranties, assignment notices or exact allocation of payer-default risk. In particular, seller collateral for performance/generation obligations is not the same thing as a blanket guarantee of all payer defaults.
+
+Sources:
+- SEC-filed Series 3 Pricing Supplement: https://home.sec.gov.ng/documents/1090/CERPAC2.pdf
+- DLM CERPAC transaction report: https://dlm.group/wp-content/uploads/2020/09/CERPAC-First-Future-Flow-Securitisation-in-the-Nigerian-Debt-Capital-Market-_V4-19072019_Final.pdf
+
+### Shekel Mobility/SixPoint
+
+Rechecked Shekel Mobility's official 7 December 2026 announcement. It explicitly separates the US$20m forward-flow receivables purchase facility from a distinct US$20m credit-facility package. SixPoint is the identified purchaser under the forward-flow facility; the listed regional banks/lenders are identified as providers of the separate credit facilities. The purchase agreement and legal/accounting details are not published. Do not imply every named lender purchases receivables or that the public announcement proves the legal completion of every future asset transfer.
+
+Source: https://www.shekelmobility.com/ng/blog/shekel-mobility-secures-40-million-inventory-financing
+
+### IFRS 9 derecognition mechanics
+
+Reviewed the IFRS 9 Chapter 3 derecognition provisions using official standard-setting/legal reproductions (AASB 9 and EU-adopted IFRS 9 text) alongside the IFRS Foundation overview. The sequence is: identify expiry or transfer of contractual cash-flow rights; consider qualifying pass-through structures; assess transfer/retention of substantially all risks and rewards; if neither, assess control and continuing involvement. If substantially all risks and rewards are retained, the asset generally remains recognised and the proceeds are recognised as a financial liability. A legal assignment or commercial label “sale” does not automatically establish IFRS derecognition.
+
+Sources:
+- AASB 9 Chapter 3: https://standards.aasb.gov.au/node/3449
+- EU-adopted IFRS 9: https://www.legislation.gov.uk/eur/2016/2067/annex/division/IFRS/adopted?view=plain
+- IFRS Foundation IFRS 9 overview: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-9-financial-instruments/
+
+### Editorial mechanism clarified
+
+A borrower first incurs an obligation under the original loan/credit contract; the lender/platform records a receivable. A later transaction may transfer identified receivables or cash-flow rights to an SPV/purchaser. The originator may remain the servicer, collecting repayments and routing cash under the transaction waterfall. Servicing alone does not prove ownership; seller recourse depends on warranties, guarantees, repurchase duties, retained interests and the operative agreements. Legal transfer and IFRS derecognition are separate tests.
+
+**Plain-language explanation for any visual sequence:** the loan exists before the receivable is sold. A later purchaser pays for rights to specified future repayments. The original lender may still send reminders and collect the money for the purchaser. Who ultimately bears losses depends on the contracts and accounting substance, not simply who interacts with the borrower.
+
+### Research decision
+
+The final receivables-transfer research stage is complete. This closes the conceptual gap around what is transferred, who can service, and why recourse/default-risk allocation and IFRS derecognition cannot be inferred from a public announcement. It does not close the separate gap in representative current Nigerian retail personal-loan documents. Evidence-readiness verdict remains **YELLOW**: the project is ready for a bounded outline/script if the user approves the narrow scope, but not a universal claim about every bank or borrower. No new outreach or interviews.
