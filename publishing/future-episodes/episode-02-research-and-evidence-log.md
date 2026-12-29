@@ -1785,3 +1785,14 @@ Created [Episode 02 Nigeria Legal-Source Verification](episode-02-nigeria-legal-
 - IFRS Foundation's Nigeria jurisdiction profile and CBN materials confirm IFRS adoption/application to Nigerian banks; IFRS 9 is therefore relevant. Accounting recognition/derecognition remains distinct from legal negotiability, assignment and purchase.
 
 No new bank outreach was made. Access Bank Partnerships and UBA remain pending. Next: integrate the verified findings into the evidence matrix and correct superseded statutory references in the canonical research log, then conduct the evidence-readiness assessment. No interviews, script or production.
+
+
+## 2026-12-29 — Legal-source status refinement: 1964 amendment and CBN CP guideline
+
+Further primary-source verification is recorded in [Episode 02 Nigeria Legal-Source Verification](episode-02-nigeria-legal-source-verification.md), section 8.
+
+The 17 June 1964 Federal Government Gazette publishes the Bills of Exchange Act 1964. Its subject matter is payment by bankers of unendorsed cheques/prescribed instruments and protection of collecting bankers; it does not appear to rewrite the substantive promissory-note definition. Its section 5 provides for commencement by ministerial order, and the relevant commencement order has not yet been located. This identifies an actual amendment but does not complete the Act's amendment/commencement history through 2026.
+
+A clean, non-watermarked CBN-hosted copy of the 11 September 2019 BA/CP Guidelines was inspected. It states its authority under CBN Act 2007 s.33(1)(b), defines CP as an unconditional promise, requires a Commercial Paper Note in the documentation pack, and says a bank investing its own funds in CP treats the investment as a loan on balance sheet. CBN's 2022/23 Guidelines s.3.3.7 explicitly directed banks to continue complying with the 2019 text. This establishes official CBN recognition for the 2022/23 policy period, not necessarily unchanged status through 2026. Another CBN-hosted duplicate is visibly marked DRAFT; the clean copy and cross-reference should be used, while the duplicate discrepancy is retained as a provenance note.
+
+**Research gate:** these matters no longer block conceptual analysis. They remain bounded legal-source limitations. Proceed to accounting mechanics. No further institutional outreach, interviews, script or production.
