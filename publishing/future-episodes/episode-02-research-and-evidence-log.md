@@ -1887,3 +1887,12 @@ A borrower first incurs an obligation under the original loan/credit contract; t
 ### Research decision
 
 The final receivables-transfer research stage is complete. This closes the conceptual gap around what is transferred, who can service, and why recourse/default-risk allocation and IFRS derecognition cannot be inferred from a public announcement. It does not close the separate gap in representative current Nigerian retail personal-loan documents. Evidence-readiness verdict remains **YELLOW**: the project is ready for a bounded outline/script if the user approves the narrow scope, but not a universal claim about every bank or borrower. No new outreach or interviews.
+
+
+## 29 December 2026 — Script architecture approved for bounded draft
+
+Created [Episode 02 Script Architecture](episode-02-script-architecture.md) after completing the final receivables-transfer mechanics review. The architecture defines the central question, viewer promise, hook, eight-part narrative sequence, open loops/payoffs, evidence placement, visual/editing requirements, legal and accounting safeguards, counterargument treatment, closing checklist and script-draft acceptance criteria.
+
+The editorial scope is deliberately bounded: explain what ordinary loan terms create; distinguish repayment covenant from negotiable promissory note; separate collateral, commercial paper and later receivables transfer; and explain that servicing, ownership, recourse/default risk and IFRS derecognition are distinct. It does not claim that every Nigerian personal-loan borrower signs or does not sign a separate note.
+
+The architecture sets a provisional 5:30–6:30 runtime target and requires the eventual narration to be read aloud and timed. No visual assets are commissioned and no production is approved at this stage. The next work item is the first narration draft, followed by factual, structural and spoken-readability review.
