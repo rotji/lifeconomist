@@ -1444,3 +1444,10 @@ The 17 June 1964 Federal Government Gazette containing the Bills of Exchange Act
 A clean, non-watermarked CBN-hosted copy of the 11 September 2019 BA/CP Guidelines was inspected. It invokes CBN Act s.33(1)(b), defines CP as an unconditional promise, requires a Commercial Paper Note, and describes a bank's own-funds CP investment as an on-balance-sheet loan. CBN's 2022/23 Guidelines s.3.3.7 directs banks to continue complying with the 2019 framework. This verifies official recognition for the 2022/23 policy period, but not necessarily unchanged status through 2026. Another CBN-hosted duplicate is visibly marked DRAFT; preserve the source-provenance note.
 
 The two source questions no longer block the conceptual analysis but remain bounded limitations. Next workstream: accounting mechanics. No new bank outreach, interviews, script or production.
+
+
+## 2026-12-29 — Episode 02 Workstream B: accounting mechanics
+
+Created [Episode 02 Accounting Mechanics: Bank Loans and Deposits](publishing/future-episodes/episode-02-accounting-mechanics-bank-loans-and-deposits.md). The note records the conceptual double-entry model for bank loan origination and principal repayment; distinguishes loan assets, deposit liabilities, interest, impairment, same-bank payments, interbank settlement, non-bank lending and later assignment/securitisation; and explains why IFRS recognition does not prove a separate negotiable promissory note was issued or purchased.
+
+Next: cross-check the accounting explanation and build the four-transaction comparison (ordinary personal loan; collateralised loan; purchase/investment in CP or a note; later assignment/securitisation). No script, interviews or production yet.
