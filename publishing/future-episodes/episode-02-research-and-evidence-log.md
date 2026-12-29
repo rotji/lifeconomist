@@ -1903,3 +1903,12 @@ The architecture sets a provisional 5:30–6:30 runtime target and requires the 
 Created [Episode 02 First Narration Draft v0.1](episode-02-script-draft-v0.1.md), containing only the opening hook/section (target 0:00–0:35). The narration introduces a recognisable personal-loan acceptance scenario, asks what the borrower has agreed to, and distinguishes a loan repayment promise from a promissory note without asserting that a particular bank uses one.
 
 The draft includes visual/editing direction, a provisional spoken-duration check, accuracy safeguards and a review gate. The remaining narration is intentionally not drafted yet: the opening should first be reviewed for recognisability to a Nigerian viewer, clarity and non-sensational tone. The future-episodes index now links the draft and marks the opening as awaiting review. No production assets have been commissioned.
+
+
+## 29 December 2026 — Opening scene selected
+
+After comparing two alternative hooks, the user selected **Opening scene 2 — “The moment before you accept.”** The scene begins with a borrower whose personal loan has been approved, reviewing the amount, interest rate and repayment period, then pausing before accepting. The narration asks what the borrower is agreeing to and distinguishes a repayment promise, a promissory note and other legal rights without asserting that any one form applies to every loan.
+
+Updated [Episode 02 First Narration Draft v0.1](episode-02-script-draft-v0.1.md) with the selected narration, visual/editing direction, timing estimate and accuracy safeguards. Updated the future-episodes index to reflect the selection. The first opening concept is superseded, not retained as the active version.
+
+**Editorial safeguards:** the phone interface and loan terms must be fictional and clearly illustrative; do not imitate a named bank or imply all Nigerian lenders use digital acceptance. The next section remains “What an ordinary loan creates” and must explain the ordinary contractual repayment obligation before discussing negotiable instruments. The rest of the narration has not yet been drafted. No production assets have been commissioned.
