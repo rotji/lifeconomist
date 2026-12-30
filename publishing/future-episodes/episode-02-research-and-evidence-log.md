@@ -1964,3 +1964,14 @@ Added Section 5, **“When a bank invests in a promissory note,”** to [Episode
 Evidence is drawn from the CBN's 18 November 2009 Bankers' Acceptances and Commercial Papers Guidelines and the FMDQ January 2020 Commercial Papers FAQ. The notes distinguish commercial paper from bankers' acceptances and warn against treating the CBN's September 2019 BA/CP draft as a final regulation. Added visual direction, a provisional timing estimate, accuracy safeguards and a review gate. Updated the future-episodes index.
 
 **Next:** review Section 5 before drafting Section 6 on later transfer or sale of existing receivables. No new outreach or interviews; no production assets commissioned.
+
+
+## 30 December 2026 — Script continuity review: add a bridge into promissory-note investment
+
+The user identified a continuity problem in the first draft of Section 5: after explaining ordinary bank loans and collateral, the narration moved abruptly to banks investing in promissory notes without first explaining why the subject was relevant or how it connected to the episode's central question.
+
+Agreed editorial correction: the script must guide the viewer through the investigation conversationally rather than present disconnected teaching sections. Each significant topic shift should explain why it is being introduced, how it relates to what the viewer has just learned, and what question the next example will answer.
+
+Inserted a new Section 5, **“So why are we talking about promissory notes?”**, as a spoken bridge. It recaps the loan agreement and collateral distinctions, explains that some debts are separately issued as written promises to investors, and tells viewers that banks may invest in those instruments. The existing commercial-paper example is now Section 6, preceded by this explanation. Updated the draft status and future-episodes index, and added the conversational-transition rule to the script architecture.
+
+This is a structural revision for viewer comprehension, not a change to the evidence conclusion. Sections 5 and 6 await review. Do not proceed to the receivables-transfer section until the user approves the transition and the example.
