@@ -1,9 +1,9 @@
 # Episode 02 — First Narration Draft (v0.1)
 
 **Working title:** When You Take a Bank Loan, What Exactly Are You Signing?  
-**Draft status:** Opening selected; Section 2 simplified and approved by the user; remaining narration not yet drafted.  
+**Draft status:** Opening selected; Section 2 simplified and approved; Section 3 drafted for review; remaining narration not yet drafted.  
 **Date:** 29 December 2026  
-**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–2 currently target approximately 0:00–1:35.  
+**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–3 currently target approximately 0:00–2:25.  
 **Source of truth:** [Episode 02 Script Architecture](episode-02-script-architecture.md), [Evidence Readiness Review](episode-02-evidence-readiness-review.md), and [Research and Evidence Log](episode-02-research-and-evidence-log.md).
 
 ## Section 1 — The moment before you accept (0:00–0:40)
@@ -107,6 +107,59 @@ The user confirmed that the revised section is clear enough to proceed. The foll
 2. Can a viewer understand that accepting and taking a loan means agreeing to repay it?
 3. Is the CBN reference clear without interrupting the story?
 4. Is “loan receivable” kept in the background rather than becoming a new term the viewer must learn?
+
+
+## Section 3 — A promise to repay is not always a promissory note (1:35–2:25)
+
+### Narration — first plain-language draft
+
+Now, you may be thinking: if I sign a loan agreement promising to repay the bank, isn't that already a promissory note?
+
+Not necessarily.
+
+A promissory note is a particular kind of written promise to pay money. Nigerian law sets out what it must contain. For example, it must be signed, state the amount to be paid, and say when the money is due. It must also identify the person who is meant to receive the payment.
+
+There is another important point: the document must be delivered to the person who is meant to receive it.
+
+So, a promise to repay inside a loan agreement does not automatically become a separate promissory note. We have to look at the actual document and how it was given.
+
+### Visual and editing direction
+
+1. Begin with the question on screen: **“If I promise to repay, isn't that a promissory note?”**
+2. Show two neutral document layouts side by side:
+   - **Loan agreement:** a page containing several terms, including a repayment promise.
+   - **Separate promissory note:** a standalone written promise to pay a stated amount.
+   Label both as simplified illustrations, not actual bank documents.
+3. Bring up a short checklist in everyday language, one item at a time: **written promise**, **signed**, **amount stated**, **payment time stated**, **person entitled to receive payment identified**, **delivered to that person**.
+4. Show a short, readable excerpt from section 85 of the Bills of Exchange Act, then translate the key requirements into plain English on screen. Show section 86 for the delivery point. Avoid filling the screen with dense legal text.
+5. Do not present the old, undated Daylight Microfinance Bank form as proof of current bank practice. If used in a later case example, identify it as a publicly available microfinance-bank form of unconfirmed date/currentness.
+6. End with the practical message: **The title on a document is not enough. Its wording and how it was given matter.**
+
+### Timing and spoken-readability check
+
+- Approximate narration length: 117 words.
+- Estimated spoken duration: about 45–53 seconds at a measured documentary pace.
+- Read aloud slowly enough for the distinction to register. If the checklist feels like a law lecture, keep more of it on screen and shorten the spoken list after a test read.
+- Avoid saying “negotiable instrument” in the narration unless a later section genuinely needs the term.
+
+### Evidence and accuracy notes
+
+- **Primary statutory starting point:** [Bills of Exchange Act — PLAC Laws of Nigeria reproduction](https://www.lawsofnigeria.placng.org/print.php?sn=50), especially sections 85 and 86.
+- Section 85 describes a promissory note as an unconditional written promise, signed by the maker, to pay a certain sum of money on demand or at a fixed/determinable future time to a specified person, that person's order or bearer. Section 86 says delivery to the payee or bearer is necessary; the note is incomplete until delivery.
+- In plain language, “unconditional” means the promise is not made dependent on some further condition. Do not suggest ordinary loan agreements are invalid; this is a feature of the separate statutory instrument test.
+- The accessible PLAC LFN 2004 compilation is not a certified, fully updated current consolidation. PLAC says it reflects laws as at 31 December 2002. The 1964 amendment has been located and concerns banker payment/collection rules, but the complete official amendment and commencement history through 2026 remains unresolved. Do not say the Act is unchanged or present the online compilation as a certified current edition.
+- A heading such as “Promissory Note” is not conclusive. The actual wording, signature, amount, payment time, payee/order/bearer wording and delivery must be assessed together. Whether a particular loan document meets the test is transaction-specific.
+- Nigeria Tax Act 2025 section 128 defines a promissory note for Chapter Five tax purposes. Do not substitute that tax definition for the Bills of Exchange Act test being discussed here.
+- The Investments and Securities Act 2025 recognises promissory notes and certain corporate-issued notes in capital-market contexts. Do not imply every consumer repayment promise is automatically a capital-market security.
+- This section does not claim that no Nigerian retail borrower ever signs a separate note. The research includes specialised examples where notes are used.
+
+### Review gate
+
+Review this section for:
+1. Is the difference between a loan agreement and a separate promissory note clear?
+2. Are the legal requirements explained without turning the narration into a law lecture?
+3. Does the viewer understand that a document's heading alone does not decide what it legally is?
+4. Is the distinction framed carefully, without claiming separate notes are never used?
 
 
 **Next drafting section, when authorised to continue:** “A repayment promise is not automatically a promissory note” — explain the legal characteristics of a negotiable promissory note and why the document's actual wording, signature, payee, payment terms and delivery matter.
