@@ -1921,3 +1921,10 @@ Added Section 2, **“What an ordinary loan creates,”** to [Episode 02 First N
 The script expressly avoids treating the loan receivable as a separate negotiable promissory note, collateral, or evidence of a later sale/assignment. It also keeps the deposit-liability accounting entry distinct from the legal repayment obligation. Added visual direction, a provisional spoken-duration estimate, source attribution and an approval gate. Updated the future-episodes index.
 
 **Next:** review Section 2 before drafting Section 3 on the legal distinction between a contractual repayment promise and a negotiable promissory note. No production assets have been commissioned.
+
+
+## 30 December 2026 — Section 2 simplified for spoken clarity
+
+Revised Section 2 of [Episode 02 First Narration Draft v0.1](episode-02-script-draft-v0.1.md) after review found the first version too technical. The narration now uses shorter sentences and everyday expressions: what the bank tells the borrower, what accepting and taking the loan means, and the bank's right to ask for repayment. “Loan receivable” has been moved out of the main narration and retained only as an optional supporting on-screen term with a plain-language explanation.
+
+The CBN 26 August 2019 circular remains the primary source, but its point is paraphrased in accessible language rather than recited in regulatory wording. Visual direction has also been simplified to a short sequence showing the offer, acceptance/drawdown and promise to repay. Technical accuracy safeguards remain in the production notes. Section 3 is still on hold pending the user's review of this simplified section.
