@@ -1953,3 +1953,14 @@ Added a first plain-language draft of Section 4, **“When a loan is backed by s
 The evidence notes use the Secured Transactions in Movable Assets Act 2017 and the CBN National Collateral Registry/FAQ. The section distinguishes movable collateral from land and buildings, notes that movable assets may remain in the borrower's possession, and makes enforcement subject to the security agreement and applicable law. Visual guidance uses a simple two-rights comparison: the loan agreement creates the repayment obligation; the security agreement creates a separate right over the offered asset.
 
 Added timing guidance, visual direction, source attribution and a review gate. Updated the future-episodes index. Section 4 awaits user review; no later narration sections have been drafted.
+
+
+## 30 December 2026 — Section 4 accepted; Section 5 drafted
+
+The user confirmed satisfaction with Section 4, **“When a loan is backed by something you own.”** The section remains the working narration and continues to distinguish the repayment obligation from a separate security right over collateral.
+
+Added Section 5, **“When a bank invests in a promissory note,”** to [Episode 02 First Narration Draft v0.1](episode-02-script-draft-v0.1.md). The section uses corporate commercial paper as a carefully bounded example: a company issues a short-term written promise to repay investors, and banks may invest in such notes. It explicitly distinguishes this company-issued instrument from an ordinary personal loan and does not imply that every consumer borrower signs a separate note.
+
+Evidence is drawn from the CBN's 18 November 2009 Bankers' Acceptances and Commercial Papers Guidelines and the FMDQ January 2020 Commercial Papers FAQ. The notes distinguish commercial paper from bankers' acceptances and warn against treating the CBN's September 2019 BA/CP draft as a final regulation. Added visual direction, a provisional timing estimate, accuracy safeguards and a review gate. Updated the future-episodes index.
+
+**Next:** review Section 5 before drafting Section 6 on later transfer or sale of existing receivables. No new outreach or interviews; no production assets commissioned.
