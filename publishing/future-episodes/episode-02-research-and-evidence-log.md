@@ -1986,3 +1986,14 @@ Drafted Section 7, **“Can an existing loan be transferred?”** The transition
 The section uses the CERPAC receivables-financing transaction and the Shekel Mobility/SixPoint forward-flow announcement as Nigerian examples, with strict limits: neither is presented as proof that ordinary personal loans are routinely sold; the CERPAC flows are not personal-loan repayments; and the Shekel announcement distinguishes the receivables-purchase facility from separate credit facilities. The executed purchase/servicing agreements are not public in the reviewed sources, so detailed recourse, notice, default-risk allocation and legal/accounting effects remain transaction-specific.
 
 Updated the future-episodes index and narration draft. Section 7 awaits user review. The remaining closing section is not yet drafted; no production assets, interviews or new institutional outreach are authorised.
+
+
+## 30 December 2026 — Section 7 accepted; closing section drafted
+
+The user approved Section 7, **“Can an existing loan be transferred?”** The section explains the difference between a company issuing a new promise to repay investors and a later transfer of rights to receive payments under an already-existing loan. It also explains that the original lender may continue collecting repayments as servicer, while servicing, legal entitlement to cash flows and default-risk allocation remain distinct questions.
+
+Drafted Section 8, **“Before you sign, know what you are agreeing to,”** to bring the investigation back to the opening question. The close gives viewers a practical checklist: inspect the actual loan offer and agreement; identify any separate promissory note; check for a separate security document if an asset is offered; distinguish any later transfer of receivables from the original loan; and avoid assuming that the party collecting payments necessarily owns the receivable or bears all the risk.
+
+The closing does not claim every borrower signs the same documents, that every loan is secured, or that all receivables are sold. The proposed call to action invites suggestions and publicly available official documents only, with personal information removed; it does not ask viewers to share confidential contracts or banking records.
+
+Updated the narration draft and future-episodes index. Section 8 awaits user review. After that review, the next step is a complete narration continuity, factual, fairness, spoken-readability and runtime pass—not visual commissioning or final production yet.
