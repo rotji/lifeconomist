@@ -2,7 +2,7 @@
 
 **Purpose:** Preserve connected questions discovered during production of the first bank-money documentary so they can be researched and developed later without interrupting the active production.
 
-**Status:** Episode 02 is in staged narration drafting; research is complete enough for a bounded script. Episode 03 remains a research brief. Neither episode is approved for production or publication.
+**Status:** Episode 02 has a revised borrower-first editorial direction and is in targeted research and staged narration drafting. Episode 03 remains a research brief. Neither episode is approved for production or publication.
 
 ## Related episodes
 
