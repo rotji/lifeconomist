@@ -1,10 +1,12 @@
 # Episode 02 — Nigeria-First Research and Evidence Log
 
-**Episode:** [What Does a Borrower Actually Sign?](episode-02-what-does-a-borrower-sign.md)  
-**Status:** Active research — Nigeria first. No script or production approved.  
-**Decision date:** 2026-12-27  
-**Working title:** *When You Take a Bank Loan, What Exactly Are You Signing?*  
-**Research sequence:** Nigeria first; then compare the UK claim and test whether any conclusions travel to other jurisdictions. Do not describe a Nigeria finding as a global rule.
+**Episode:** [Before You Sign That Bank Loan, What Are You Agreeing To?](episode-02-script-architecture.md)  
+**Status:** Research archive retained; active research now targets borrower cost, default, collateral, guarantees and account rights. No production approved.  
+**Editorial direction revised:** 2026-12-30  
+**Current working title:** *Before You Sign That Bank Loan, What Are You Agreeing To?*  
+**Research sequence:** Nigeria first. Compare another jurisdiction only where it materially clarifies a borrower-facing issue. Do not describe a Nigeria finding as a global rule.
+
+**Archive note:** This log retains earlier research into promissory notes, commercial paper, receivables transfers, securitisation and IFRS 9. Those subjects have been removed from the main Episode 02 narrative and preserved for possible future investigations. The active research agenda is the borrower-centred scope recorded in the revised script architecture.
 
 ## 1. Why this episode exists
 
