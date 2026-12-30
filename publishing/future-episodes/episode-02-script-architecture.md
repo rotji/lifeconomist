@@ -191,3 +191,12 @@ The first narration draft is ready for review only if:
 ## 13. Next action
 
 Draft the first narration against this architecture, using the evidence-readiness review and research log as the factual source of truth. Keep uncertain details as explicit qualifications or omit them. Do not begin visual asset commissioning or final production until the narration passes the script-draft acceptance checklist and the user approves it.
+
+
+## 10. Conversational transitions and viewer orientation — added 30 December 2026
+
+The narration must not feel like a sequence of disconnected teaching sections. Each new concept needs a short spoken bridge that answers, in ordinary language: **Why are we discussing this now? How does it connect to what the viewer has just learned? What question will the next example help answer?**
+
+In particular, the move from ordinary personal loans/collateral to promissory notes must be explicitly signposted. Before the commercial-paper example, the narrator should recap that a loan agreement can create the repayment obligation and collateral creates a separate right over an asset, then explain that promissory notes are relevant because some debts are separately issued as written promises to investors and banks may invest in them. Only then should the company commercial-paper example begin.
+
+Use a conversational narrator who guides the viewer through an investigation, not a lecturer who announces isolated topics. Do not assume viewers already know why a legal or financial term matters. Keep transitions short, purposeful and connected to the central question. This applies to later sections as well, especially the move from note investment to the later transfer of existing loan receivables.
