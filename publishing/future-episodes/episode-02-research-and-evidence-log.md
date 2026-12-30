@@ -1975,3 +1975,14 @@ Agreed editorial correction: the script must guide the viewer through the invest
 Inserted a new Section 5, **“So why are we talking about promissory notes?”**, as a spoken bridge. It recaps the loan agreement and collateral distinctions, explains that some debts are separately issued as written promises to investors, and tells viewers that banks may invest in those instruments. The existing commercial-paper example is now Section 6, preceded by this explanation. Updated the draft status and future-episodes index, and added the conversational-transition rule to the script architecture.
 
 This is a structural revision for viewer comprehension, not a change to the evidence conclusion. Sections 5 and 6 await review. Do not proceed to the receivables-transfer section until the user approves the transition and the example.
+
+
+## 30 December 2026 — Sections 5–6 accepted; Section 7 drafted for review
+
+The user approved the revised conversational bridge explaining why the episode moves from ordinary personal loans to promissory-note instruments, and approved the commercial-paper example. Updated the narration draft so Section 5 explains that some companies issue separate written promises to repay investors; Section 6 then shows how a bank may invest in company-issued commercial paper. The revised wording avoids implying that promissory notes generally are issued to investors.
+
+Drafted Section 7, **“Can an existing loan be transferred?”** The transition distinguishes a company issuing a new debt instrument from a later transfer of rights to receive payments under an already-existing loan or other receivable. The narration introduces the idea in plain language and explains that the original lender may remain responsible for day-to-day collection as servicer even if another party has acquired rights to the cash flows.
+
+The section uses the CERPAC receivables-financing transaction and the Shekel Mobility/SixPoint forward-flow announcement as Nigerian examples, with strict limits: neither is presented as proof that ordinary personal loans are routinely sold; the CERPAC flows are not personal-loan repayments; and the Shekel announcement distinguishes the receivables-purchase facility from separate credit facilities. The executed purchase/servicing agreements are not public in the reviewed sources, so detailed recourse, notice, default-risk allocation and legal/accounting effects remain transaction-specific.
+
+Updated the future-episodes index and narration draft. Section 7 awaits user review. The remaining closing section is not yet drafted; no production assets, interviews or new institutional outreach are authorised.
