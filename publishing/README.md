@@ -29,7 +29,7 @@ Apply the project-wide Continuity, Pause, and Revision Principle in [RESEARCH-ME
 
 ## 2A. Project-wide video storytelling and explanation standard
 
-All Lifeconomist video topics and future productions follow the [Video Storytelling and Explanation Standard](VIDEO-STORYTELLING-AND-EXPLANATION-STANDARD.md). Scripts must guide viewers through one connected explanation, not present disconnected sections. Before a new subject or technical concept is introduced, explain why it matters, how it connects to what viewers have just learned, why it appears at this point, and what question the next example or section will answer. Use natural conversational transitions, plain language, and enough context for viewers to follow the reasoning without assuming prior knowledge. This standard applies across every topic and format, not only the current banking episode.
+All Lifeconomist video topics and future productions follow the [Video Storytelling and Explanation Standard](VIDEO-STORYTELLING-AND-EXPLANATION-STANDARD.md). Alongside connected conversational narration, Lifeconomist uses a vivid classroom-explanation standard: build understanding patiently with recognisable situations, step-by-step mechanisms, worked examples, consequences and clarification of likely confusion. Do not rush into the next section or script merely to follow an outline. Review and secure the user's approval of each substantial explanation before progressing. Understanding takes priority over speed, section count and runtime. This applies across research, architecture, scripting, visuals, editing and review.
 
 ## 3. Objectives
 
