@@ -8,7 +8,7 @@
 
 | Episode | Working title | Status | Central question |
 |---|---|---|---|
-| 02 | [What Does a Borrower Actually Sign?](episode-02-what-does-a-borrower-sign.md) · [Nigeria-first research log](episode-02-research-and-evidence-log.md) · [Script architecture](episode-02-script-architecture.md) · [First narration draft](episode-02-script-draft-v0.1.md) | Opening selected; Section 2 drafted for review | What legal obligation does a Nigerian borrower create, what does the lender acquire, and does the transaction involve a purchased promissory note/security? |
+| 02 | [What Does a Borrower Actually Sign?](episode-02-what-does-a-borrower-sign.md) · [Nigeria-first research log](episode-02-research-and-evidence-log.md) · [Script architecture](episode-02-script-architecture.md) · [First narration draft](episode-02-script-draft-v0.1.md) | Opening selected; Section 2 simplified for review | What legal obligation does a Nigerian borrower create, what does the lender acquire, and does the transaction involve a purchased promissory note/security? |
 | 03 | [If Banks Create Deposits, Why Do They Need Reserves?](episode-03-bank-deposits-reserves-and-settlement.md) | Research brief | How do deposits, central-bank reserves, and interbank payment settlement relate? |
 
 ## Relationship to the active production
