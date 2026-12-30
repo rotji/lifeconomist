@@ -1,9 +1,9 @@
 # Episode 02 — First Narration Draft (v0.1)
 
 **Working title:** When You Take a Bank Loan, What Exactly Are You Signing?  
-**Draft status:** Opening selected; Sections 2–6 accepted as working narration; Section 7 drafted for user review; closing section remains to be drafted.  
+**Draft status:** Opening selected; Sections 2–6 accepted as working narration; Section 7 accepted; Section 8 closing drafted for user review. Full-script continuity, factual and spoken-readability review still required.  
 **Date:** 29 December 2026  
-**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–7 currently target approximately 0:00–5:20.  
+**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–8 currently target approximately 0:00–6:10.  
 **Source of truth:** [Episode 02 Script Architecture](episode-02-script-architecture.md), [Evidence Readiness Review](episode-02-evidence-readiness-review.md), and [Research and Evidence Log](episode-02-research-and-evidence-log.md).
 
 ## Section 1 — The moment before you accept (0:00–0:40)
@@ -363,5 +363,68 @@ Review this section for:
 3. Is it clear that the original lender may continue collecting payments after a transfer?
 4. Does the section avoid implying that the transfer of a receivable is the same as issuing or buying a promissory note?
 5. Is the distinction between servicing, ownership and risk clear enough for a first-time viewer?
+
+
+
+
+## Section 8 — Before you sign, know what you are agreeing to (5:20–6:10)
+
+### Narration — first closing draft
+
+So, let's return to the question we started with.
+
+When you take a bank loan, what exactly are you signing?
+
+Start with the actual loan offer and agreement. Read what you are borrowing, what it will cost, when you must repay, and what happens if you cannot.
+
+Then check whether the agreement contains the repayment promise—or whether the bank has given you a separate promissory note to sign.
+
+If you are offering an asset as security, look for the separate document that explains the lender's rights over it.
+
+And remember what we have seen: a company can issue commercial paper to raise money, and rights to receive payments from an existing loan can sometimes be transferred later. Those are different transactions. Neither one, by itself, tells you what you signed when you first borrowed.
+
+The important thing is to identify the actual documents, the rights they create, and the terms that apply to your loan.
+
+If something is unclear, ask the lender to explain it before you accept. And don't rely on a document's title alone. Read what it says.
+
+### Visual and editing direction
+
+1. Return to the opening scene: the borrower reviewing the loan offer before pressing **Accept**. Let the episode answer the question posed at the start.
+2. Show a concise viewer checklist, one item at a time:
+   - **Loan offer and agreement:** amount, cost, repayment terms and conditions.
+   - **Separate promissory note:** is one actually provided, and what does it say?
+   - **Security document:** is an asset being offered, and what rights does the lender receive?
+   - **Later transfer:** is there evidence that repayment rights were subsequently assigned or sold?
+   - **Roles and risk:** who collects, who is entitled to the cash flows, and who bears losses?
+3. Make clear that this is a document-reading checklist, not a substitute for legal advice or a claim that every borrower will have all these documents.
+4. Do not show confidential customer documents or real account details. Use redacted public documents or clearly labelled illustrative layouts.
+5. Close on the borrower pausing to read or ask a question, not automatically pressing **Accept**. The tone should be empowering and calm, not fearful.
+6. Optional final on-screen prompt: **What financial document or banking practice should we investigate next?** Invite viewers to share publicly available official documents only, with personal information removed. Never ask viewers to upload confidential loan agreements or banking records.
+
+### Timing and spoken-readability check
+
+- Approximate narration length: 137 words.
+- Estimated spoken duration: about 52–65 seconds at a measured documentary pace.
+- Read aloud with a natural return to the opening question. The checklist should support the narration rather than turn the ending into a rapid list.
+- Reassess total runtime after a full read-through. The provisional section timings are estimates, not a locked edit duration.
+
+### Accuracy and fairness notes
+
+- The answer is deliberately document-specific: the borrower should identify the actual loan offer, accepted terms and any separate instruments/security documents.
+- Do not imply every personal loan requires collateral or a separate promissory note.
+- Do not imply that the mere existence of a promissory note in corporate commercial-paper markets proves one exists in an ordinary personal loan.
+- Do not imply every loan receivable is sold, that an assignment necessarily changes the borrower's payment instructions, or that the original lender necessarily stops servicing the loan.
+- A transfer of receivables, the identity of the servicer, the party entitled to cash flows and the allocation of default risk are separate matters.
+- The public research does not establish a universal rule for every Nigerian personal-loan product. Product terms and operative documents can differ by lender, product, date and transaction.
+- The practical checklist is educational. Do not tell viewers that a single missing public document proves a lender has breached a rule.
+
+### Review gate
+
+Review the closing for:
+1. Does it answer the opening question without claiming that every borrower signs the same documents?
+2. Does the checklist give viewers practical questions they can ask before accepting a loan?
+3. Does it bring the commercial-paper and receivables-transfer examples back to the central question without making them seem like the same transaction?
+4. Does the ending feel like a natural conclusion to the investigation rather than a lecture or a warning?
+5. Is the call to action safe and realistic, avoiding requests for confidential financial documents?
 
 
