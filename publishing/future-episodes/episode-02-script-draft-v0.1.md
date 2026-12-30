@@ -1,9 +1,9 @@
 # Episode 02 — First Narration Draft (v0.1)
 
 **Working title:** When You Take a Bank Loan, What Exactly Are You Signing?  
-**Draft status:** Opening selected; Sections 2–4 approved; Section 5 transition drafted for review; Section 6 drafted for review; remaining narration not yet drafted.  
+**Draft status:** Opening selected; Sections 2–6 accepted as working narration; Section 7 drafted for user review; closing section remains to be drafted.  
 **Date:** 29 December 2026  
-**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–6 currently target approximately 0:00–4:25.  
+**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–7 currently target approximately 0:00–5:20.  
 **Source of truth:** [Episode 02 Script Architecture](episode-02-script-architecture.md), [Evidence Readiness Review](episode-02-evidence-readiness-review.md), and [Research and Evidence Log](episode-02-research-and-evidence-log.md).
 
 ## Section 1 — The moment before you accept (0:00–0:40)
@@ -216,81 +216,81 @@ Review this section for:
 
 
 
-## Section 5 — So why are we talking about promissory notes? (3:05–3:35)
+## Section 5 — Why are we looking at promissory notes? (3:05–3:35)
 
-### Narration — connecting section
+### Narration — approved connecting section
 
-Let's pause and connect what we've looked at so far.
+So far, we've looked at what happens when an ordinary person takes a bank loan.
 
-When you take an ordinary bank loan, the loan agreement can already make you responsible for paying the bank back. And if you offer something you own as collateral, that gives the bank another kind of right.
+The loan agreement records the promise to repay. And if the borrower offers something as collateral, the bank may also have rights over that asset.
 
-So where do promissory notes fit into all this?
+But remember the question we started with: what exactly is the borrower signing?
 
-We're looking at them because a promissory note is another way a debt can be written down and raised with investors. Banks can sometimes invest in those notes too.
+We've mentioned promissory notes, but we haven't yet looked at where banks actually use them.
 
-That doesn't mean your personal loan automatically works that way. But to understand the difference, let's look at an example of where banks actually invest in them.
+That's important because banks don't only lend money to individuals. They can also invest in certain written promises to repay issued by companies.
+
+Let's look at one example, and then we'll compare it with an ordinary personal loan.
 
 ### Visual and editing direction
 
-1. Briefly revisit the three ideas already explained: **loan agreement = promise to repay**; **collateral = an asset offered as security**; **promissory note = a separate written promise to pay, if the document meets the legal requirements**.
-2. Use a simple visual bridge: place the ordinary personal-loan agreement on one side and a separate promissory-note document on the other. Label them as different examples, not two documents that every borrower must sign.
-3. Put the question **“So where do promissory notes fit in?”** on screen, then transition from an individual borrower to a company seeking funding.
-4. Do not introduce commercial paper before explaining why the episode is moving from ordinary loans to a separate debt instrument.
-5. The narrator should sound conversational, as if pausing to explain the route of the investigation—not like announcing a new lecture topic.
+1. Briefly revisit the loan agreement and collateral as two distinct things: the repayment promise and the separate right over an offered asset.
+2. Return briefly to the episode's central question: **what exactly is the borrower signing?**
+3. Move from an individual borrower to a company seeking funding only after the narration explains why the example is relevant.
+4. Keep the ordinary personal-loan agreement and the company-issued instrument visually distinct.
+5. The transition should feel like the narrator is guiding the viewer through the investigation, not announcing a new classroom topic.
 
 ### Timing and spoken-readability check
 
-- Approximate narration length: 94 words.
-- Estimated spoken duration: about 35–43 seconds at a measured pace.
-- The section is a deliberate signpost. Leave a short pause after “So where do promissory notes fit into all this?”
-- If the read feels repetitive after Section 3, trim the recap visually rather than removing the spoken explanation of why the topic matters.
+- Approximate narration length: 99 words.
+- Estimated spoken duration: about 37–45 seconds at a measured pace.
+- Leave a short pause after the question about what the borrower is signing.
+- The recap should be brief and conversational; do not repeat the full legal test from Section 3.
 
 ### Accuracy and continuity notes
 
-- This is a transition, not a new legal conclusion. It reminds the viewer that an ordinary loan agreement can create the repayment obligation and collateral is a separate right.
-- A promissory note is relevant because some debts are raised through separately issued written promises to pay, including corporate commercial paper. Its presence in those transactions does not establish that every retail loan uses one.
-- Section 6 must make clear that commercial paper is an example of a company raising money from investors, not an ordinary individual taking a personal loan.
-- Keep the episode's central question in view: what did the borrower agree to, what right did the lender receive, and is there evidence of a separate instrument?
+- This is a transition, not a new legal conclusion.
+- Some companies raise money by issuing separate written promises to repay investors. Commercial paper is one example; banks may invest in it.
+- Do not imply that every promissory note is issued to investors or that every ordinary personal loan uses a separate note.
+- Section 6 must make clear that the company is the issuer and the bank is an investor in this example.
 
-### Review gate
+### Review record
 
-Review this transition for:
-1. Does it explain why the episode is now discussing promissory notes?
-2. Does it connect the loan agreement and collateral sections to the next example?
-3. Does it prepare the viewer for a company-issued instrument without making the shift feel abrupt?
-4. Does it sound like a natural conversation rather than a classroom announcement?
+The user approved the revised conversational transition and the move into the commercial-paper example on 30 December 2026. This wording replaces the earlier bridge, which could have implied that promissory notes generally are used to raise money from investors.
 
 
-## Section 6 — When a bank invests in a promissory note (3:35–4:25)
+## Section 6 — When a company raises money using commercial paper (3:35–4:25)
 
-### Narration — first plain-language draft
+### Narration — approved plain-language draft
 
-But banks can also buy or invest in promissory notes. So where does that happen?
+Imagine a company needs money to run its business, but instead of taking an ordinary bank loan, it raises money from investors.
 
-One example is commercial paper. A company can raise money by issuing a short-term written promise to repay investors on an agreed date.
+One way it can do this is by issuing something called commercial paper.
 
-Banks can invest in these notes. In this case, the company is raising money by issuing a separate debt instrument.
+In simple terms, commercial paper is a company's written promise to repay money to investors on an agreed date.
 
-That is different from an ordinary personal loan. When you borrow money for personal use, your promise to repay under the loan agreement does not automatically mean you have issued commercial paper or another separate note to the bank.
+A bank can be one of those investors. It provides money to the company and receives the commercial paper in return.
 
-So, yes, banks can invest in promissory-note instruments. But that does not prove that every ordinary borrower signs one.
+So here, the company is the one issuing the promise to repay, and the bank is investing in that promise.
+
+That's a real example of a bank investing in a promissory-note instrument. But notice something important: this is a company raising money from investors. It is not automatically how an ordinary personal loan works.
 
 ### Visual and editing direction
 
-1. Transition from the borrower and collateral example to a clearly labelled **company raising money**. Do not reuse the personal-loan borrower as the issuer.
-2. Show a simple sequence: **Company needs short-term funding → Company issues commercial paper → Investors, which may include banks, invest → Company repays at the agreed date**.
-3. Use a simplified, fictional commercial-paper document. Label it **illustration**, not an actual issued note or bank document.
-4. Show an authentic excerpt or screenshot from the CBN's 2009 Bankers' Acceptances and Commercial Papers Guidelines defining commercial paper as a short-term instrument involving an unconditional promise to pay. Attribute the source and date on screen.
-5. If using the FMDQ FAQ, show it as supporting market-practice explanation, not as legislation.
-6. Keep the distinction visible: **company-issued commercial paper** is not the same thing as **a personal loan agreement**.
-7. End with the question that leads into Section 6: **If a loan already exists, can the right to collect its repayments later be transferred to someone else?**
+1. Show a company seeking short-term funding; do not reuse the personal-loan borrower as the issuer.
+2. Use a simple sequence: **Company needs funding → Company issues commercial paper → Investors, which may include banks, provide money → Company repays on the agreed date**.
+3. Explain the sequence in plain language: the company receives funding from investors and gives them a written promise to repay; a bank may be one of those investors.
+4. Use a simplified, fictional commercial-paper document, clearly labelled **illustration**. Do not present it as an actual issue or bank document.
+5. Show a short, readable excerpt from the CBN's 18 November 2009 Bankers' Acceptances and Commercial Papers Guidelines, with the source and date visible. Use the FMDQ FAQ only as supporting market-practice explanation.
+6. Keep the distinction visible: **company-issued commercial paper** is not the same thing as **an ordinary personal-loan agreement**.
+7. End by asking how an already-existing loan differs from this example: in commercial paper, the company issues an instrument to raise money; in the next section, we will look at a different possibility—whether a right to receive repayments from an existing loan can later be transferred.
 
 ### Timing and spoken-readability check
 
-- Approximate narration length: 91 words.
-- Estimated spoken duration: about 40–48 seconds at a measured documentary pace.
-- Keep “commercial paper” on screen with a short plain-language definition: **a company's short-term written promise to repay investors**.
-- Read the section aloud to check that the example is immediately understood as company borrowing, not a consumer personal loan.
+- Approximate narration length: 111 words.
+- Estimated spoken duration: about 43–52 seconds at a measured documentary pace.
+- Keep the definition on screen in everyday language: **a company's written promise to repay investors**.
+- Read aloud to confirm the distinction between the company issuing a new instrument and a lender later transferring an existing receivable is clear.
 
 ### Evidence and accuracy notes
 
@@ -298,17 +298,70 @@ So, yes, banks can invest in promissory-note instruments. But that does not prov
 - **Supporting market source:** [FMDQ Commercial Papers FAQs, January 2020](https://fmdqgroup.com/exchange/wp-content/uploads/2022/02/Commercial-Papers-FAQs-Jan-2020.pdf). It explains commercial paper as a corporate-issued promissory-note money-market instrument and discusses eligible investors and secondary trading.
 - These sources support the limited claim that companies can issue commercial paper and banks can invest in it. They do not establish that every bank invests in every issue, or that ordinary consumer loan borrowers issue separate notes.
 - Distinguish commercial paper from bankers' acceptances. A bankers' acceptance is a bill drawn on and accepted by a bank; it is not the same instrument as a company's promissory note.
-- The 2019 CBN BA/CP document found during research is visibly marked **DRAFT**. Do not present it as a final regulation.
-- The section does not claim that a commercial-paper investment is the same as a bank creating a retail loan. In the CP example, a company issues a separate instrument to raise funding from investors.
-- Do not infer the terms of a particular CP issue from the general guideline. If a named transaction is later used, verify its actual information memorandum or pricing supplement.
+- The CBN BA/CP document located from September 2019 is visibly marked **DRAFT**. Do not present it as a final regulation.
+- Do not infer the terms of a particular commercial-paper issue from the general guideline. If a named transaction is later used, verify its actual information memorandum or pricing supplement.
+
+### Review record
+
+The user approved the revised Section 5 transition and the commercial-paper example on 30 December 2026. The narration now identifies the company as the issuer and the bank as a possible investor, and explicitly distinguishes this from an ordinary personal loan.
+
+
+## Section 7 — Can an existing loan be transferred? (4:25–5:20)
+
+### Narration — first plain-language draft
+
+The commercial-paper example showed a company raising money by issuing a new promise to repay investors.
+
+But there's another situation we need to understand.
+
+What happens after a bank has already lent money to someone? Can the bank later transfer the right to receive those repayments to another organisation?
+
+In some financing arrangements, rights to receive payments—called receivables—can be sold or assigned to another party.
+
+The important point is that the original lender may still handle the day-to-day work. It might continue sending reminders and collecting repayments, even though another organisation has acquired the rights to the money coming in.
+
+So the person making the repayment may still deal with the same organisation. But behind the scenes, the party entitled to the cash flows may have changed.
+
+That is different from the company issuing commercial paper in the first place.
+
+### Visual and editing direction
+
+1. Begin with a brief recap: **commercial paper = a company issues a new promise to investors**.
+2. Then return to an already-existing loan. Show the loan being made first; only afterwards show a possible transfer of the right to receive specified repayments.
+3. Use a clearly labelled illustrative sequence: **Loan is made → Repayment receivable arises → Rights to specified repayments may be transferred → Original lender may continue collecting as servicer**.
+4. Follow the sequence with a plain-language explanation: the loan came first; a later organisation may pay to acquire rights to the repayments; the original lender may still collect and pass the money on under a separate servicing arrangement.
+5. Distinguish **who contacts the borrower**, **who has the legal right to receive the cash flows**, and **who bears losses if payments are not made**. Do not collapse these into one role.
+6. If using the CERPAC example, identify it as a receivables-financing transaction involving CERPAC-related payment flows—not ordinary personal loans. Use the SEC-filed 2021 pricing supplement for the transaction facts and DLM's 2019 report only for the described structure, clearly identifying it as an adviser report rather than the executed agreements.
+7. If using the Shekel Mobility/SixPoint example, distinguish the announced US$20m forward-flow receivables purchase facility from the separate US$20m credit facilities. Do not call every lender named in the announcement a receivables purchaser.
+8. Do not suggest that the borrower's original loan terms automatically change merely because the lender transfers a receivable. The legal effect, notice requirements and debtor protections depend on the applicable law and transaction documents.
+9. End with the next question: **If the original lender still collects the repayments, how do we know who owns the receivable—and who carries the risk if the borrower does not pay?**
+
+### Timing and spoken-readability check
+
+- Approximate narration length: 143 words.
+- Estimated spoken duration: about 55–68 seconds at a measured documentary pace.
+- Keep the terms **receivable**, **assignment** and **servicer** off the main narration unless a test read shows they can be introduced and explained naturally.
+- Read aloud with a clear pause after “another organisation?” so the viewer understands why the subject is changing.
+
+### Evidence and accuracy notes
+
+- **CERPAC transaction evidence:** [SEC-filed CERPAC Receivables Funding SPV Plc Series 3 Pricing Supplement (2021)](https://home.sec.gov.ng/documents/1090/CERPAC2.pdf). It identifies the seller/servicer, SPV, bond proceeds, subsequent purchase price and receivables assigned under a Receivables Sale and Purchase Agreement. The underlying flows are CERPAC-related, not personal-loan repayments.
+- **CERPAC structure explanation:** [DLM report on the CERPAC future-flow securitisation](https://dlm.group/wp-content/uploads/2020/09/CERPAC-First-Future-Flow-Securitisation-in-the-Nigerian-Debt-Capital-Market-_V4-19072019_Final.pdf). This adviser report describes the seller transferring rights to existing and future receivables to an SPV and remaining as servicer. It is not the executed sale or servicing agreement.
+- **Recent forward-flow example:** [Shekel Mobility's 7 December 2026 announcement](https://www.shekelmobility.com/ng/blog/shekel-mobility-secures-40-million-inventory-financing). It distinguishes a US$20m forward-flow receivables purchase facility from a separate US$20m package of credit facilities. The executed purchase agreement and detailed risk-allocation terms are not public in the announcement.
+- These examples show that receivables-purchase structures are used in Nigerian financing contexts. They do not establish that ordinary Nigerian retail personal loans are routinely sold or assigned.
+- A receivable is the right to receive money under an existing contractual arrangement. It is not necessarily a separate promissory note.
+- The original lender may remain as servicer. Servicing means handling tasks such as collecting payments and administering accounts; it does not by itself prove that the servicer still owns the receivable.
+- Legal assignment, servicing, recourse/default-risk allocation and accounting derecognition are separate questions. The transaction documents determine the rights and obligations; the accounting treatment requires a separate IFRS 9 assessment.
+- Do not claim that the original lender is free of all borrower-default risk merely because a sale or assignment is announced. The seller may retain obligations, guarantees, repurchase duties, continuing interests or other exposure.
+- Do not state that the borrower must pay a new party without checking the relevant law, notice requirements and contract. Keep the focus on the transfer between financing parties, not an unverified change to the borrower's payment instructions.
 
 ### Review gate
 
 Review this section for:
-1. Is it clear that the example concerns a company raising money, not an ordinary person taking a personal loan?
-2. Is “commercial paper” explained simply enough?
-3. Does the section show that banks can invest in promissory-note instruments without suggesting that all personal loans work this way?
-4. Does the final question lead naturally into the possibility of transferring an existing loan receivable?
+1. Does the transition from company-issued commercial paper to a later transfer of an existing loan receivable make sense?
+2. Can a viewer understand what a receivable is without needing a technical definition?
+3. Is it clear that the original lender may continue collecting payments after a transfer?
+4. Does the section avoid implying that the transfer of a receivable is the same as issuing or buying a promissory note?
+5. Is the distinction between servicing, ownership and risk clear enough for a first-time viewer?
 
 
-**Next drafting section, when authorised to continue:** “Can an existing loan be transferred?” — explain a later sale or assignment of receivables, the role of a servicer, and why the original lender may still collect payments after a transfer.
