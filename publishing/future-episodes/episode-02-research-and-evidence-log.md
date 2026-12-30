@@ -1928,3 +1928,10 @@ The script expressly avoids treating the loan receivable as a separate negotiabl
 Revised Section 2 of [Episode 02 First Narration Draft v0.1](episode-02-script-draft-v0.1.md) after review found the first version too technical. The narration now uses shorter sentences and everyday expressions: what the bank tells the borrower, what accepting and taking the loan means, and the bank's right to ask for repayment. “Loan receivable” has been moved out of the main narration and retained only as an optional supporting on-screen term with a plain-language explanation.
 
 The CBN 26 August 2019 circular remains the primary source, but its point is paraphrased in accessible language rather than recited in regulatory wording. Visual direction has also been simplified to a short sequence showing the offer, acceptance/drawdown and promise to repay. Technical accuracy safeguards remain in the production notes. Section 3 is still on hold pending the user's review of this simplified section.
+
+
+## 30 December 2026 — Section 2 accepted after plain-language revision
+
+The user confirmed that the simplified version of Section 2, **“What an ordinary loan creates,”** is now clear enough. The section is accepted as the current working narration. It explains the offer, acceptance, taking the loan and the promise to repay in everyday language, while keeping technical accounting terminology in the supporting notes rather than the spoken script.
+
+The draft and future-episodes index now record this approval. This is approval of Section 2's current wording, not final approval of the complete episode. The next planned section is the distinction between an ordinary repayment promise and a separate promissory note; it has not yet been drafted.
