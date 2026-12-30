@@ -25,6 +25,12 @@ Apply the project-wide Continuity, Pause, and Revision Principle in [RESEARCH-ME
 - **No permanent cadence:** Publication timing remains flexible and may change as research progress, resources, audience response, or priorities change.
 - **Corrections remain possible:** Published claims may need correction or qualification when material evidence changes. Preserve the correction trail and review dependent publications where appropriate.
 
+
+
+## 2A. Project-wide video storytelling and explanation standard
+
+All Lifeconomist video topics and future productions follow the [Video Storytelling and Explanation Standard](VIDEO-STORYTELLING-AND-EXPLANATION-STANDARD.md). Scripts must guide viewers through one connected explanation, not present disconnected sections. Before a new subject or technical concept is introduced, explain why it matters, how it connects to what viewers have just learned, why it appears at this point, and what question the next example or section will answer. Use natural conversational transitions, plain language, and enough context for viewers to follow the reasoning without assuming prior knowledge. This standard applies across every topic and format, not only the current banking episode.
+
 ## 3. Objectives
 
 ### Primary objective — build a trusted knowledge brand
