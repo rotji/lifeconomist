@@ -1,9 +1,9 @@
 # Episode 02 — First Narration Draft (v0.1)
 
 **Working title:** When You Take a Bank Loan, What Exactly Are You Signing?  
-**Draft status:** Opening selected; Sections 2–4 approved; Section 5 drafted for review; remaining narration not yet drafted.  
+**Draft status:** Opening selected; Sections 2–4 approved; Section 5 transition drafted for review; Section 6 drafted for review; remaining narration not yet drafted.  
 **Date:** 29 December 2026  
-**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–5 currently target approximately 0:00–3:55.  
+**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–6 currently target approximately 0:00–4:25.  
 **Source of truth:** [Episode 02 Script Architecture](episode-02-script-architecture.md), [Evidence Readiness Review](episode-02-evidence-readiness-review.md), and [Research and Evidence Log](episode-02-research-and-evidence-log.md).
 
 ## Section 1 — The moment before you accept (0:00–0:40)
@@ -216,7 +216,52 @@ Review this section for:
 
 
 
-## Section 5 — When a bank invests in a promissory note (3:05–3:55)
+## Section 5 — So why are we talking about promissory notes? (3:05–3:35)
+
+### Narration — connecting section
+
+Let's pause and connect what we've looked at so far.
+
+When you take an ordinary bank loan, the loan agreement can already make you responsible for paying the bank back. And if you offer something you own as collateral, that gives the bank another kind of right.
+
+So where do promissory notes fit into all this?
+
+We're looking at them because a promissory note is another way a debt can be written down and raised with investors. Banks can sometimes invest in those notes too.
+
+That doesn't mean your personal loan automatically works that way. But to understand the difference, let's look at an example of where banks actually invest in them.
+
+### Visual and editing direction
+
+1. Briefly revisit the three ideas already explained: **loan agreement = promise to repay**; **collateral = an asset offered as security**; **promissory note = a separate written promise to pay, if the document meets the legal requirements**.
+2. Use a simple visual bridge: place the ordinary personal-loan agreement on one side and a separate promissory-note document on the other. Label them as different examples, not two documents that every borrower must sign.
+3. Put the question **“So where do promissory notes fit in?”** on screen, then transition from an individual borrower to a company seeking funding.
+4. Do not introduce commercial paper before explaining why the episode is moving from ordinary loans to a separate debt instrument.
+5. The narrator should sound conversational, as if pausing to explain the route of the investigation—not like announcing a new lecture topic.
+
+### Timing and spoken-readability check
+
+- Approximate narration length: 94 words.
+- Estimated spoken duration: about 35–43 seconds at a measured pace.
+- The section is a deliberate signpost. Leave a short pause after “So where do promissory notes fit into all this?”
+- If the read feels repetitive after Section 3, trim the recap visually rather than removing the spoken explanation of why the topic matters.
+
+### Accuracy and continuity notes
+
+- This is a transition, not a new legal conclusion. It reminds the viewer that an ordinary loan agreement can create the repayment obligation and collateral is a separate right.
+- A promissory note is relevant because some debts are raised through separately issued written promises to pay, including corporate commercial paper. Its presence in those transactions does not establish that every retail loan uses one.
+- Section 6 must make clear that commercial paper is an example of a company raising money from investors, not an ordinary individual taking a personal loan.
+- Keep the episode's central question in view: what did the borrower agree to, what right did the lender receive, and is there evidence of a separate instrument?
+
+### Review gate
+
+Review this transition for:
+1. Does it explain why the episode is now discussing promissory notes?
+2. Does it connect the loan agreement and collateral sections to the next example?
+3. Does it prepare the viewer for a company-issued instrument without making the shift feel abrupt?
+4. Does it sound like a natural conversation rather than a classroom announcement?
+
+
+## Section 6 — When a bank invests in a promissory note (3:35–4:25)
 
 ### Narration — first plain-language draft
 
