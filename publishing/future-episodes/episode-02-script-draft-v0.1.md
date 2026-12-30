@@ -1,7 +1,7 @@
 # Episode 02 — First Narration Draft (v0.1)
 
 **Working title:** When You Take a Bank Loan, What Exactly Are You Signing?  
-**Draft status:** Opening selected; Section 2 simplified for review; remaining narration not yet drafted.  
+**Draft status:** Opening selected; Section 2 simplified and approved by the user; remaining narration not yet drafted.  
 **Date:** 29 December 2026  
 **Target runtime:** 5:30–6:30 for the complete episode; Sections 1–2 currently target approximately 0:00–1:35.  
 **Source of truth:** [Episode 02 Script Architecture](episode-02-script-architecture.md), [Evidence Readiness Review](episode-02-evidence-readiness-review.md), and [Research and Evidence Log](episode-02-research-and-evidence-log.md).
@@ -96,13 +96,17 @@ So, in an ordinary loan, the agreement itself can give the bank the right to col
 - A deposit credited to the borrower's account is a separate accounting entry. Do not confuse the money appearing in the account with the agreement that requires repayment.
 - Do not imply that the CBN circular is the complete loan agreement or settles every issue for every product.
 
-### Review gate
+### Review record
 
-Review this section for:
+The user reviewed the simplified narration on 30 December 2026 and confirmed that the language is now sufficiently simple. Section 2 is accepted as the current working version. It remains part of a first draft and will still receive a full factual, spoken-readability and continuity review when the complete script is assembled.
+
+### Review gate — closed for this section
+
+The user confirmed that the revised section is clear enough to proceed. The following checks were considered:
 1. Does the narration sound like natural speech rather than a banking lecture?
 2. Can a viewer understand that accepting and taking a loan means agreeing to repay it?
 3. Is the CBN reference clear without interrupting the story?
 4. Is “loan receivable” kept in the background rather than becoming a new term the viewer must learn?
 
 
-**Next drafting section, after this section is approved:** “A repayment promise is not automatically a promissory note” — explain the legal characteristics of a negotiable promissory note and why the document's actual wording, signature, payee, payment terms and delivery matter.
+**Next drafting section, when authorised to continue:** “A repayment promise is not automatically a promissory note” — explain the legal characteristics of a negotiable promissory note and why the document's actual wording, signature, payee, payment terms and delivery matter.
