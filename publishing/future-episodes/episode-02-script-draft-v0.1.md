@@ -1,9 +1,9 @@
 # Episode 02 — First Narration Draft (v0.1)
 
 **Working title:** When You Take a Bank Loan, What Exactly Are You Signing?  
-**Draft status:** Opening selected; Sections 2 and 3 approved; Section 4 drafted for review; remaining narration not yet drafted.  
+**Draft status:** Opening selected; Sections 2–4 approved; Section 5 drafted for review; remaining narration not yet drafted.  
 **Date:** 29 December 2026  
-**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–4 currently target approximately 0:00–3:05.  
+**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–5 currently target approximately 0:00–3:55.  
 **Source of truth:** [Episode 02 Script Architecture](episode-02-script-architecture.md), [Evidence Readiness Review](episode-02-evidence-readiness-review.md), and [Research and Evidence Log](episode-02-research-and-evidence-log.md).
 
 ## Section 1 — The moment before you accept (0:00–0:40)
@@ -215,4 +215,55 @@ Review this section for:
 
 
 
-**Next drafting section, when authorised to continue:** “A repayment promise is not automatically a promissory note” — explain the legal characteristics of a negotiable promissory note and why the document's actual wording, signature, payee, payment terms and delivery matter.
+
+## Section 5 — When a bank invests in a promissory note (3:05–3:55)
+
+### Narration — first plain-language draft
+
+But banks can also buy or invest in promissory notes. So where does that happen?
+
+One example is commercial paper. A company can raise money by issuing a short-term written promise to repay investors on an agreed date.
+
+Banks can invest in these notes. In this case, the company is raising money by issuing a separate debt instrument.
+
+That is different from an ordinary personal loan. When you borrow money for personal use, your promise to repay under the loan agreement does not automatically mean you have issued commercial paper or another separate note to the bank.
+
+So, yes, banks can invest in promissory-note instruments. But that does not prove that every ordinary borrower signs one.
+
+### Visual and editing direction
+
+1. Transition from the borrower and collateral example to a clearly labelled **company raising money**. Do not reuse the personal-loan borrower as the issuer.
+2. Show a simple sequence: **Company needs short-term funding → Company issues commercial paper → Investors, which may include banks, invest → Company repays at the agreed date**.
+3. Use a simplified, fictional commercial-paper document. Label it **illustration**, not an actual issued note or bank document.
+4. Show an authentic excerpt or screenshot from the CBN's 2009 Bankers' Acceptances and Commercial Papers Guidelines defining commercial paper as a short-term instrument involving an unconditional promise to pay. Attribute the source and date on screen.
+5. If using the FMDQ FAQ, show it as supporting market-practice explanation, not as legislation.
+6. Keep the distinction visible: **company-issued commercial paper** is not the same thing as **a personal loan agreement**.
+7. End with the question that leads into Section 6: **If a loan already exists, can the right to collect its repayments later be transferred to someone else?**
+
+### Timing and spoken-readability check
+
+- Approximate narration length: 91 words.
+- Estimated spoken duration: about 40–48 seconds at a measured documentary pace.
+- Keep “commercial paper” on screen with a short plain-language definition: **a company's short-term written promise to repay investors**.
+- Read the section aloud to check that the example is immediately understood as company borrowing, not a consumer personal loan.
+
+### Evidence and accuracy notes
+
+- **Primary regulatory source:** [CBN Guidelines on Bankers' Acceptances and Commercial Papers, 18 November 2009](https://www.cbn.gov.ng/OUT/2009/PUBLICATIONS/BSD/GUIDELINE%20ON%20BA%20CP%20%2016.11.%202009.PDF). The guideline describes commercial paper as an unconditional promise by an issuer to pay a stated amount to the holder at a specified future date and sets out the instrument's market framework.
+- **Supporting market source:** [FMDQ Commercial Papers FAQs, January 2020](https://fmdqgroup.com/exchange/wp-content/uploads/2022/02/Commercial-Papers-FAQs-Jan-2020.pdf). It explains commercial paper as a corporate-issued promissory-note money-market instrument and discusses eligible investors and secondary trading.
+- These sources support the limited claim that companies can issue commercial paper and banks can invest in it. They do not establish that every bank invests in every issue, or that ordinary consumer loan borrowers issue separate notes.
+- Distinguish commercial paper from bankers' acceptances. A bankers' acceptance is a bill drawn on and accepted by a bank; it is not the same instrument as a company's promissory note.
+- The 2019 CBN BA/CP document found during research is visibly marked **DRAFT**. Do not present it as a final regulation.
+- The section does not claim that a commercial-paper investment is the same as a bank creating a retail loan. In the CP example, a company issues a separate instrument to raise funding from investors.
+- Do not infer the terms of a particular CP issue from the general guideline. If a named transaction is later used, verify its actual information memorandum or pricing supplement.
+
+### Review gate
+
+Review this section for:
+1. Is it clear that the example concerns a company raising money, not an ordinary person taking a personal loan?
+2. Is “commercial paper” explained simply enough?
+3. Does the section show that banks can invest in promissory-note instruments without suggesting that all personal loans work this way?
+4. Does the final question lead naturally into the possibility of transferring an existing loan receivable?
+
+
+**Next drafting section, when authorised to continue:** “Can an existing loan be transferred?” — explain a later sale or assignment of receivables, the role of a servicer, and why the original lender may still collect payments after a transfer.
