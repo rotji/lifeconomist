@@ -24,6 +24,8 @@ Do not expand Episode 01 to absorb these investigations. Cross-reference them on
 
 ## Research and production controls
 
+All future episode scripts must follow the project-wide [Video Storytelling and Explanation Standard](../VIDEO-STORYTELLING-AND-EXPLANATION-STANDARD.md). This applies to every episode, not just Episode 02: narration should connect ideas conversationally, explain why each new subject matters, and orient viewers before significant topic changes.
+
 - Treat statements in the supplied video as claims to investigate, not established facts.
 - Separate legal classification, contractual substance, accounting recognition, and the economic function of bank deposits. They are related but are not interchangeable.
 - Identify the jurisdiction and date for every legal or regulatory claim. The speaker's reference to the UK Financial Conduct Authority does not establish that UK rules apply in Nigeria or elsewhere.
