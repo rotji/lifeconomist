@@ -1944,3 +1944,12 @@ Added a first plain-language draft of Section 3, **“A promise to repay is not 
 The section uses sections 85–86 of the Bills of Exchange Act as its statutory starting point, with the existing PLAC LFN 2004 consolidation limitation expressly retained. It distinguishes the Chapter Five tax definition in Nigeria Tax Act 2025 and the capital-market treatment in Investments and Securities Act 2025, so neither is mistakenly used as a universal substitute. The section does not claim separate notes are never used; it explains why the loan covenant alone does not establish that a separate note exists.
 
 Added illustrative visual direction, source attribution, spoken-duration estimate and an approval gate. Updated the future-episodes index. Section 3 awaits user review; no later narration sections have been drafted.
+
+
+## 30 December 2026 — Section 4 narration drafted
+
+Added a first plain-language draft of Section 4, **“When a loan is backed by something you own,”** to [Episode 02 First Narration Draft v0.1](episode-02-script-draft-v0.1.md). It explains collateral as an asset offered to support repayment and separates the borrower's debt from the lender's rights over that asset. The narration avoids technical terms and does not suggest that every loan is secured or that a lender can automatically seize an asset after a missed payment.
+
+The evidence notes use the Secured Transactions in Movable Assets Act 2017 and the CBN National Collateral Registry/FAQ. The section distinguishes movable collateral from land and buildings, notes that movable assets may remain in the borrower's possession, and makes enforcement subject to the security agreement and applicable law. Visual guidance uses a simple two-rights comparison: the loan agreement creates the repayment obligation; the security agreement creates a separate right over the offered asset.
+
+Added timing guidance, visual direction, source attribution and a review gate. Updated the future-episodes index. Section 4 awaits user review; no later narration sections have been drafted.
