@@ -1997,3 +1997,26 @@ Drafted Section 8, **“Before you sign, know what you are agreeing to,”** to 
 The closing does not claim every borrower signs the same documents, that every loan is secured, or that all receivables are sold. The proposed call to action invites suggestions and publicly available official documents only, with personal information removed; it does not ask viewers to share confidential contracts or banking records.
 
 Updated the narration draft and future-episodes index. Section 8 awaits user review. After that review, the next step is a complete narration continuity, factual, fairness, spoken-readability and runtime pass—not visual commissioning or final production yet.
+
+
+## 30 December 2026 — Episode 02 editorial direction revised: borrower-first
+
+During narration review, the user challenged why the episode was spending so much time on promissory notes when ordinary borrowers had not asked that question. The concern was valid: the original architecture had allowed a specialised financial-instrument investigation to dominate a practical borrower-facing episode.
+
+The user approved a new direction: **“Before You Sign That Bank Loan, What Are You Agreeing To?”** The central question is now what obligations a borrower accepts, what rights the lender receives, and what may happen if the borrower cannot meet those obligations.
+
+The revised structure is borrower-centred:
+1. The moment before accepting a loan.
+2. What the borrower is agreeing to repay, including total cost and charges.
+3. What happens when payments are missed or the borrower defaults.
+4. What the borrower may be putting at risk through collateral, guarantees, account deductions or set-off.
+5. A possible documented Nigerian case study, conditional on verification of the judgment/report.
+6. A practical checklist before accepting.
+
+The earlier promissory-note, corporate commercial-paper, receivables-transfer/securitisation and IFRS 9 research is retained in this research log and supporting research documents. It is not deleted, but it is removed from the main Episode 02 narration unless a specific borrower-facing reason makes a short reference necessary. This is an editorial scope decision, not a conclusion that those instruments or transactions are unimportant.
+
+Created a revised architecture and a v0.2 narration draft. Section 1 retains the selected opening but removes the promissory-note hook. Section 2 now uses a clearly hypothetical ₦500,000 small-business loan to show that receiving money also creates a repayment obligation. Sections on cost, default, collateral/guarantees and the potential court case are placeholders pending targeted research; no unsupported terms or consequences are being invented.
+
+The John Shidiak / Bank of West Africa matter is only a potential case study at this stage. Before inclusion, the judgment or a reliable law report must be obtained and checked for exact facts, court, date, wording and holding. If it cannot be verified, omit it.
+
+**Next:** research loan cost/disclosure and default consequences, then review the evidence before drafting the next narration section. No visual asset commissioning, interviews or new bank outreach are authorised by this editorial change.
