@@ -1,202 +1,161 @@
-# Episode 02 — Script Architecture
+# Episode 02 — Revised Script Architecture
 
-**Working title:** When You Take a Bank Loan, What Exactly Are You Signing?  
-**Status:** Approved architecture for a bounded first script draft; not yet a final fact-checked narration or production lock.  
-**Research scope:** Nigeria first; UK comparison only if it materially clarifies a point.  
-**Architecture date:** 29 December 2026  
-**Target runtime:** Approximately 5:30–6:30. Treat this as a pacing target, not a requirement to pad the episode.
+**Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
+**Status:** Revised editorial direction approved by the user on 30 December 2026. This architecture replaces the earlier promissory-note-centred structure. Detailed research and narration remain in progress; not approved for production.  
+**Research scope:** Nigeria first. Use UK comparisons only where they materially clarify a point and label the jurisdiction.  
+**Target runtime:** Provisional 5:30–7:00. The final length must follow the evidence and narration, not an arbitrary target.
 
-## 1. Editorial purpose
+## 1. Editorial decision and purpose
 
-Explain, in plain language, the legal obligation created when a person takes an ordinary bank loan; distinguish that obligation from a negotiable promissory note, collateral security and a later sale/assignment of receivables; and show why a lender's accounting entry does not by itself prove that it purchased a separate instrument from the borrower.
+The earlier architecture made the distinction between an ordinary loan repayment covenant, a promissory note, commercial paper and later receivables transfers the organising idea. During narration review, the user identified that this made the episode complex and introduced financial-instrument concepts that ordinary borrowers had not asked about.
 
-The episode should help viewers ask a better question when they see claims about bank lending: **Which document creates the debt, what right does it give the lender, and is there evidence of a separate instrument or later transfer?**
+**Editorial correction:** the borrower's real-life decision is now the organising idea. The episode will explain what a person should understand before accepting a bank loan: the repayment commitment, total cost, consequences of non-payment, rights over collateral or accounts, and any responsibility accepted as guarantor.
 
-## 2. Central question and answer boundary
+Promissory-note, commercial-paper, securitisation and detailed receivables-transfer research is preserved in the research record for possible future use. It is not part of the main narration unless a specific borrower-facing document or consequence makes it directly necessary.
 
-**Central question:** When you take an ordinary bank loan, what legal obligation are you signing, what rights does the bank acquire, and how is that different from purchasing a promissory note or selling a receivable?
+## 2. Central question
 
-**Evidence-supported answer:** A loan agreement, offer letter and accepted facility terms can create the borrower's contractual repayment obligation and the lender's receivable. A repayment promise is not automatically a negotiable promissory note. A separate note, security interest or later receivables transfer must be established from the relevant instrument and transaction documents. Banks and other investors can purchase separately issued debt instruments, and existing receivables can be transferred later; those are distinct transactions.
+**Before you sign or accept a bank loan, what are you agreeing to, what rights does the lender receive, and what could happen if you cannot meet your obligations?**
 
-**Do not claim:** that every Nigerian personal-loan borrower signs or does not sign a separate promissory note; that banks never buy notes; that a public product page proves the exact executed contract; or that an assignment clause proves an actual sale occurred.
+The episode should help a viewer read a loan offer more intelligently, recognise important obligations and ask the lender clear questions before accepting.
 
 ## 3. Viewer promise
 
-By the end, the viewer should be able to distinguish four things that are often blurred together:
+By the end, viewers should be able to identify and ask about:
 
-1. The loan contract and repayment obligation.
-2. A security interest over collateral.
-3. A separately issued promissory-note-type instrument, such as commercial paper.
-4. A later transfer or securitisation of an existing receivable.
+1. The amount they will actually receive and the total amount they may have to repay.
+2. The interest rate, fees, repayment schedule and circumstances in which charges can change or arise.
+3. What the agreement treats as late payment or default, and what the lender may do afterward.
+4. Whether property, salary, account balances or another person's guarantee is being put at risk.
+5. Which documents form the agreement and what to clarify before accepting.
 
-The viewer should also understand that accounting recognition, legal ownership, servicing and default-risk allocation are related but separate questions.
+This is financial education, not legal advice or a substitute for reading the specific contract.
 
-## 4. Hook and opening sequence
+## 4. Hook and opening
 
-### Recommended hook (concept, not final narration)
+Keep the selected opening scene: a borrower receives a loan offer, reviews the amount, cost and repayment period, and pauses before accepting.
 
-Open with the moment a borrower accepts a digital loan offer or signs a loan agreement. Ask:
+The opening question becomes:
 
-**“When you accept a bank loan, what exactly have you signed? A promise to repay? A promissory note? Or something else?”**
+**“Before you accept this loan, do you understand what you're agreeing to—and what could happen if you cannot repay?”**
 
-Then introduce the tension without implying wrongdoing:
+Do not introduce promissory notes in the hook. Do not imply wrongdoing or that every bank product works the same way. Use a fictional, unbranded interface and clearly illustrative figures.
 
-**“Those terms sound similar, but legally and financially they can describe different things.”**
+## 5. Revised narrative structure
 
-### Hook requirements
+| Section | Provisional role | What the viewer should understand | Evidence and visual approach |
+|---|---|---|---|
+| 1. The moment before you accept | Hook | A loan offer is not just money arriving; accepting it creates commitments. | Retain selected opening scene; fictional, unbranded loan offer. |
+| 2. What are you agreeing to repay? | Explain the basic contract and total cost | Amount borrowed, amount disbursed, interest, fees, repayment dates and total repayment are different things that must be checked. | CBN Consumer Protection Regulations 2019; dated, product-specific public bank terms; a clearly labelled illustrative calculation only after its assumptions are checked. |
+| 3. What happens if you cannot pay? | Explain arrears and default | A missed instalment, late payment and contractual default may have different consequences. Explain charges, notices, recovery steps and credit reporting only where the actual terms and current rules support them. | Product-specific terms, applicable CBN rules, credit-reporting framework and carefully selected documented cases. Do not generalise one bank's terms to all banks. |
+| 4. What are you putting at risk? | Explain security and guarantees | Distinguish an unsecured loan, collateral over the borrower's asset, account set-off/deductions and a guarantee of another person's debt. | Security agreements, CBN National Collateral Registry / STMA 2017 for movable assets, product terms and documented court cases. Explain that enforcement depends on contract and law. |
+| 5. A real case: when the document meant more than the signer expected | Human evidence and consequence | Show, if verified from the judgment, how a guarantee document in the John Shidiak / Bank of West Africa dispute was treated by the court, and what the case does and does not establish. | Obtain and examine the judgment/report itself before scripting. Identify the court, date, material facts and actual holding precisely. Do not dramatise or imply the case represents routine bank practice. If primary judgment cannot be verified, omit or replace the case. |
+| 6. Before you accept: what should you check? | Practical payoff and close | Give viewers a short, usable checklist and encourage questions before accepting. | Return to the loan offer; highlight amount received, total repayment, fees, dates, default, collateral, guarantees, deductions/set-off, and copies of all incorporated documents. |
 
-- Begin with a recognisable borrower action, not a lecture about financial instruments.
-- Establish the question within the first 10–15 seconds.
-- Avoid an unsupported reveal such as “the bank secretly buys your signature” or “your loan is actually a security.”
-- Open one question that the episode will resolve: what right does the bank actually acquire?
-- Show a real, attributable excerpt from a public bank document or CBN circular after the question is established. Do not fabricate or stage a signature.
+The section order may change if research shows a clearer narrative. Do not force the real-case section if the judgment cannot be reliably verified or does not illuminate the viewer's decision.
 
-## 5. Narrative structure and pacing
+## 6. Research required before drafting the remaining narration
 
-| Section | Approx. time | Narrative job | Evidence / visual direction |
-|---|---:|---|---|
-| 1. The signature question | 0:00–0:35 | Hook; establish the apparent confusion and promise a clear distinction. | Realistic close-up of a person reviewing a digital loan offer; avoid visible personal data. Original title card with the central question. |
-| 2. What an ordinary loan creates | 0:35–1:35 | Explain offer/loan agreement, acceptance and repayment covenant. | CBN 26 Aug 2019 circular excerpt on repayment undertaking; product-specific excerpts from GTBank QuickCredit and Access STPL, clearly labelled by product and date. |
-| 3. A promise is not automatically a promissory note | 1:35–2:25 | Explain the distinction and the statutory form test without turning the episode into a legal lecture. | Bills of Exchange Act s85–86 source excerpt; simple side-by-side original graphic: “contractual repayment promise” vs “promissory note requirements.” State the accessible consolidation limitation if needed in on-screen source note or narration. |
-| 4. What collateral changes | 2:25–3:05 | Show that collateral adds rights over property; it does not replace or automatically become the repayment obligation. | CBN National Collateral Registry / STMA 2017; original diagram of loan claim plus separate security interest. |
-| 5. When a bank really does buy a note | 3:05–3:55 | Present commercial paper as a genuine, documented counterexample, not as the normal retail-loan structure. | CBN BA/CP Guidelines; show a clearly labelled Commercial Paper Note / issuance flow. Explain issuer, investor and proceeds. |
-| 6. When a receivable is sold later | 3:55–5:10 | Explain assignment/forward-flow/securitisation after the original loan exists. Use CERPAC as the documented structure and Shekel/SixPoint as a current market announcement, with limits. | CERPAC pricing supplement and DLM transaction report; Shekel official announcement. Original four-role graphic: borrower / originator-seller / purchaser-SPV / servicer-investors. |
-| 7. The answer and viewer takeaway | 5:10–6:10 | Resolve the opening question, state what is and is not established, and give a practical document-reading checklist. | Return to the original loan document. Highlight: parties, repayment obligation, interest/fees, security, separate note, assignment/transfer clause. |
-| 8. Close / CTA | 6:10–6:30 | Invite evidence-led discussion without encouraging legal conclusions about individual contracts. | Calm closing card; ask viewers to share publicly available, redacted official loan-document examples or suggest the next question. |
+### Loan cost and disclosure
+- Establish the current Nigerian rules applicable to pre-contract disclosures, Key Facts Statements, interest, fees, APR/total cost where required, changes to rates/charges, statements and complaint routes.
+- Use CBN Consumer Protection Regulations 2019 as the existing primary starting point; verify current legal/regulatory status and any applicable later instrument before describing it as current.
+- Recheck public GTBank QuickCredit, Access Bank product-specific documents and UBA public material. Label product, document date and limitations. Do not present a public product page as a complete signed contract.
+- Build a simple illustrative loan calculation only after stating assumptions and checking arithmetic. Do not imply the illustration is an actual bank offer.
 
-Timing can compress or expand after the first narration read. Do not sacrifice the legal distinctions just to hit the runtime.
+### Late payment, default and recovery
+- Distinguish missed instalment, arrears, default and acceleration where the contract does.
+- Research default interest/fees, notice requirements, set-off, account deductions, debt recovery agents, credit bureau reporting and complaint/redress routes.
+- State what the actual terms say; do not imply every lender has every right or that every remedy is automatic.
+- Check applicable law and current regulator guidance. Keep civil debt recovery distinct from criminal conduct; do not suggest inability to repay is automatically a crime.
 
-## 6. Open loops and re-hooks
+### Collateral, guarantees and account rights
+- Explain the difference between collateral over the borrower's asset, a personal guarantee for another borrower's debt, salary/income domiciliation, account set-off and direct debit/repayment mandate.
+- Check the exact legal and contractual basis for each. Do not use “collateral” as a catch-all for every repayment arrangement.
+- Explain that movable collateral may remain with the borrower in some arrangements; enforcement depends on the agreement, registration/perfection and law.
+- Distinguish a guarantor's potential liability from the borrower's own debt.
 
-Use no more than three purposeful open loops; each must be paid off.
+### Real case study
+- Verify the John Shidiak / Bank of West Africa case from the judgment or a reliable law report.
+- Confirm exact party names, court, date, facts, language/understanding issue, document terms, legal reasoning and outcome.
+- Explain only what the court actually decided. Do not rely on an anecdotal retelling alone.
+- If the case report cannot be accessed or verified sufficiently, do not include it as a factual centrepiece.
 
-- **Opening loop:** “What exactly does the borrower sign?” Pay off in sections 2–3.
-- **Middle loop:** “If banks can buy promissory notes, does that mean every loan works that way?” Pay off in section 5 by contrasting CP issuance with ordinary personal lending.
-- **Late loop:** “If the original lender still collects repayments, who owns the receivable?” Pay off in section 6 by explaining servicing versus ownership and the limits of the public transaction documents.
+## 7. Evidence and fairness rules
 
-Re-hook examples for the draft writer:
-- “But a repayment promise and a promissory note are not automatically the same thing.”
-- “There is one important case where a bank can genuinely invest in a promissory-note instrument.”
-- “And a loan can be sold later—even while the original lender is still collecting the payments.”
+- Nigeria first. Label the institution, product, document date and jurisdiction.
+- Prefer statutes, regulator documents, court judgments and authentic lender documents.
+- Distinguish a regulator's rule from a bank's contractual term and from a court's decision.
+- A public product page or KFS does not prove the full executed contract or every term applicable to every borrower.
+- Do not infer misconduct or regulatory breach merely because a public document is incomplete or unavailable.
+- Do not say all loans are secured, all banks use the same terms, or a lender can automatically seize property after one missed payment.
+- Do not imply a guarantor's liability without examining the guarantee wording and applicable law.
+- Do not suggest a missed payment automatically makes a borrower a criminal.
+- Do not ask viewers to publish confidential contracts, account details or personal information.
+- Keep the episode educational; encourage viewers to request clarification and retain copies before accepting.
 
-These are structural cues, not mandatory final wording. Avoid repetitive “but here's the twist” phrasing.
+## 8. Storytelling and explanation requirements
 
-## 7. Evidence placement and source discipline
+Apply the Lifeconomist project-wide storytelling standard and the Video Production Mastery framework:
+- Give each section a recognisable situation or question where useful.
+- Explain what is happening, who has which obligation or right, and why it matters.
+- Connect each new subject to what the viewer has just learned.
+- Use short, speakable sentences and ordinary language.
+- Define technical terms at first use; avoid introducing a term if the viewer does not need it.
+- Use realistic examples, clearly labelled as hypothetical unless supported by a documented case.
+- Follow every arrow/flow diagram with a plain-language explanation of the mechanism.
+- Do not pad the episode. Clarity and evidence matter more than a predetermined runtime.
+- Apply hooks, open loops, re-hooks, visual cues and editing techniques only when they genuinely help comprehension and retention.
 
-### Core sources to place on screen or in the description
+## 9. Visual and production direction
 
-1. **CBN circular, 26 August 2019:** repayment undertaking in offer letters/loan agreements. It does not establish a universal separate negotiable note.
-2. **CBN Consumer Protection Regulations 2019:** consumer-credit disclosure and contract-document expectations. Do not infer a bank breach merely because a public KFS or specimen was not located.
-3. **GTBank QuickCredit public terms:** useful product example; not a complete signed contract pack and does not answer whether a separate note is used.
-4. **Access Bank STPL terms/KFS:** useful but product-specific; do not present as the bank's standard Personal Loan contract. Access Partnerships request remains pending.
-5. **UBA personal-loan page/application form:** supports the public application/offer-letter process only; full current contract pack remains unavailable.
-6. **Bills of Exchange Act, ss85–86:** statutory promissory-note form and delivery concepts, with the known limitation that the accessible PLAC compilation is not a definitive current consolidated edition.
-7. **CBN BA/CP Guidelines:** evidence that a separately issued corporate Commercial Paper Note exists and banks may invest in CP; this is a different transaction.
-8. **STMA 2017 and CBN National Collateral Registry:** movable-collateral framework; do not apply it to land mortgages as though the regimes are identical.
-9. **CERPAC SEC pricing supplement and DLM transaction report:** a Nigerian receivables-backed SPV example with seller/servicer roles. The executed RSPA and servicing agreement were not reviewed.
-10. **Shekel Mobility announcement, 7 December 2026:** separates SixPoint's forward-flow receivables purchase facility from a separate credit-facility package. The purchase agreement is not public.
-11. **IFRS 9 Chapter 3:** legal transfer and accounting derecognition are not interchangeable.
+Maintain the established Lifeconomist visual identity: warm off-white, navy, teal and muted gold; clean editorial typography; restrained documentary pacing.
 
-### On-screen citation practice
+Potential visuals:
+- Fictional, unbranded loan offer with illustrative figures.
+- A clear breakdown of amount received, interest, fees and total repayment.
+- A calendar showing instalments and a clearly labelled missed-payment scenario.
+- Separate visuals for collateral, guarantor and account set-off—never collapse them into one concept.
+- Authentic, attributable extracts from regulator and bank documents, held long enough to read.
+- A court judgment excerpt only if the case is verified and the displayed passage supports the narration.
+- A final checklist viewers can pause and read.
 
-- Identify issuer, document title and date in readable text.
-- Show only the passage relevant to the claim; do not flash a document too quickly to read.
-- Distinguish a statute, regulator circular, bank product page, transaction document, adviser report and company announcement.
-- Add source links in the video description.
-- Never use a source logo or document image in a way that implies endorsement.
-- Where a claim rests on a public announcement rather than an executed agreement, say so.
+B-roll illustrates context; it is not proof. Do not fabricate bank branding, real customer data, signatures or legal documents. No interviews at this stage, consistent with the user's existing production decision.
 
-## 8. Visual language and editing plan
+## 10. Closing checklist
 
-Maintain the established Lifeconomist visual identity: warm off-white backgrounds, navy, teal and muted gold; clean editorial typography; simple original diagrams; calm documentary pacing.
+The viewer should be encouraged to check:
 
-Use real source materials and restrained contextual footage:
-- A borrower reviewing terms on a phone or paper, with no fabricated bank branding or legible personal information.
-- Authentic, attributable bank/regulator documents with key lines highlighted.
-- Original explanatory graphics for the four transaction types.
-- A simple balance-sheet/contract graphic only where it clarifies the loan receivable and deposit liability.
-- Real CERPAC transaction document excerpts for the SPV example; do not use generic footage as proof of the transaction.
+- How much will actually enter my account?
+- What is the total amount I must repay?
+- How are interest and fees calculated, and can they change?
+- When are payments due, and what happens if one is late?
+- What does the agreement define as default?
+- Can the lender deduct or set off money in my account, and on what terms?
+- Am I offering an asset as security?
+- Am I guaranteeing somebody else's borrowing?
+- Are there separate documents or terms incorporated into the agreement?
+- Have I received copies and had unclear terms explained before accepting?
 
-Editing requirements for the eventual script/storyboard:
-- Each new legal term gets a plain-language explanation at first use.
-- Use visual cues to clarify who owes whom and who owns/collects a receivable.
-- Use jump cuts only to remove dead space or maintain conversational pace; do not create a misleading sense of urgency.
-- B-roll must illustrate context, not stand in for documentary evidence.
-- Captions should preserve legal qualifiers such as “may,” “in this example,” and “not established.”
-- Use transitions sparingly; use keyframing/masking only to guide attention to real document passages.
-- Sound design and music should remain subtle beneath the user's narration; no dramatic “exposé” treatment.
-- Keep source text on screen long enough to read and provide a source card or description reference.
+Do not tell viewers that this checklist guarantees a safe loan or replaces independent legal advice where needed.
 
-## 9. Required explanations and safeguards
+## 11. Material retained for possible future investigations
 
-The script draft must explain in plain language:
+The following work is preserved in the research log and supporting research files, but is removed from the main Episode 02 narrative:
+- Bills of Exchange Act and promissory-note classification.
+- Corporate commercial paper and banks' investment in those instruments.
+- CERPAC receivables securitisation and Shekel/SixPoint forward-flow receivables purchase.
+- IFRS 9 derecognition, servicing, legal assignment and risk-transfer analysis.
 
-- A loan agreement/accepted facility terms create contractual obligations and a repayment claim.
-- A repayment covenant is not automatically a negotiable promissory note.
-- A promissory note must be tested against the relevant statutory requirements; a heading alone is not conclusive.
-- Collateral creates a separate security right over property.
-- Commercial paper is a distinct corporate debt instrument that an investor may purchase.
-- A receivable can be transferred after origination; the original lender may remain servicer.
-- Servicing, ownership, recourse/default-risk allocation and IFRS derecognition are separate questions.
-- The public evidence reviewed does not establish a universal rule for all Nigerian personal-loan borrowers.
+These subjects may support a separate future documentary if a clear audience question justifies it. They must not be reinserted merely because research has already been completed.
 
-Do not:
-- allege fraud, deception or regulatory breach;
-- imply every borrower signs a negotiable note;
-- imply no borrower ever signs a separate note;
-- describe CERPAC card-related receivables as consumer bank loans;
-- imply all lenders named in the Shekel financing announcement purchased receivables;
-- equate a bank's loan-asset entry with purchasing a note;
-- confuse assignment rights in standard terms with proof of an actual assignment;
-- use a UK rule as if it governs Nigerian contracts;
-- imply the research team has reviewed an executed agreement that was not publicly available.
+## 12. Script approval gates and next action
 
-## 10. Counterargument and fairness test
+Before drafting Sections 3–5, complete the targeted research above. Then draft and review each section individually with the user. The full narration must pass:
+- factual and legal accuracy;
+- fairness and jurisdiction checks;
+- plain-language and spoken-readability review;
+- conversational continuity and viewer-orientation review;
+- visual feasibility and source provenance;
+- actual read-through and runtime check.
 
-Include a short, fair acknowledgement that banks can invest in corporate commercial paper and that some specialised financing arrangements use promissory notes. Then explain why those examples do not prove that an ordinary personal loan is generally created by the originating bank purchasing a negotiable note from the borrower.
-
-The episode must not set up a straw man. Avoid suggesting that all note-purchase structures are unusual or improper. The point is classification and evidence, not accusation.
-
-## 11. Closing payoff and practical viewer checklist
-
-Resolve the hook with a concise conclusion:
-
-- Start with the actual loan contract and accepted terms.
-- Identify the borrower's repayment obligation and the lender's rights.
-- Check whether a separate promissory note is actually present and whether it meets the legal requirements.
-- Check whether collateral is covered by a separate security document.
-- Distinguish any later assignment or sale from the original loan.
-- Do not infer ownership, default risk or accounting derecognition from who sends repayment reminders.
-
-Possible CTA: invite viewers to suggest the next financial-system question or share publicly available official documents with personal information removed. Do not ask viewers to upload confidential contracts or personal banking records.
-
-## 12. Script-draft acceptance checklist
-
-The first narration draft is ready for review only if:
-
-- [ ] The opening question is clear within 15 seconds.
-- [ ] The draft has a logical beginning, middle and end.
-- [ ] Each open loop has a clear payoff.
-- [ ] The four transaction types are not conflated.
-- [ ] Every legal/accounting term is explained in ordinary language.
-- [ ] Every factual claim is linked to a source in the research log.
-- [ ] Product-specific statements are labelled by institution/product/date.
-- [ ] The draft states what public evidence does not establish.
-- [ ] The CERPAC and Shekel examples are described within their documentary limits.
-- [ ] No unsupported universal, accusatory or sensational claim remains.
-- [ ] Visual cues are practical and correspond to the narration.
-- [ ] The spoken narration sounds natural when read aloud and avoids unnecessary repetition.
-- [ ] The final runtime is checked by an actual read-through, not estimated from word count alone.
-
-## 13. Next action
-
-Draft the first narration against this architecture, using the evidence-readiness review and research log as the factual source of truth. Keep uncertain details as explicit qualifications or omit them. Do not begin visual asset commissioning or final production until the narration passes the script-draft acceptance checklist and the user approves it.
-
-
-## 10. Conversational transitions and viewer orientation — added 30 December 2026
-
-The narration must not feel like a sequence of disconnected teaching sections. Each new concept needs a short spoken bridge that answers, in ordinary language: **Why are we discussing this now? How does it connect to what the viewer has just learned? What question will the next example help answer?**
-
-In particular, the move from ordinary personal loans/collateral to promissory notes must be explicitly signposted. Before the commercial-paper example, the narrator should recap that a loan agreement can create the repayment obligation and collateral creates a separate right over an asset, then explain that promissory notes are relevant because some debts are separately issued as written promises to investors and banks may invest in them. Only then should the company commercial-paper example begin.
-
-Use a conversational narrator who guides the viewer through an investigation, not a lecturer who announces isolated topics. Do not assume viewers already know why a legal or financial term matters. Keep transitions short, purposeful and connected to the central question. This applies to later sections as well, especially the move from note investment to the later transfer of existing loan receivables.
+No visual asset commissioning or final production until the complete narration is approved.
