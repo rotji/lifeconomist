@@ -1,9 +1,9 @@
 # Episode 02 — First Narration Draft (v0.1)
 
 **Working title:** When You Take a Bank Loan, What Exactly Are You Signing?  
-**Draft status:** Opening selected; Section 2 simplified and approved; Section 3 drafted for review; remaining narration not yet drafted.  
+**Draft status:** Opening selected; Sections 2 and 3 approved; Section 4 drafted for review; remaining narration not yet drafted.  
 **Date:** 29 December 2026  
-**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–3 currently target approximately 0:00–2:25.  
+**Target runtime:** 5:30–6:30 for the complete episode; Sections 1–4 currently target approximately 0:00–3:05.  
 **Source of truth:** [Episode 02 Script Architecture](episode-02-script-architecture.md), [Evidence Readiness Review](episode-02-evidence-readiness-review.md), and [Research and Evidence Log](episode-02-research-and-evidence-log.md).
 
 ## Section 1 — The moment before you accept (0:00–0:40)
@@ -160,6 +160,59 @@ Review this section for:
 2. Are the legal requirements explained without turning the narration into a law lecture?
 3. Does the viewer understand that a document's heading alone does not decide what it legally is?
 4. Is the distinction framed carefully, without claiming separate notes are never used?
+
+
+## Section 4 — When a loan is backed by something you own (2:25–3:05)
+
+### Narration — first plain-language draft
+
+Some loans come with another requirement: you may have to offer something you own as security.
+
+That could be a car, equipment, or another asset. This is called collateral.
+
+The loan agreement says you must repay the money. The security agreement gives the lender a separate right over the asset you offered.
+
+If you fail to repay, the lender may be able to take steps to enforce that right, but it must follow the agreement and the law.
+
+So collateral is not the same as the loan itself. It is an additional form of security for the money you owe.
+
+### Visual and editing direction
+
+1. Start with a simple, clearly labelled illustration of a borrower, a loan agreement and an asset offered as security. Use a car or business equipment; do not show a bank taking possession of it.
+2. Put two separate labels on screen:
+   - **Loan agreement:** your promise to repay.
+   - **Security agreement:** the asset offered to support repayment.
+3. Show the asset remaining with the borrower in the ordinary course where the relevant movable-collateral arrangement allows this. Do not imply that giving collateral always means handing the asset to the lender.
+4. Briefly show the CBN National Collateral Registry page and identify the Secured Transactions in Movable Assets Act 2017 as the statutory framework for movable assets. Keep the legal source note readable.
+5. Use a restrained visual sequence: **Borrower offers an asset → Security interest is created → If there is a default, the lender may enforce its rights under the agreement and law**.
+6. Follow the sequence with a plain-language explanation: the borrower may continue using the asset, but it has been offered as security; if the borrower does not repay, the lender may have legal steps available to recover what is owed.
+7. End by returning to the central distinction: **the debt is one thing; the asset securing it is another**.
+
+### Timing and spoken-readability check
+
+- Approximate narration length: 99 words.
+- Estimated spoken duration: about 38–45 seconds at a measured pace.
+- Keep the examples familiar. Avoid introducing “security interest,” “perfection” or “enforcement” in the narration unless necessary; these can remain in the source notes or appear with a simple explanation.
+- Read the final sentence with a short pause between “the debt” and “the asset.”
+
+### Evidence and accuracy notes
+
+- **Primary statutory framework:** [Secured Transactions in Movable Assets Act 2017](https://placng.org/i/wp-content/uploads/2019/12/Secured-Transactions-in-Movable-Assets-Act-2017.pdf).
+- **Registry source:** [Central Bank of Nigeria — National Collateral Registry](https://www.cbn.gov.ng/DFD/ncr.html) and [National Collateral Registry FAQ](https://ncr.gov.ng/home/faq).
+- The CBN identifies the 2017 Act as the statutory basis for the National Collateral Registry. The Registry FAQ explains that movable assets can be used as collateral and may remain in the borrower's possession; registration of a financing statement is relevant to perfecting the security interest.
+- This section is about movable assets such as vehicles, equipment and certain other goods. Land and buildings involve separate land and property-law processes; do not imply that the movable-asset registry covers mortgages over land.
+- A lender's rights depend on the actual security agreement, registration/perfection requirements, the type of asset and applicable law. Do not say the lender can automatically seize or sell an asset immediately after a missed payment.
+- Not every loan is secured. Some loans are unsecured; others may rely on guarantees, salary assignments, account set-off or other arrangements. Do not imply collateral is required for all personal loans.
+- Keep the loan repayment obligation separate from the security right. Collateral supports the debt; it is not automatically a promissory note and does not itself prove that the lender purchased a debt instrument.
+
+### Review gate
+
+Review this section for:
+1. Is collateral explained in everyday language?
+2. Is the difference between owing money and offering an asset as security clear?
+3. Does the narration avoid suggesting that every loan requires collateral or that the bank can simply take the asset?
+4. Is the visual explanation simple enough to follow on first viewing?
+
 
 
 **Next drafting section, when authorised to continue:** “A repayment promise is not automatically a promissory note” — explain the legal characteristics of a negotiable promissory note and why the document's actual wording, signature, payee, payment terms and delivery matter.
