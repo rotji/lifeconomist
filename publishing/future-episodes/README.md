@@ -8,7 +8,7 @@
 
 | Episode | Working title | Status | Central question |
 |---|---|---|---|
-| 02 | [What Does a Borrower Actually Sign?](episode-02-what-does-a-borrower-sign.md) · [Nigeria-first research log](episode-02-research-and-evidence-log.md) · [Script architecture](episode-02-script-architecture.md) · [First narration draft](episode-02-script-draft-v0.1.md) | Opening selected; Sections 2–7 accepted; Section 8 closing drafted for review | What legal obligation does a Nigerian borrower create, what does the lender acquire, and does the transaction involve a purchased promissory note/security? |
+| 02 | [Before You Sign That Bank Loan, What Are You Agreeing To?](episode-02-script-architecture.md) · [Nigeria-first research log](episode-02-research-and-evidence-log.md) · [Revised narration draft v0.2](episode-02-script-draft-v0.1.md) | Editorial direction revised; Section 1 retained and Section 2 vivid working revision for review; remaining sections require targeted research | What obligations are you accepting, what rights does the lender receive, and what could happen if you cannot repay? |
 | 03 | [If Banks Create Deposits, Why Do They Need Reserves?](episode-03-bank-deposits-reserves-and-settlement.md) | Research brief | How do deposits, central-bank reserves, and interbank payment settlement relate? |
 
 ## Relationship to the active production
@@ -17,7 +17,7 @@ Episode 01, **When a Bank Makes a Loan, Where Does the Money Come From?**, remai
 
 Episodes 02 and 03 are separate follow-up investigations:
 
-- Episode 02 examines the legal documents, contractual obligations, and accounting treatment involved in lending. It must not assume that every loan creates or involves a negotiable promissory note.
+- Episode 02 is now borrower-centred: it examines loan cost, repayment obligations, default consequences, collateral, guarantees and account rights. Promissory-note, commercial-paper and receivables-transfer research is preserved but removed from the main episode unless a specific borrower-facing reason makes it necessary.
 - Episode 03 examines what happens after deposit creation when payments move between customers and banks, including the role of central-bank reserves and settlement.
 
 Do not expand Episode 01 to absorb these investigations. Cross-reference them only where a short qualification is necessary to keep Episode 01 accurate.
@@ -38,4 +38,4 @@ All future episode scripts must follow the project-wide [Video Storytelling and 
 
 ## Active priority
 
-Episode 01 production is complete and published to YouTube, LinkedIn and TikTok (links and verification qualifiers are in its production record). Episode 02 has moved into a bounded first narration draft, guided by its [script architecture](episode-02-script-architecture.md). The [first narration draft](episode-02-script-draft-v0.1.md) now contains the selected opening, approved plain-language Sections 2–4, and accepted Sections 5–7: a conversational bridge into company-issued commercial paper, an example of banks investing in that instrument, and a distinction between issuing a new instrument and transferring rights to repayments from an existing loan. Section 8 is a practical closing checklist and awaits user review. The script continues to distinguish corporate financing examples from ordinary personal loans. The research does not support universal claims about all Nigerian personal-loan documents. Production remains gated on full script review and user approval. Episode 03 remains a parked research brief.
+Episode 01 production is complete and published to YouTube, LinkedIn and TikTok (links and verification qualifiers are in its production record). After the user identified that promissory notes and commercial paper were making the story unnecessarily complex, Episode 02's editorial direction was revised on 30 December 2026. The new focus is what a borrower should understand before accepting a loan: total cost, repayment, default, collateral, guarantees and account rights. The revised architecture replaces the earlier structure. The v0.2 narration draft retains the selected opening and adds a vivid ₦500,000 hypothetical to Section 2; later sections remain research placeholders. Earlier promissory-note, commercial-paper, receivables-transfer and IFRS research is preserved in the research log and supporting files, not discarded. Targeted research must precede further narration. Production remains gated on full script review and user approval. Episode 03 remains a parked research brief.
