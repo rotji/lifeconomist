@@ -135,3 +135,60 @@ Do not suggest the checklist guarantees a safe loan or replaces legal advice whe
 - Explain mechanisms in plain prose after any arrows or diagrams.
 - Product-specific terms must identify the lender, product and document date.
 - No visual asset commissioning or production until the full narration passes factual, fairness, continuity, spoken-readability and user-approval gates.
+
+
+## Section 3 — What will this loan really cost?
+
+**Status:** First working narration for user review. It uses a dated public KFS as an illustration of what to examine, not as a current offer or a typical market price.
+
+### Narration — working version
+
+Now, knowing that you must repay the loan is only part of the picture.
+
+You also need to know how much that loan will actually cost you.
+
+A bank may advertise an interest rate. But the interest rate is not always the full cost.
+
+There may also be a management fee, insurance or other charges. And the amount that enters your account may not be the same as the amount you eventually pay back.
+
+That is why the Central Bank of Nigeria's Consumer Protection Regulations require important cost information to be disclosed before a consumer takes a loan.
+
+The information includes the interest rate, fees, how they are calculated, the repayment schedule and the total cost of the credit. It also includes the Annual Percentage Rate, or APR.
+
+In simple terms, APR helps show the yearly cost of borrowing after interest and relevant fees are taken into account. It can help you compare similar loans. But you should still look at the actual naira amounts you will receive and repay.
+
+For example, Access Bank published a Key Facts Statement for its Small Ticket Personal Loan in March 2024. It was a sample, not an offer or a contract.
+
+The sample was based on a ₦100,000 loan over twelve months. It listed interest, a management fee and credit-life insurance. It also showed the total cost of credit and an APR of 86 per cent.
+
+The important lesson is not that this is what every bank charges today. It is that you should not stop at the interest rate.
+
+Look at the amount that will enter your account. Add the fees. Check every repayment date and amount. Then compare the total with the figure shown in the Key Facts Statement.
+
+If the figures do not agree, ask the bank to explain the difference in writing before you accept.
+
+Because the real question is not simply, “What is the interest rate?”
+
+It is: **“How much will I receive, and how much will I have to pay back altogether?”**
+
+### Evidence and visual notes
+
+- CBN Consumer Protection Regulations 2019, sections 4.3.1–4.3.6, 4.4.3–4.4.7, 4.5.1 and Annexure A: https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
+- Access Bank STPL KFS, disclosure date March 2024, explicitly not an offer or contract: https://www.accessbankplc.com/access/media/documents/Small-Ticket-Personal-Loan_Key-Facts-Statement-May-2024.pdf
+- The Access KFS sample states ₦100,000, twelve months, 7% monthly reducing-balance interest, ₦45,500 total interest, ₦2,000 fees, ₦47,500 total cost of credit and 86% APR.
+- The printed instalments sum to ₦145,500, and the KFS separately lists ₦2,000 upfront. The headline total repayment also says ₦145,500. This presentation does not reconcile clearly. Do not narrate the specific repayment total as settled fact. The script uses the example only to demonstrate the categories of information and tells viewers to check the arithmetic.
+- The 2024 revised CBN Consumer Protection Regulations document located during research is an exposure draft, not a final regulation. Recheck for any later final instrument before locking the script.
+- Do not present the Access 2024 KFS as current pricing. The bank's current public page contains changed or different product information; the actual borrower's current KFS and offer must govern any specific quotation.
+
+### Visual direction
+
+1. Show a simple illustrative offer with separate rows for amount received, interest, management fee, insurance and total repayment. Do not use Access Bank branding except when displaying the actual KFS excerpt.
+2. Show the KFS cover/title and the clearly readable “Disclosure Date: March 2024” and “This is not an offer of credit or contract” wording.
+3. Highlight the sample's cost categories and APR, not a dramatic large percentage alone.
+4. Use a clean calculator/checking visual to show why the viewer should add all scheduled payments and upfront charges.
+5. Avoid displaying the KFS arithmetic mismatch as an accusation. If the exact mismatch is included on screen, show both figures and explain that the document's presentation needs clarification.
+6. Transition naturally to the next question: once the borrower knows the amount and cost, what happens if a payment is missed?
+
+### Review gate
+
+This is a working narration, not approved. The user should review whether the explanation of APR, the dated Access example and the practical lesson are clear before we draft the next section.
