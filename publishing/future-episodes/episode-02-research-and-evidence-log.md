@@ -1935,3 +1935,12 @@ The CBN 26 August 2019 circular remains the primary source, but its point is par
 The user confirmed that the simplified version of Section 2, **“What an ordinary loan creates,”** is now clear enough. The section is accepted as the current working narration. It explains the offer, acceptance, taking the loan and the promise to repay in everyday language, while keeping technical accounting terminology in the supporting notes rather than the spoken script.
 
 The draft and future-episodes index now record this approval. This is approval of Section 2's current wording, not final approval of the complete episode. The next planned section is the distinction between an ordinary repayment promise and a separate promissory note; it has not yet been drafted.
+
+
+## 30 December 2026 — Section 3 narration drafted
+
+Added a first plain-language draft of Section 3, **“A promise to repay is not always a promissory note,”** to [Episode 02 First Narration Draft v0.1](episode-02-script-draft-v0.1.md). It explains that a promissory note is a particular written promise to pay money and that the document must be tested against statutory requirements, including signature, amount, payment time, identification of the person entitled to payment and delivery. The narration avoids the term “negotiable instrument” and keeps the legal checklist in accessible language.
+
+The section uses sections 85–86 of the Bills of Exchange Act as its statutory starting point, with the existing PLAC LFN 2004 consolidation limitation expressly retained. It distinguishes the Chapter Five tax definition in Nigeria Tax Act 2025 and the capital-market treatment in Investments and Securities Act 2025, so neither is mistakenly used as a universal substitute. The section does not claim separate notes are never used; it explains why the loan covenant alone does not establish that a separate note exists.
+
+Added illustrative visual direction, source attribution, spoken-duration estimate and an approval gate. Updated the future-episodes index. Section 3 awaits user review; no later narration sections have been drafted.
