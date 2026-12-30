@@ -1912,3 +1912,12 @@ After comparing two alternative hooks, the user selected **Opening scene 2 — �
 Updated [Episode 02 First Narration Draft v0.1](episode-02-script-draft-v0.1.md) with the selected narration, visual/editing direction, timing estimate and accuracy safeguards. Updated the future-episodes index to reflect the selection. The first opening concept is superseded, not retained as the active version.
 
 **Editorial safeguards:** the phone interface and loan terms must be fictional and clearly illustrative; do not imitate a named bank or imply all Nigerian lenders use digital acceptance. The next section remains “What an ordinary loan creates” and must explain the ordinary contractual repayment obligation before discussing negotiable instruments. The rest of the narration has not yet been drafted. No production assets have been commissioned.
+
+
+## 30 December 2026 — Section 2 narration drafted
+
+Added Section 2, **“What an ordinary loan creates,”** to [Episode 02 First Narration Draft v0.1](episode-02-script-draft-v0.1.md). The section explains the facility terms, acceptance and drawdown, the borrower's contractual repayment obligation, and the lender's corresponding loan receivable. It uses the CBN circular of 26 August 2019 as primary evidence for the limited point that banks were directed to include a repayment undertaking in offer letters/loan agreements, linked to signing and drawing on the facility.
+
+The script expressly avoids treating the loan receivable as a separate negotiable promissory note, collateral, or evidence of a later sale/assignment. It also keeps the deposit-liability accounting entry distinct from the legal repayment obligation. Added visual direction, a provisional spoken-duration estimate, source attribution and an approval gate. Updated the future-episodes index.
+
+**Next:** review Section 2 before drafting Section 3 on the legal distinction between a contractual repayment promise and a negotiable promissory note. No production assets have been commissioned.
