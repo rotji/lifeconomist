@@ -2022,3 +2022,68 @@ Created a revised architecture and a v0.2 narration draft. Section 1 retains the
 The John Shidiak / Bank of West Africa matter is only a potential case study at this stage. Before inclusion, the judgment or a reliable law report must be obtained and checked for exact facts, court, date, wording and holding. If it cannot be verified, omit it.
 
 **Next:** research loan cost/disclosure and default consequences, then review the evidence before drafting the next narration section. No visual asset commissioning, interviews or new bank outreach are authorised by this editorial change.
+
+
+## 30 December 2026 — Borrower cost and pre-contract disclosure research
+
+### Regulatory baseline located
+
+Reviewed the CBN Consumer Protection Regulations issued 20 December 2019 (Circular CPD/DIR/GEN/CIR/01/002). The official CBN copy remains publicly accessible. The CBN's 2024 revised Consumer Protection Regulations document is expressly an exposure draft; it must not be described as a final replacement. A current search of the CBN website also refers to the 2019 Regulations in its later consumer-protection/advertising compliance material. For this episode, use the 2019 Regulations as the located operative published baseline, while rechecking for any later final instrument before script lock.
+
+Relevant provisions in the 2019 Regulations:
+- Sections 4.3.1–4.3.4 require disclosure of product terms, features, risks, benefits, fees and charges before contracting, including a Key Facts Statement (KFS) for consumer loans.
+- Section 4.3.5 gives a minimum two-day draft-contract review period unless waived in writing; section 4.3.6 provides a three-working-day cooling-off period after signing, subject to written waiver.
+- Section 4.4.3 requires credit-contract information including tenor, the nature/amount/calculation/timing of interest and charges, applicable APR, possible rate variations and complaint escalation information.
+- Sections 4.4.6–4.4.7 address prior notice and implementation of interest-rate variations.
+- Section 4.5.1 lists credit-facility disclosures including amount, collateral, insurance, lending fees, variable-rate information, repayment schedule, early-liquidation terms, total cost of credit and late-payment/default pricing.
+- Section 4.6 requires deposit money banks to notify consumers within three days from the first day of default that a default charge would apply after seven days from when the obligation became due; default charges are to be shown separately from interest in statements.
+- Annexure A's KFS template expressly distinguishes loan amount, total amount repayable, APR, amount received, interest, fees/charges, total cost of credit, instalment schedule and contingent late-payment charges.
+
+Primary source: https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
+
+### What APR adds
+
+The Regulations define APR as the annualised borrowing cost including interest and annualised fees/charges. The point for the viewer is that a headline interest rate alone may not show the full cost. Fees, insurance and the length/timing of the loan matter. APR is a comparison aid; viewers should still inspect the naira amounts, repayment dates and all charges in their own offer.
+
+### Access Bank Small Ticket Personal Loan KFS — dated sample, not current offer
+
+Reviewed Access Bank's publicly hosted STPL Key Facts Statement. It expressly says it is not an offer or contract and gives a disclosure date of March 2024. The sample describes a ₦100,000 digital facility over 360 days, 7% monthly interest on reducing balance, 1% management fee, 1% credit-life insurance, total interest ₦45,500, total fees ₦2,000, total cost of credit ₦47,500 and APR 86%. It reports total repayment of ₦145,500.
+
+The document is useful because it shows the viewer what to look for: amount received, interest, fees, total cost, APR, instalment schedule and separate contingent late-payment charges. It is not a current quotation and must be labelled with its March 2024 disclosure date and product name.
+
+**Important arithmetic/document consistency issue:** the twelve monthly instalments printed in the KFS add to ₦145,500. The KFS also lists ₦2,000 upfront. If that upfront amount is additional to the listed instalments, the cash paid would total ₦147,500, not the headline ₦145,500. The document's total cost of credit of ₦47,500 is consistent with ₦100,000 received and ₦147,500 total outflow, but the headline “total amount you pay back ₦145,500” and schedule/upfront presentation do not reconcile clearly. Do not silently correct the bank's document or allege misconduct. Treat this as a document-reading question requiring clarification from the lender; do not make the discrepancy a central on-camera allegation without further verification.
+
+Sources:
+- KFS PDF: https://www.accessbankplc.com/access/media/documents/Small-Ticket-Personal-Loan_Key-Facts-Statement-May-2024.pdf
+- Lines/sections reviewed: KFS disclosure date and headline summary; loan amount and total-cost table; instalment schedule; fees table; late payment, early liquidation, cooling-off and variation notes.
+
+### Current public product page and rate-guide caution
+
+Access Bank's currently indexed Small Ticket Personal Loan page describes a 12-month product and lists current-looking product terms/charges, but its figures differ from the older March 2024 KFS. The bank's rates guide also contains pricing entries that are not straightforwardly identical to the STPL web FAQ. This may reflect product changes, variants or page updates. Do not combine figures from the 2024 KFS, current FAQ and rates guide as if they describe one dated offer. Any use of the current page must be rechecked against the specific borrower's current KFS and offer.
+
+Current product page: https://www.accessbankplc.com/personal/borrowing/small-ticket-personal-loans  
+Rates guide: https://www.accessbankplc.com/Rates-Guide/
+
+### UBA public information
+
+UBA's current Personal Loan page advertises a one-off 1% management fee and up to 60 months but does not publish a numeric interest rate on that page. A separate UBA No Wahala Loan page publishes rates/fees by product, but it is a different product page and should not be mixed into the Personal Loan example. Use the specific offer/KFS for any UBA calculation.
+
+Sources:
+- https://www.ubagroup.com/nigeria/personal-banking/loans-payments/personal-loan/
+- https://www.ubagroup.com/nigeria/personal-banking/loans-payments/no-wahala-loan/
+
+### Research conclusion and script direction
+
+The strongest simple explanation is:
+1. The advertised or headline interest rate is only one part of the cost.
+2. Add the fees and third-party charges that apply.
+3. Check the amount actually credited to the borrower's account.
+4. Read the repayment schedule and add the instalments.
+5. Compare the resulting cash flows with the KFS headline total and APR.
+6. Ask the lender to resolve any mismatch in writing before accepting.
+
+Use the Access KFS only as a dated illustration of the information a KFS is designed to show, not as a current Access offer or a representative price for all Nigerian loans. A separate simple hypothetical calculation may be created for teaching only if every assumption is stated and the arithmetic is checked.
+
+### Evidence readiness
+
+**Status: AMBER.** Regulatory disclosure requirements and a dated real KFS example are located. However, the Access KFS contains a presentation/arithmetic mismatch that requires careful qualification. A current, complete offer/KFS pair for a single product has not been obtained. Do not claim a present-day market-wide rate or use the 2024 KFS figures as current prices.
