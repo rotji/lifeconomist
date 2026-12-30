@@ -76,6 +76,56 @@ Do not copy this wording mechanically. Adapt the bridge to the actual topic and 
 - Never simplify by removing a qualification that changes the truth of the claim.
 - Read narration aloud. Revise wording that sounds unnatural, dense, repetitive, or difficult to follow at normal speaking pace.
 
+
+## 6A. Vivid classroom explanation: understanding before progression
+
+**Standing rule:** Lifeconomist must explain patiently and vividly, like a clear classroom lesson. The purpose is to make sure viewers can follow the idea, picture what is happening, and understand why it matters before the narration moves on.
+
+Do not rush from one section, term, fact, example or diagram to the next merely because the outline says it is time. A section is not complete just because its narration has been written. It is complete when the explanation is clear, accurate, connected to the wider story and understandable at normal listening pace.
+
+For every important concept, use this teaching sequence where appropriate:
+
+1. **Start with something recognisable:** a real-life situation, familiar decision, practical question or simple example.
+2. **Name the idea:** introduce the concept or term when the viewer has a reason to care about it.
+3. **Explain what happens:** describe the process step by step, including who does what, what changes, and what does not change.
+4. **Make the mechanism visible:** use a concrete example, comparison, calculation, document excerpt or visual where it genuinely helps.
+5. **Explain the consequence:** show why the mechanism matters to the person, institution, business or wider system.
+6. **Check likely confusion:** distinguish concepts viewers may mistake for one another; address the obvious question a thoughtful viewer is likely to ask.
+7. **Connect forward:** explain what this understanding has established and why the next question naturally follows.
+
+These are teaching aids, not a rigid template. A simple point may need only a few sentences; a difficult or consequential concept may need fuller explanation and more than one example.
+
+### Examples must do explanatory work
+
+- Prefer specific, believable examples over abstract statements alone.
+- Identify hypothetical examples as hypothetical and real cases as real, with sources.
+- Carry an example through enough steps for viewers to see what happens; do not introduce a number or character and abandon it before it explains anything.
+- Where a calculation matters, show inputs, assumptions and arithmetic in an understandable order.
+- Where a document matters, explain what the relevant clause says, what it means in ordinary language, and what it does not establish.
+- Avoid examples that introduce extra concepts or side questions that distract from the central explanation.
+
+### Do not move on too early
+
+Before advancing from a section, ask:
+- Could a viewer explain the main point in their own words after hearing this?
+- Have we explained the process, not merely named it?
+- Have we shown why the example or evidence matters?
+- Are there obvious unanswered questions that must be addressed now to prevent misunderstanding?
+- Is the transition earned by the explanation, or are we moving on only because the outline has another heading?
+
+If a gap remains, pause and improve the explanation. Research further if needed, simplify the language, use a better example, reorder the material, or remove an unnecessary concept. Do not hide a comprehension gap with faster narration, more graphics, dramatic editing or a longer list of facts.
+
+### Classroom clarity is not needless length
+
+- Be patient, not repetitive.
+- Be vivid, not sensational.
+- Be thorough enough, not overloaded.
+- Do not add technical detail merely to demonstrate research.
+- Keep specialist detail in source notes when it does not affect viewer understanding.
+- Let the question and the viewer's learning needs determine runtime.
+
+**Approval gate:** The user should be able to review and approve each substantial explanation before the workflow proceeds to the next section. A drafted section is not automatically approved because it has been added to GitHub. If the user says an explanation is unclear, stop progression and work on that explanation first.
+
 ## 7. Evidence and narrative integrity
 
 Storytelling must clarify evidence, not manufacture a conclusion.
