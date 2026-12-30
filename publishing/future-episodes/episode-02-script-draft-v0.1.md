@@ -1,7 +1,7 @@
 # Episode 02 — First Narration Draft (v0.1)
 
 **Working title:** When You Take a Bank Loan, What Exactly Are You Signing?  
-**Draft status:** Opening selected; Section 2 drafted for review; remaining narration not yet drafted.  
+**Draft status:** Opening selected; Section 2 simplified for review; remaining narration not yet drafted.  
 **Date:** 29 December 2026  
 **Target runtime:** 5:30–6:30 for the complete episode; Sections 1–2 currently target approximately 0:00–1:35.  
 **Source of truth:** [Episode 02 Script Architecture](episode-02-script-architecture.md), [Evidence Readiness Review](episode-02-evidence-readiness-review.md), and [Research and Evidence Log](episode-02-research-and-evidence-log.md).
@@ -58,45 +58,51 @@ The user selected this second opening over the original application-and-signatur
 
 ## Section 2 — What an ordinary loan creates (0:40–1:35)
 
-### Narration — draft
+### Narration — simplified draft
 
-When a bank approves a loan, the approval alone is not the whole story. The offer sets out the facility: how much is available, the interest and charges, the repayment period, and the conditions attached to it.
+When a bank approves your loan, it tells you how much you can borrow, what it will cost, how long you have to pay it back, and the conditions you must follow.
 
-When the borrower accepts the terms and draws on the facility, the agreement creates a contractual obligation to repay. The bank, in turn, has a legal claim against the borrower for repayment under those terms.
+When you accept the offer and take the loan, you agree to repay the bank according to those terms.
 
-The Central Bank of Nigeria addressed this directly in a 2019 circular. It directed banks to include an undertaking in their offer letters and loan agreements: by signing the agreement and drawing on the loan, the borrower covenants to repay as agreed.
+That means the bank has a right to ask you for the money back, including any interest and charges you agreed to pay.
 
-That repayment claim is the bank's loan receivable. It is not, by itself, proof that the borrower has issued a separate promissory note.
+The Central Bank of Nigeria made this point clear in a 2019 circular. It told banks to include a repayment promise in their loan offer letters and agreements.
+
+So, in an ordinary loan, the agreement itself can give the bank the right to collect repayment from you. That does not automatically mean you have signed a separate promissory note.
 
 ### Visual and editing direction
 
-1. Move from the fictional phone offer to a clean, unbranded document layout showing the main elements of a credit offer: **amount**, **interest and charges**, **tenor**, **repayment terms**, and **conditions**. Label it “illustrative loan terms,” not a real bank contract.
-2. Show the CBN circular as the primary documentary evidence. Display the title/date and highlight only the passage requiring the repayment undertaking in offer letters/loan agreements. Keep the source readable and cite it on screen: **CBN circular, 26 August 2019**.
-3. Use a simple original graphic: **Loan agreement + acceptance + drawdown → contractual repayment obligation**. Follow it immediately with the spoken/plain-language explanation: the borrower has agreed to repay under the contract, and the bank has a claim to those repayments. The graphic describes the general mechanism; exact formation and drawdown conditions depend on the particular facility and contract.
-4. Show a bank-side ledger concept with two clearly labelled items only if needed: **loan receivable** and, where the loan is credited to the customer's account, **customer deposit liability**. Do not suggest that the ledger entry itself is the legal contract or proves a promissory note exists.
-5. End by isolating the phrase **loan receivable** and asking visually whether that is the same thing as a **promissory note**. This sets up Section 3 without answering it prematurely.
+1. Show a simple, fictional loan offer with five clear items: **amount**, **cost**, **repayment period**, **monthly payment**, and **conditions**. Use everyday words on screen; avoid “facility,” “tenor” and other banking terms.
+2. Move to a real excerpt from the CBN circular. Show its title and date, then highlight the part that tells banks to include the borrower's promise to repay in the offer letter or loan agreement. On-screen source: **Central Bank of Nigeria — circular dated 26 August 2019**.
+3. Use a simple sequence: **Bank makes a loan offer → Borrower accepts and takes the loan → Borrower agrees to pay it back**.
+4. Explain the sequence in ordinary language: once the borrower accepts the terms and takes the money, the borrower must repay as agreed. The bank has the right to collect what is owed under that agreement.
+5. If introducing the accounting term **loan receivable**, show it only as a small supporting label beside “money the bank is owed.” Do not require the viewer to remember the technical term at this stage.
+6. End with the question: **Does that mean the borrower has signed a promissory note?** Hold this question for Section 3.
 
 ### Timing and spoken-readability check
 
-- Approximate narration length: 135 words.
-- Estimated spoken duration: about 50–58 seconds at a measured documentary pace.
-- Combined Sections 1 and 2 are provisionally around 1:30–1:40. Re-time after reading aloud; the section boundaries are flexible.
-- Avoid reading the CBN circular verbatim. The narration paraphrases its operative point in plain language.
+- Approximate narration length: 111 words.
+- Estimated spoken duration: about 45–52 seconds at a measured documentary pace, including short pauses.
+- Read aloud using natural Nigerian conversational English. Prefer short sentences and familiar words; do not rush the CBN reference.
+- Sections 1 and 2 together are provisionally around 1:25–1:35. Re-time after recording a test read.
 
 ### Evidence and accuracy notes
 
 - **Primary source:** [CBN circular on new clause for credit facilities, 26 August 2019](https://www.cbn.gov.ng/out/2019/bsd/circular%20on%20new%20clause%20for%20credit%20facilities.pdf), reference BSD/DIR/GEN/LAB/12/054.
-- The circular is addressed to banks and directs inclusion of the repayment undertaking in offer letters/loan agreements. Its wording links the covenant to signing the offer/loan agreement and drawing on the loan.
-- The circular supports the existence of a contractual repayment undertaking in the covered bank-credit documentation. It does **not** establish that every product uses identical documents, that every borrower signs a separate instrument, or that the bank purchases a promissory note.
-- “Loan receivable” is a plain description of the lender's contractual right to receive repayment. Do not equate the receivable with a negotiable instrument, collateral, or a later sale/assignment.
-- A deposit credit is an accounting liability of the bank to the customer when the facility is disbursed into that customer's deposit account. It is analytically distinct from the borrower's contractual repayment obligation. If the loan is paid directly to a third party or another bank, the payment path may differ.
-- Avoid implying that the CBN circular is the complete loan agreement or that it determines every contractual issue for every product.
+- The circular is addressed to banks. It directs banks to include an undertaking in offer letters and loan agreements: by signing the agreement and drawing on the loan, the borrower promises to repay as agreed.
+- The spoken line “the agreement itself can give the bank the right to collect repayment” is a plain-language explanation of the contractual repayment claim. Exact rights and conditions depend on the particular agreement and applicable law.
+- The circular does **not** establish that every bank product uses identical documents, that every borrower signs a separate instrument, or that the bank purchases a promissory note.
+- Keep the accounting idea separate from the legal promise. If shown, “loan receivable” simply means the amount the bank is entitled to receive from the borrower under the loan. It is not automatically a separate negotiable document.
+- A deposit credited to the borrower's account is a separate accounting entry. Do not confuse the money appearing in the account with the agreement that requires repayment.
+- Do not imply that the CBN circular is the complete loan agreement or settles every issue for every product.
 
 ### Review gate
 
 Review this section for:
-1. Is the explanation of the borrower's repayment obligation clear without legal jargon?
-2. Does the CBN circular appear as evidence for the limited point it actually establishes, rather than as proof of every bank's complete paperwork?
-3. Is the distinction between a loan receivable and a separate promissory note understandable?
+1. Does the narration sound like natural speech rather than a banking lecture?
+2. Can a viewer understand that accepting and taking a loan means agreeing to repay it?
+3. Is the CBN reference clear without interrupting the story?
+4. Is “loan receivable” kept in the background rather than becoming a new term the viewer must learn?
+
 
 **Next drafting section, after this section is approved:** “A repayment promise is not automatically a promissory note” — explain the legal characteristics of a negotiable promissory note and why the document's actual wording, signature, payee, payment terms and delivery matter.
