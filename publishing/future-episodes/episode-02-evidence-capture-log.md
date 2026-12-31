@@ -78,7 +78,44 @@ The PDF contains a circular cover and then the body of the Regulations. The PDF 
 - Official PDF opened and its page count confirmed: **39 pages**.
 - Core source passages text-inspected.
 - Most relevant pages rendered and visually reviewed.
-- Remaining visual inspection: CBN-04 printed page 14 and CBN-09 printed page 23.
+- Remaining visual inspection: CBN-04 printed page 15; CBN-09 is now visually inspected on printed page 23.
 - Persistent production image files saved in repository: **0 verified**.
 - Asset register: **not yet populated with saved files**.
 - CBN batch: **not complete**.
+
+
+## Batch 1 — final outstanding-page check
+
+**Inspection date:** 31 December 2026  
+**Official source:** CBN Consumer Protection Regulations 2019, 39-page official PDF.
+
+### CBN-09 — completed visual inspection
+
+The original PDF page carrying printed page number **23** was rendered successfully and visually inspected. It contains clause 6.4, “Dispute Resolution at the Central Bank of Nigeria”.
+
+The visible text confirms that CBN escalation is conditional. The listed eligibility routes include:
+- exhausting the institution's internal dispute-resolution process;
+- the institution failing to acknowledge the complaint within three days;
+- escalation within 90 days from receipt of the institution's decision;
+- restrictions where the matter is already with a recognised ADR channel or before a court, subject to the stated exceptions and CBN's regulatory powers.
+
+**Narration safeguard:** Do not describe CBN escalation as an automatic first step. The institution's own complaint process normally comes first. Do not compress the separate eligibility conditions into a single universal deadline.
+
+### CBN-04 — page reference correction and remaining render issue
+
+A close check of the printed page footers shows that clause 4.6, “Disclosure on Default of Credit Repayment”, is on **printed page 15**, not printed page 14. The preceding printed page 14 ends before clause 4.6 begins. The PDF viewer page is page 15 (1-based).
+
+The official PDF text for clause 4.6 has been inspected and confirms:
+- DMBs: notice within three days from the first day of default that a default charge would be applied after seven days from the due date;
+- institutions other than DMBs: notification on the first day of default that a default charge would be applied after three days from the due date;
+- default charges are shown separately from interest in account statements.
+
+The PDF page-image renderer repeatedly failed for this page in this session. It is therefore **text-inspected but not visually inspected** and no screenshot asset has been saved. This is a renderer limitation, not evidence that the source page is unavailable.
+
+### Updated CBN batch status
+
+- CBN-09 printed page 23: **visually inspected successfully**.
+- CBN-04 printed page 15: **text inspected; visual inspection pending**.
+- All persistent production image files: **0 verified**.
+- Asset register: **not yet populated with saved files**.
+- CBN batch: **not complete** until CBN-04 is visually checked and the required production image files are actually saved and reviewed.
