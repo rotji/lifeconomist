@@ -119,3 +119,51 @@ The PDF page-image renderer repeatedly failed for this page in this session. It 
 - All persistent production image files: **0 verified**.
 - Asset register: **not yet populated with saved files**.
 - CBN batch: **not complete** until CBN-04 is visually checked and the required production image files are actually saved and reviewed.
+
+
+## Batch 2 — Global Standing Instruction (GSI) source inspection
+
+**Inspection date:** 31 December 2026  
+**Primary source A:** CBN, *Operational Guidelines on Global Standing Instruction (GSI) — Individuals*, circular FPRD/DIR/GEN/CIR/07/056, dated 13 July 2020; effective 1 August 2020.  
+**Official PDF:** https://www.cbn.gov.ng/Out/2020/CCD/CBN%20-%20Operational%20Guidelines%20on%20Global%20Standing%20Instructions%20GSI%20-%20Individuals.pdf  
+**Primary source B:** CBN, *Re: Global Standing Instruction (GSI) — Individuals*, circular FPR/DIR/PUB/CIR/001/039, dated 19 January 2022.  
+**Official PDF:** https://www.cbn.gov.ng/Out/2022/FPRD/Circular%20on%20Global%20Standing%20Instruction%20%28GSI%29%20for%20Individuals.pdf
+
+### GSI source inspection results
+
+| Capture ID | Source anchor | Inspection result | Production asset status | Notes |
+|---|---|---|---|---|
+| GSI-01 | 2020 circular cover / first PDF page | Original page visually inspected | Pending | Confirms CBN issuer, reference FPRD/DIR/GEN/CIR/07/056, date 13 July 2020, addressees, implementation date 1 August 2020 and objectives. Footer bears “Classified as Confidential”. |
+| GSI-02 | 2020 Guidelines, printed page 3, definitions | Text inspected; rendered page visually inspected | Pending | Defines mandate as written or digital instruction executed by borrower/account holder; defines trigger amount as outstanding principal plus accrued interest; identifies participating financial institutions as CBN-licensed institutions connected to NIBSS Instant Payment. |
+| GSI-03 | 2020 Guidelines, printed page 4, sections 1.0 and 2.0 | Original page visually inspected | Pending | GSI is described as a last resort. Recovery is limited to past-due principal and accrued interest, excluding penal charges. Eligible types listed: individual savings, current, domiciliary, investment/deposit accounts (naira and foreign currency), and electronic wallets; the note says the listed types also apply to joint accounts. Footer bears “Classified as Confidential”. |
+| GSI-04 | 2020 Guidelines, printed page 5, sections 3.2.1–3.2.3 | Original page visually inspected | Pending | Borrower must execute a hard-copy or digital mandate, understand its terms and link qualifying accounts to BVN. Creditor bank must educate the borrower, validate the mandate before disbursement, retain a copy and limit trigger amount to principal plus accrued interest excluding penal charges. Footer bears “Classified as Confidential”. |
+| GSI-05 | 2022 circular, one-page document | Original page visually inspected | Pending | Confirms date 19 January 2022 and exact amendment: recovery-attempt frequency changed from a specific number to “continuous and unrestricted”; automated recovery remains in place throughout the life of the loan and/or until fully repaid. Footer also bears “Classified as Confidential”. |
+
+### Mechanism and accuracy findings
+
+1. **Mandate, not BVN alone:** BVN is the identity/linkage mechanism. The Guidelines separately require the borrower to execute a written or digital GSI mandate. Do not say that merely having a BVN authorises recovery.
+2. **Last resort:** The Guidelines describe GSI as a last resort for a creditor bank. Avoid presenting it as the first ordinary repayment collection step.
+3. **Amount boundary:** The GSI trigger amount is outstanding principal plus accrued interest. Penal charges are expressly excluded. The 2020 Guidelines repeat this restriction in the creditor-bank responsibilities.
+4. **Account boundary:** GSI applies only to the listed qualifying account types held with participating financial institutions, subject to the scheme's requirements and recognised account restrictions. Avoid saying “every account in every bank” without qualification.
+5. **Joint accounts:** The 2020 Guidelines expressly state that the listed eligible account types also apply to joint accounts. Do not omit this qualification if explaining account scope.
+6. **System roles:** The Guidelines assign back-end GSI administration to NIBSS, including balance enquiries and debit instructions using NIP protocols, with recovered funds transferred to the pre-designated repayment account at the creditor bank. Do not depict the creditor bank as independently logging into another bank's system.
+7. **2022 amendment scope:** The amendment changes the frequency of recovery attempts to continuous and unrestricted throughout the loan life and/or until full repayment. It does not, in the text of that circular, repeal the 2020 mandate, eligible-account, or trigger-amount provisions. Explain “unrestricted” as frequency of attempts, not as unlimited recovery amount or unlimited account access.
+8. **Confidential marking:** Both original CBN PDFs display “Classified as Confidential”. Public accessibility on the CBN website does not itself establish permission to reproduce the documents extensively in a public video. Preserve the marking and obtain editorial/legal review before displaying substantial excerpts. For now, use the source references to ground narration and prepare original, clearly labelled explanatory graphics; do not assume the screenshot itself is cleared for publication.
+
+### Current GSI batch status
+
+- 2020 circular first page: visually inspected.
+- 2020 definitions: text inspected and page image visually inspected.
+- 2020 introduction and eligible-account page: visually inspected.
+- 2020 borrower / creditor / participating-institution responsibilities: visually inspected.
+- 2022 amendment circular: visually inspected.
+- 2020 page describing NIBSS and CBN roles: text inspected; page-image render failed in this session.
+- Persistent production image files saved in repository: **0 verified**.
+- Asset register: **not yet populated with saved files**.
+- GSI batch: **source inspection substantially complete; production capture and confidentiality review pending**.
+
+### GSI source references used for research
+
+- CBN 2020 Guidelines, especially definitions, sections 1.0–3.2.3 and 3.2.4.
+- CBN 2022 amendment circular, 19 January 2022.
+- CBN 2022 Annual Activity Report, which independently records the January 2022 change to continuous and unrestricted recovery attempts: https://www.cbn.gov.ng/out/2023/fmd/financial%20markets%20department%20-%202022%20annual%20activity%20report%20%281%29.pdf
