@@ -74,6 +74,51 @@ These are precision improvements only; the episode's structure and teaching sequ
 | Shidiak case | Original law report pages 98–105 | Section 7; show original case caption/headnote and the narrow passage supporting the manager's knowledge and failure to explain. |
 | Draft review/cooling-off | CBN clause 4.3.5–4.3.6 | Section 8; show the two separate periods in a simple timeline. |
 
+## Evidence capture sheet 1 — CBN Consumer Protection Regulations 2019
+
+**Primary source:** Central Bank of Nigeria, *Consumer Protection Regulations*, December 2019. Official CBN PDF: https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
+
+**Inspection status:** The official 39-page PDF was opened and its relevant passages inspected on 31 December 2026. The page references below distinguish the PDF page from the printed page number where useful. This is a source-content inspection, not yet a final confirmation that no later binding instrument has amended or superseded a provision. Recheck legal currency immediately before publication.
+
+### Capture list
+
+| Capture ID | PDF page / printed page | Exact provision or visible evidence | Episode use | Screen treatment |
+|---|---:|---|---|---|
+| CBN-01 | PDF 1 / cover | CBN identity and document title | Establish source authority at the first relevant use | Brief full-page source shot; crop/zoom title only. Add lower-third: “CBN Consumer Protection Regulations (2019)”. |
+| CBN-02 | PDF 4 / printed 3 | Introduction: minimum standards for fair treatment, disclosure, transparency, business conduct and redress | Establish the document's purpose | Short highlighted excerpt, not a long scroll. |
+| CBN-03 | PDF 5 / printed 4 | Section 2: applies to institutions licensed and/or regulated by CBN | Explain scope and avoid implying it automatically governs every lender | Highlight the scope sentence. |
+| CBN-04 | PDF 9–10 / printed 8–9 | Clauses 4.1.1–4.1.6: clear, legible, durable documents; oral explanation in specified circumstances; technical terms explained | Support the principle that loan documents should be understandable | Show two or three short highlighted lines only; narration should explain the practical meaning. |
+| CBN-05 | PDF 12 / printed 11 | Clauses 4.3.1–4.3.6: pre-contract disclosures, KFS, two-day draft review and three-working-day cooling-off period | Sections 1 and 8 | Capture the exact clause numbers. Use a simple two-stage timeline: review draft before signing; cooling-off after signing. Do not merge the periods. |
+| CBN-06 | PDF 13 / printed 12 | Clause 4.4.3: minimum credit-contract disclosures, including tenor, interest/fees and calculation, APR and complaint information | Section 1 | Highlight only the cost and APR requirements. |
+| CBN-07 | PDF 14 / printed 13 | Clause 4.5.1: credit-facility details including collateral, fees, repayment schedule, early-liquidation terms and total cost | Sections 1, 6 and 8 | Use as a checklist overlay; avoid presenting it as a completed loan contract. |
+| CBN-08 | PDF 15 / printed 14 | Clause 4.6: DMB default-charge notice; separate display of default charge from interest | Section 2 | Show the DMB subclause and separate-charge requirement. Keep the narration's distinction that this is not a general recovery moratorium. |
+| CBN-09 | PDF 17 / printed 16 | Clauses 5.2.4–5.2.5: financial-difficulty policy and engagement after early detection of repayment difficulties | Section 2 | Highlight both clauses together; do not imply guaranteed restructuring or debt cancellation. |
+| CBN-10 | PDF 18 / printed 17 | Clauses 5.2.7–5.2.9: guarantor confirmation, maximum guaranteed amount, advice choice, periodic updates and discharge notification | Section 6 | Use short sequential highlights; make clear the free discharge letter is issued to the customer and the guarantor is notified. |
+| CBN-11 | PDF 20 / printed 19 | Clauses 5.5.1–5.5.7: fair collection, notice, foreclosure sequence, private sale, collateral-sale report, agent liability, third-party contact and contact hours | Section 5 and collateral discussion in Section 6 | Capture only the clauses actually being narrated. Do not display the entire page as if every clause is being explained at once. |
+| CBN-12 | PDF 29–30 / printed 28–29 | Annexure A KFS template, including “THIS IS NOT AN OFFER OF CREDIT OR CONTRACT”, cost fields, repayment schedule and fees | Section 1 | Use the actual KFS as the main visual. Zoom in on total cost, amount received, APR, fees and repayment schedule. |
+| CBN-13 | PDF 31 / printed 30 | Annexure B APR method for term loans of one year and above | Section 1 | Use only if the narration discusses the relevant formula category. Keep the formula legible and explain its inputs in plain language. |
+| CBN-14 | PDF 32 / printed 31 | Annexure C APR method for overdrafts and other short-term loans below one year | Section 1 | Pair with Annexure B to show that the method depends on facility type and duration. |
+| CBN-15 | PDF 20 / printed 19 | Clause 5.5.3: private-sale option within 30 days before foreclosure, unless waived | Section 6 | Keep visually separate from the Movable Assets Act's repossession and notice-of-sale provisions. |
+
+### Important source-reading cautions
+
+1. **KFS is a summary, not the contract.** Annexure A itself says it is not an offer of credit or contract. The narration should direct viewers to compare it with the actual agreement.
+2. **Do not treat the KFS template's illustrative penalty wording as a universal current charge.** Annexure A contains template examples about late-payment and early-liquidation fees. The actual product terms, applicable provisions and later instruments must be checked. In particular, clause 3.2.10 prohibits early-liquidation fees for consumer and SME loans with variable interest rates. Do not display the template's generic early-liquidation sentence without this qualification.
+3. **Scheduled repayment totals have a qualification.** Annexure A notes that scheduled repayment amounts do not include fees dependent on events that may not occur, such as late-payment fees. Explain this if using the total-cost fields.
+4. **APR methods differ.** Annexures B and C set out different methods for term loans of one year and above versus overdrafts and other short-term loans below one year. Do not show one formula as universal.
+5. **Scope matters.** The Regulations apply to institutions licensed and/or regulated by CBN. Do not describe this document as automatically governing every informal lender or every credit provider.
+6. **Currency check remains open.** The 2019 PDF is the official primary text inspected here. Before publication, recheck whether a later final CBN regulation, amendment or binding circular changes any provision used in the episode. An exposure draft must not be described as binding law.
+
+### Capture production checklist
+
+- [ ] Save the original official PDF in the project's source archive with retrieval date and source URL.
+- [ ] Capture the cover and each relevant page listed above at readable resolution.
+- [ ] Preserve the original page context and clause number in each crop.
+- [ ] Add a small on-screen source label: “CBN Consumer Protection Regulations (2019), clause [number]”.
+- [ ] Do not redraw legal text in a way that changes its meaning; use original excerpts for proof and separate original graphics for explanation.
+- [ ] Confirm the final recording script still matches the displayed passage.
+- [ ] Recheck legal currency immediately before publication.
+
 ## Source register
 
 1. CBN, *Consumer Protection Regulations* (2019): https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
