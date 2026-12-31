@@ -866,3 +866,41 @@ The accessible Act transcription at Nooktoria gives the following additional exa
 6. No new PNG captures created in this checkpoint.
 
 **Next retrieval route:** try the National Assembly document endpoint for document 9420 and/or request the Gazette scan from an authoritative government/legal library. Separately seek the Regulation from CBN's Financial Markets/Consumer Protection/Legal Services publications or a direct regulatory instrument repository. Keep all retrieved versions and provenance notes distinct.
+
+
+## Follow-up — National Assembly official catalogue and Regulation 2019 search
+
+**Research date:** 31 December 2026
+
+### National Assembly catalogue entry
+
+The National Assembly's official Legislative Publications & Acts catalogue lists **“CREDlT REPORTING ACT, 2017”** (OCR appears as CREDlT with a lowercase L) under the 8th Parliament, 3rd Session, uploaded 6 December 2017, document ID **9420**. This is an official catalogue record and provides a provenance trail to the National Assembly document endpoint:
+https://nass.gov.ng/documents/download/9420
+
+The endpoint itself could not be opened by the web reader in this session. A second route, `/document/download/9420`, also failed. No file bytes were retrieved, so no comparison, capture or visual review is claimed. The National Assembly catalogue record is stronger provenance than the earlier unverified mirror, but the actual PDF still must be obtained and inspected.
+
+Official catalogue:
+https://nass.gov.ng/documents/magazine_track/
+
+### Gazette lead remains unverified at page level
+
+The Gazette archive URL remains identified as Official Gazette Extraordinary No. 57, Vol. 104, 30 May 2017, but the PDF reader also failed to open it. No page capture or visual comparison was completed. Do not mark the Gazette retrieval as complete.
+
+### Regulation 2019 — further search result
+
+Additional searches again did not surface the full National Credit Reporting System Regulation 2019 as a standalone primary instrument. CBN's 2020/2021, 2022/2023 and 2024/2025 policy material identifies it as the framework governing private bureaux, but none of these materials supplies the Regulation itself. The 2024/2025 copy is marked “Classified as Confidential”. A 2024 IFC/World Bank Group report discusses the credit-reporting regulatory framework and technical assistance, but does not provide the text of the 2019 Regulation.
+
+No section-level claims about the Regulation should be made. Continue to seek the instrument directly from CBN or an authoritative legal library, and establish whether the 2019 instrument is formally titled a “Regulation”, guidelines or another type of instrument.
+
+### Act transcription quality caution
+
+The Nooktoria legal transcription is useful for locating provisions and includes section 3(3)(a), which says a bureau shall not offer an opinion on a data subject's creditworthiness when issuing a credit report. However, the transcription has at least one apparent internal cross-reference issue: its section 27 definition of “permissible purpose” points to section 9, while the detailed permissible-purpose list is presented in section 7. This demonstrates why the transcription cannot replace the Gazette. Do not copy section references from secondary transcriptions without checking the enacted text.
+
+### New status
+
+- National Assembly catalogue entry: verified as an official catalogue listing, file ID 9420.
+- National Assembly PDF: inaccessible in this session; no content retrieved or visual capture.
+- Gazette PDF: inaccessible in this session; no visual verification.
+- National Credit Reporting System Regulation 2019: not found as a primary instrument.
+- No new PNG production captures created.
+- No recording/editing clearance.
