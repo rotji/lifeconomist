@@ -255,7 +255,7 @@ It is a defined recovery mechanism. The loan must qualify, the required mandate 
 
 The framework is designed as a last-resort recovery mechanism.
 
-The amount recoverable is also limited. Under the GSI guidelines, recovery covers qualifying outstanding principal and accrued interest. Penal charges are excluded.
+The amount recoverable is also limited. Under the GSI guidelines, recovery covers past-due principal and accrued interest. Penal charges are excluded.
 
 The guidelines also identify eligible account types, including certain joint accounts. So, you should not assume that an account is automatically protected simply because it is held jointly with another person.
 
@@ -545,7 +545,7 @@ Under section 40, the creditor may take possession of the asset, or render it in
 
 There is also an important condition concerning repossession without a court order.
 
-The borrower must have consented in the security agreement to giving up possession of the asset without a court order.
+The grantor must have consented in the security agreement to giving up possession of the asset without a court order.
 
 So, do not assume that a missed instalment automatically gives a lender unrestricted permission to seize your vehicle.
 
@@ -577,7 +577,7 @@ And what if the vehicle produces more than the amount owed?
 
 Any surplus must be dealt with according to the applicable legal requirements.
 
-The creditor must provide the borrower with a written account within fifteen working days after the sale. That account must show the amount realised, the costs of the sale and the balance due.
+Within fifteen working days after the sale, the creditor must give a written account to the persons entitled to receive the notice of sale. That account must show the amount realised, the costs of the sale and the balance due.
 
 This gives the borrower a way to check how the sale proceeds were applied.
 
