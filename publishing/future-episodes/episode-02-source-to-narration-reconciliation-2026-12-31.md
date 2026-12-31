@@ -137,3 +137,18 @@ The official CBN-hosted 2019 Regulations PDF was inspected. The capture records 
 **Narration assessment:** The existing Section 5 wording — make a formal complaint through the bank's channel, keep the reference number and response, and escalate to CBN where applicable — is supported by this capture. No additional timeline is required in the narration. If a visual displays the 24-hour acknowledgement or 14/7 working-day loan-category review periods, it must distinguish acknowledgement from resolution and identify the relevant complaint category.
 
 **Updated reconciliation status:** The three user-approved wording refinements have been implemented and verified in the narration file. The supplementary complaint-handling evidence task is complete. The source-to-narration comparison has no outstanding content-level gap identified in this pass. Final clearance remains conditional on the pre-publication currency check of applicable CBN instruments, legislation and case law, plus readable capture of the primary-source excerpts intended for screen.
+
+
+## Production evidence pack and current status — 31 December 2026
+
+The user continued into the evidence-asset preparation stage. A separate production evidence pack has been created at `publishing/future-episodes/episode-02-production-evidence-pack.md` and verified on GitHub.
+
+The pack converts the claim-to-source matrix into a capture specification for the seven source groups: (1) CBN Consumer Protection Regulations 2019, (2) GSI Guidelines 2020 and January 2022 amendment, (3) CBN August 2019 set-off circular, (4) Credit Reporting Act 2017 and CBN CRMS/Credit Bureau materials, (5) Secured Transactions in Movable Assets Act 2017, (6) Nigeria Police Act 2020, and (7) the Shidiak judgment report.
+
+**Important status clarification:** Earlier sections of this reconciliation preserve the findings and proposed actions as they stood at the time they were written. The later approval/implementation record and the claim-to-source matrix record that the three wording refinements were approved and implemented, and that the supplementary CBN complaint-handling capture was completed. Those earlier “awaiting approval” and “capture still required” statements are historical and are superseded by the later completion records.
+
+**What is complete:** narration corrections; claim-to-source mapping; eight evidence-capture sheets, including the supplementary complaint-handling sheet; source-to-narration reconciliation; production evidence capture specification.
+
+**What is not complete:** saving and visually inspecting the actual source-page image assets; visually inspecting the original 19 January 2022 GSI amendment circular; completing the source asset register; final pre-publication checks for later binding amendments, current regulatory status and relevant judicial interpretation; final comparison of captured images against the final recording copy.
+
+**Status:** ready to begin evidence-asset capture. Not cleared for recording, production or publication.
