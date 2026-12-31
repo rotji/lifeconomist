@@ -92,17 +92,17 @@ At preparation, the matrix records the relevant passages as text-inspected. The 
 **CBN Rule Book Volume 1 (2020):** https://www.cbn.gov.ng/out/2020/fmd/cbn%20rule%20book%20volume%201.pdf  
 **CBN Rule Book Volume 2 (2020):** https://www.cbn.gov.ng/out/2020/fmd/cbn%20rule%20book%20volume%202.pdf  
 **Narration:** Section 4.  
-**Status:** Text and anchors mapped in evidence sheet 4. Production screenshots pending. Current operational/legal status check pending.
+**Status:** Act sections 1–13, CBN CRMS webpage and Rule Book Volume I section 10.1–10.4 have been text-inspected. CBN 2024/2025 Guidelines and December 2025 Financial Stability Report provide additional current-period context. Production screenshots pending; compare Act against official Gazette/current legal copy and verify later instruments before publication.
 
 | Capture ID | PDF page / exact anchor | What the viewer must be able to read | Narration purpose / treatment |
 |---|---|---|---|
-| CRA-01 | Act, title page and explanatory memorandum | Act title, year and purpose | Identify statutory source. |
-| CRA-02 | Act, sections 3–4 | Credit bureau functions; CRMS regulatory/prudential role; bureau access to relevant CRMS information | Explain that CRMS and private bureaus are connected but not the same system. |
-| CRA-03 | Act, section 7 | Permissible purposes, especially credit application assessment and monitoring | Explain why lenders may access credit reports. |
-| CRA-04 | Act, section 9(6)(a)–(c) | One free report per year; 15-working-day period to challenge inaccurate data; reason and free report within 15 working days after a qualifying declined application | Section 4: show the three rights as separate items, not one blended deadline. |
-| CRA-05 | Act, sections 12–13 | Credit information user duties and dispute investigation / communication process | Use only if explaining the separate credit-report dispute process. Do not mix its 10-working-day period with CBN general complaint-handling deadlines. |
+| CRA-01 | Act title, explanatory memorandum and section 1 | Act title, year, purpose and regulatory framework | Identify statutory source. |
+| CRA-02 | Act, sections 2–4 | CBN licensing and bureau functions; CRMS regulatory/prudential role; bureau access to relevant CRMS/public-registry information | Explain that CRMS and private bureaus are connected but not the same system. |
+| CRA-03 | Act, sections 5–7 | Credit information retention/archiving, bureau functions and permissible purposes | Explain how credit information is used; do not describe retention as a fixed blacklist period. |
+| CRA-04 | Act, section 9(1)–(6) | Privacy/confidentiality baseline and statutory exceptions; one free report yearly; 15-working-day accuracy challenge; reasons and free report within 15 working days after a qualifying declined application | Section 4: show the separate rights and deadlines distinctly. |
+| CRA-05 | Act, sections 12–13 | Credit information user duties; written accuracy dispute; 10-working-day investigation; referral to CBN within up to 3 working days; CBN 10-working-day resolution and “under dispute” marking | Do not mix this specific credit-report dispute process with CBN's general consumer complaint deadlines. |
 | CRMS-01 | CBN CRMS webpage, Background and Objectives | Purpose and regulatory/prudential function of CRMS | Supporting context; cite the live page and access date in final credits. |
-| CRMS-02 | Rule Book Volume 1, Credit Bureau Guidelines, sections 10.1–10.3 | CRMS public-registry/regulatory function and relationship with licensed bureaus | Preferred supporting capture for the two-system explanation. |
+| CRMS-02 | Rule Book Volume 1, Credit Bureau Guidelines, sections 10.1–10.4 | CRMS public-registry/regulatory function and relationship with licensed bureaus | Preferred supporting capture for the two-system explanation. |\n| CRMS-03 | CBN Monetary, Credit, Foreign Trade and Exchange Guidelines 2024/2025, section 3.3.8 | Continued reference to Act and 2019 National Credit Reporting System Regulation; bureau-report use in specified lending/review cases | Current-period corroboration; verify against the latest edition before publication. |\n| CRMS-04 | CBN Financial Stability Report, December 2025 edition, credit bureau section | Dated snapshot of licensed bureau market | Use only if a dated count is editorially necessary; recheck latest CBN list. |
 
 **Visual safeguard:** Use a two-part diagram only if immediately followed by a plain-language explanation: CBN's CRMS performs regulatory/prudential functions; private licensed bureaus provide credit reports to authorised users and may incorporate relevant CRMS information. Do not portray CRMS as just another private bureau.
 
@@ -214,7 +214,7 @@ The items below are deliberately unchecked. A mapped source or inspected text is
 - [ ] Resolve editorial/legal treatment of the confidentiality markings on both GSI documents before public reproduction.
 - [ ] Save and visually inspect any approved GSI evidence assets; none are currently verified as saved.
 - [ ] Save and visually inspect SETOFF-01 to SETOFF-03.
-- [ ] Save and visually inspect CRA-01 to CRA-05 and CRMS-01 to CRMS-02.
+- [ ] Save and visually inspect CRA-01 to CRA-05 and CRMS-01 to CRMS-04.\n- [ ] Compare the PLAC-hosted Act copy with an official Gazette/current legal copy and verify amendments and the National Credit Reporting System Regulation 2019.
 - [ ] Save and visually inspect STA-01 to STA-08; confirm section/page references against the PDF.
 - [ ] Save and visually inspect POL-01 to POL-03; verify current Gazette/amendment status.
 - [ ] Save and visually inspect SHI-01 to SHI-04 against the original scanned report.
