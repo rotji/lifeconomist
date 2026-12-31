@@ -2,7 +2,7 @@
 
 **Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
 **Date:** 31 December 2026  
-**Status:** Opening and original Sections 1–8 plus closing were reviewed and accepted. Corrected Sections 1–5 have since been reviewed and approved by the user on 31 December 2026. Corrected Sections 6–8 remain subject to staged user review. This is a working narration draft, not final recording copy and not approved for production.  
+**Status:** Opening and original Sections 1–8 plus closing were reviewed and accepted. Corrected Sections 1–6 have since been reviewed and approved by the user on 31 December 2026. Corrected Sections 7–8 remain subject to staged user review. This is a working narration draft, not final recording copy and not approved for production.  
 **Research scope:** Nigeria first.  
 **Runtime:** Not fixed; determine after narration and comprehension review.  
 **Editorial control:** Do not draft the next section until the current section has been reviewed and accepted. Preserve the conversational bridges and plain-language explanation standard.
@@ -515,13 +515,13 @@ This brings us to the idea of **collateral**.
 
 Collateral is an asset that a borrower offers as security for a loan.
 
-For example, a borrower may use a vehicle, equipment or another eligible asset to secure a credit facility.
+For example, a borrower may use a vehicle, business equipment or another eligible asset to secure a credit facility.
 
 Why would a bank ask for collateral?
 
 Because lending money involves risk.
 
-The bank expects the borrower to repay from income or other available funds. But if the borrower fails to do so, the collateral may provide another lawful route for recovering the outstanding debt.
+The bank expects the borrower to repay from income or other available funds. But if the borrower fails to meet the agreed obligations, the collateral may provide another lawful route for recovering the outstanding debt.
 
 Let's use an example.
 
@@ -531,35 +531,59 @@ You continue making repayments for some time.
 
 Then your financial circumstances change, and you can no longer meet the agreed payments.
 
-If the conditions for enforcement are satisfied, the bank may be able to enforce its security over the vehicle through the applicable legal process.
-
-But what happens next?
-
-Suppose the vehicle is lawfully sold for ₦1.5 million.
-
-The outstanding secured debt is ₦1.8 million.
-
-The sale has produced ₦1.5 million, leaving a difference of ₦300,000.
-
-Does the sale automatically clear the entire loan?
+Can the bank simply take the vehicle and sell it immediately?
 
 Not necessarily.
 
-Depending on the agreement, the applicable law and the costs properly recoverable, the borrower may still be liable for a remaining shortfall.
+The lender must follow the applicable agreement and legal procedures for enforcing its security.
+
+For movable assets, such as vehicles and equipment, the Secured Transactions in Movable Assets Act 2017 provides an important legal framework.
+
+The Act contains requirements relating to default notices, repossession and the disposal of collateral.
+
+There is also an important condition concerning repossession without a court order.
+
+The borrower must have consented in the security agreement to giving up possession of the asset without a court order.
+
+So, do not assume that a missed instalment automatically gives a lender unrestricted permission to seize your vehicle.
+
+The agreement and the applicable enforcement rules matter.
+
+Now, suppose the security is lawfully enforced and the vehicle is sold.
+
+Imagine the outstanding secured debt is ₦1.8 million.
+
+The vehicle is sold, and after relevant costs and any prior-ranking claims, the amount available to apply to the debt is ₦1.5 million.
+
+There is now a difference of ₦300,000.
+
+Does selling the vehicle automatically clear the entire loan?
+
+Not necessarily.
+
+Depending on the agreement, the applicable law and the account of the sale, you may still be liable for the remaining shortfall.
 
 In other words, losing the vehicle does not always mean the debt has disappeared.
 
-And what if the vehicle sells for more than the amount owed?
+And what if the vehicle produces more than the amount owed?
 
-The borrower may be entitled to the surplus after the secured obligations and properly recoverable costs have been settled, subject to the applicable rules.
+After the secured obligations and properly recoverable costs have been settled, any surplus must be dealt with according to the applicable rules.
 
-This is why you should understand how the collateral can be enforced, how it may be valued and sold, and how the sale proceeds will be applied.
+This is why you should understand how the collateral may be enforced, how it may be valued and sold, and how the sale proceeds will be applied.
 
-There is also an important legal distinction.
+There are also specific requirements concerning how collateral is disposed of.
 
-A vehicle, business equipment and other movable assets are not governed by exactly the same legal framework as land and buildings.
+The process must comply with the applicable legal requirements, including proper notice and commercially reasonable disposal.
 
-In Nigeria, the Secured Transactions in Movable Assets Act 2017 provides a framework for security interests in movable assets.
+The borrower may also have rights to receive an account showing how the proceeds were applied.
+
+There is another distinction worth making.
+
+The CBN's 2019 Consumer Protection Regulations also address private sale and foreclosure procedures, including a specified period before foreclosure, subject to the applicable conditions and any permitted waiver.
+
+These regulatory provisions and the Secured Transactions in Movable Assets Act should not be treated as one identical procedure. The applicable rules depend on the type of security and the circumstances.
+
+And remember: the Act we have been discussing concerns movable assets.
 
 Land and buildings involve separate property and mortgage laws.
 
@@ -601,7 +625,11 @@ And how can your responsibility come to an end?
 
 The CBN's 2019 Consumer Protection Regulations also provide protections for guarantors.
 
-For example, the institution must obtain written confirmation that the guarantor understands the commitment and the maximum amount guaranteed. The regulations also address independent professional advice, periodic updates on the loan's performance and notification when the loan has been fully liquidated.
+For example, the institution must obtain written confirmation that the guarantor understands the commitment and the maximum amount guaranteed.
+
+The regulations also address the guarantor's option to declare that independent professional advice is not required, periodic updates on the loan's performance, and notification when the loan has been fully liquidated.
+
+After liquidation, the institution is required to issue a discharge letter to the guarantor without charge within five business days.
 
 These requirements matter because signing as a guarantor is not simply doing someone a favour.
 
@@ -714,6 +742,7 @@ Before you accept a bank loan or agree to guarantee someone else's loan, what ex
 - Section 1 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 2 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 3 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the GSI operational framework from the broader contractual undertaking and regulatory set-off process in the CBN's August 2019 circular, and includes the 2022 change to GSI attempt frequency with the relevant conditions preserved.
+- Section 6 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It qualifies movable-asset repossession without a court order by reference to consent in the security agreement; distinguishes the Movable Assets Act from CBN consumer-protection provisions; explains net sale proceeds, possible shortfall or surplus; and adds guarantor protections, including the five-business-day discharge-letter requirement. Verify current statutory and regulatory wording before publication.
 - Section 5 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It clarifies fair debt-recovery requirements, limits on third-party contact and requests, permitted contact hours, financial-institution responsibility for collection agents, complaint evidence/escalation, and the distinction between civil breach of contract and independently criminal conduct. Verify the exact scope of CBN Regulation 5.5 and applicable complaint-escalation conditions before publication.
 - Section 4 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the CBN's CRMS from licensed private credit bureaus and adds the borrower's annual free-report and dispute rights under the Credit Reporting Act 2017. It distinguishes overdue instalments from contractual default, clarifies the seven-day default-charge rule is not a general recovery moratorium, and adds the CBN financial-difficulty engagement requirement. Its APR explanation now distinguishes the applicable CBN calculation methods, and its KFS explanation makes clear that the KFS is neither an offer of credit nor the loan contract.
 - The ₦500,000 illustration is hypothetical: ₦10,000 upfront fees deducted, ₦490,000 net proceeds, ₦75,000 interest and ₦575,000 scheduled repayments. The ₦85,000 difference is relative to net proceeds. Do not invent an APR for this example without a defined repayment schedule and the correct CBN formula.
