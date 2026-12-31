@@ -822,3 +822,47 @@ Outstanding:
 6. Once authoritative documents are obtained, capture selected pages and visually inspect them before adding production asset IDs.
 
 **Status:** Bureau names corroborated by CBN reports for the 2019 and June 2024 reporting periods; three licensed bureaux reconfirmed by CBN at end-2025. Regulation 2019 not located as a primary instrument. Enacted Gazette text and current licence list remain open. No new visual capture batch.
+
+
+## Follow-up — Gazette citation located; 2019 Regulation still not retrieved
+
+**Research date:** 31 December 2026
+
+### Credit Reporting Act Gazette lead
+
+A Gazette archive index/search result identifies the *Credit Reporting Act, 2017* as **Act No. 2 of 2017**, in **Official Gazette Extraordinary No. 57, Vol. 104, dated 30 May 2017**, and provides this scan URL:
+https://archive.gazettes.africa/archive/ng/2017/ng-government-gazette-supplement-dated-2017-05-30-no-57.pdf
+
+This is a material improvement over the previously available PLACNG Bill scan. A separate legal research transcription also identifies the Act as assented to and commenced on 30 May 2017. However, the Gazette archive PDF could not be opened through the web reader or downloaded into the working container during this checkpoint. Therefore the Gazette page images have **not** been inspected, compared, captured or visually verified. Treat the archive URL as a strong retrieval lead, not a completed primary-source verification.
+
+Additional independent legal transcription:
+https://nooktoria.com/laws-and-treaties/credit-reporting-act-2017-nigeria/
+The site's own editorial note says the transcription is for reference and that the original Gazette/official Act should be consulted. It identifies Act No. 2 of 2017 and commencement 30 May 2017. This is corroboration, not a substitute for the Gazette.
+
+A GitHub legal-data mirror identifies the National Assembly source as https://nass.gov.ng/documents/download/9420, with its own status field “unknown” and a note that the text is as enacted, not consolidated. It may be used as a retrieval lead only; its provenance and file must be inspected before treating it as an authoritative scan.
+
+### 2019 Regulation search outcome
+
+Further targeted searches of CBN's public domain and government-facing sources did not locate a clean, directly accessible copy of the *National Credit Reporting System Regulation, 2019*. CBN fiscal policy documents continue to identify the 2017 Act and 2019 Regulation as the framework for private credit bureaux, but do not reproduce the instrument. The Regulation's text, making authority, commencement/publication particulars and amendment/replacement history remain unverified.
+
+Do not infer provisions from the Act, CBN policy summaries, media reporting or the confidentially marked CBN Rule Book. The Regulation may be a CBN-issued instrument rather than a Gazette Act; its precise form and publication route need to be established.
+
+### Act text cross-check — editorially important detail
+
+The accessible Act transcription at Nooktoria gives the following additional exact wording:
+- Section 3(3)(a): a credit bureau “shall not offer an opinion on the creditworthiness or otherwise” of a data subject when issuing credit reports. This is a stronger and more precise basis for saying the bureau does not decide whether a lender should grant credit.
+- Section 3(3)(b)–(c): ongoing updates and reasonable verification steps where submitted information appears inaccurate, incomplete, misleading or manifestly erroneous.
+- Section 6(1)(d), (f), (g): provider correction procedures, accessible data-subject dispute processes and free corrected reports in the circumstances stated.
+- Section 7 includes permissible purposes beyond loan assessment, including guarantor assessment, existing facility review, certain employment checks, prospective tenant creditworthiness, insurance, post-paid services, debt collection/enforcement, data-subject validation and credit scoring. Episode narration should avoid implying that only banks can ever access reports or that only loan applications are permissible purposes.
+- Section 9 and section 13 rights remain subject to comparison with the Gazette scan before final legal sign-off.
+
+### Current disposition
+
+1. Gazette identification: strong lead located (Act No. 2 of 2017, Gazette No. 57, Vol. 104, 30 May 2017); scan not yet retrieved/visually verified.
+2. Enacted text: secondary transcriptions corroborate date and Act identity; no Gazette image comparison yet.
+3. National Credit Reporting System Regulation 2019: not located as a primary instrument.
+4. Current bureau list: three names remain corroborated by CBN historical reports; current dated CBN licence register remains outstanding.
+5. Two-bureau operational requirement: still not approved for consumer narration without a current, public, publication-cleared operative source.
+6. No new PNG captures created in this checkpoint.
+
+**Next retrieval route:** try the National Assembly document endpoint for document 9420 and/or request the Gazette scan from an authoritative government/legal library. Separately seek the Regulation from CBN's Financial Markets/Consumer Protection/Legal Services publications or a direct regulatory instrument repository. Keep all retrieved versions and provenance notes distinct.
