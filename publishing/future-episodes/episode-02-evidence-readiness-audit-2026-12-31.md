@@ -201,3 +201,16 @@ The CBN Rule Book Volume I contains a distinct CBN guideline titled *Guideline f
 The evidence route should now be selective: do not keep repeating failed downloads. Use claims supported by publicly accessible primary sources (Credit Reporting Act text only after appropriate legal review; public CBN CRMS guidelines; public CBN financial stability reports; public CBN consumer-protection regulation). Exclude claims that depend on the unavailable 2019 Regulation or confidentially marked Rule Book. If the Gazette scan or 2019 Regulation becomes available from an authoritative library, compare and capture it then.
 
 **No new visual captures or publication clearance.** The evidence readiness audit remains open. Recording/editing remain on hold pending final claim-to-source disposition and source-use review.
+
+
+## Further bureau framework source review (31 December 2026)
+
+The CBN Rule Book Volume I contains a distinct CBN *Guideline for the Licensing, Operations and Regulation of Credit Bureaux and Credit Bureau Related Transactions in Nigeria*. It is not the same instrument as the *National Credit Reporting System Regulation, 2019*. The Rule Book is marked “Classified as Confidential”; do not reproduce its detailed clauses or treat online availability as publication permission. The two-bureau procurement rule found there remains excluded from the consumer narration pending currentness and publication clearance.
+
+The 2019 Regulation itself remains unavailable as a primary instrument. CBN policy guidelines for 2022/2023 and 2024/2025 refer to it alongside the Credit Reporting Act 2017, but do not reproduce its text. Keep the Act, 2019 Regulation, CBN credit-bureau guideline and CBN CRMS circulars distinct in source records and legal analysis.
+
+CBN reports corroborate the same three private bureau names over several reporting periods: CRC Credit Bureau Ltd, CR Services Credit Bureau Plc and First Central Credit Bureau Ltd (formerly XDS Credit Bureau Ltd). The 2019 Banking Supervision Annual Report, June 2022 and June 2024 Financial Stability Reports name the operators; December 2025 Financial Stability Report confirms three bureaux remained licensed at end-2025. This is not a fresh 2026 licence register.
+
+Editorially, use the public primary CRMS guideline and CBN public FAQ to explain that CRMS is a CBN system, private bureaux are distinct, and lenders—not bureaux—make lending decisions. Exclude the stale ₦1 million CRMS webpage threshold and the unresolved two-bureau requirement. Borrower-rights section references remain subject to enacted Gazette comparison.
+
+No new captures or clearance completed. The 2019 Regulation, enacted Gazette copy, current licence register and publication-use review remain open. Recording/editing remain on hold.
