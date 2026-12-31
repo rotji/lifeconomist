@@ -378,6 +378,63 @@ The word **“merely”** matters. It does not grant immunity from investigation
 - [ ] Do not portray police as a routine debt-recovery channel.
 - [ ] Verify the 2024 amendment instrument and current Gazette text immediately before publication.
 
+## Evidence capture sheet 7 — John Shidiak v. Bank of West Africa Limited (Jos, 25 July 1963)
+
+**Primary source:** *Law Reports of the Northern Region of the Federation of Nigeria, 1964*, case report: *John Shidiak v. Bank of West Africa Limited*, 1964 N.N.L.R. 96, High Court (J. A. Smith, Senior Puisne Judge), Jos, Suit No. JD/88/1962, judgment delivered 25 July 1963. Digitised law-report volume held in the National Institute for Legislative and Democratic Studies (NILDS) institutional repository: https://ir.nilds.gov.ng/bitstream/handle/123456789/832/144.pdf?isAllowed=y&sequence=1#page=194
+
+**Inspection status:** The complete reported judgment was opened and read in the digitised law-report PDF on 31 December 2026. The case begins at PDF page 194 / report page 96 and runs through report page 105. The report's searchable text and page sequence were inspected, including the judge's factual findings, legal reasoning, order and final disposition. This is a historical reported High Court decision, not a statement of every current rule governing guarantees. It must be presented as a fact-specific illustration, not current legal advice.
+
+### Case identity and documentary capture list
+
+| Capture ID | Report page / PDF location | Exact provision or visible evidence | Episode use | Screen treatment |
+|---|---:|---|---|---|
+| SHI-01 | Report p. 96 / PDF page 194 | Case title, court, judge, judgment date and Jos Suit No. JD/88/1962 | Introduce the real case in Section 7 (case-study section in the episode architecture) | Show the report heading. On-screen citation: “John Shidiak v Bank of West Africa Ltd (1964) N.N.L.R. 96; Jos High Court, 25 July 1963.” |
+| SHI-02 | Report pp. 96–97 / PDF pages 194–195 | Reported facts: borrower Maroun Bichara sought an additional £800; the bank required security for the existing overdraft, which exceeded £3,000; Shidiak understood his guarantee to be for £800, while the signed form guaranteed up to £3,500 | Establish the mismatch between the guarantor's understanding and the written guarantee | Use a restrained comparison graphic: “What Shidiak believed: £800” versus “Written guarantee: up to £3,500”. Label both as historical case facts. |
+| SHI-03 | Report p. 97 / PDF page 195 | Clause 1 of the guarantee: broad wording covering sums then or later due, alone or jointly with others, and whether the customer was principal debtor, guarantor or surety; principal cap £3,500 plus interest | Show why the written wording was materially wider than the limited £800 understanding | Do not reproduce the entire dense clause. Highlight the phrases showing future liabilities and the £3,500 cap; retain enough context to avoid changing meaning. |
+| SHI-04 | Report pp. 98–101 / PDF pages 196–199 | Evidence about the £800 request, the bank manager's account, Shidiak's inability to read English (while literate in Arabic), and the manager not explaining the guarantee's contents | Explain what the judge accepted as facts and distinguish evidence from allegations | Use a timeline with clear labels “Plaintiff's evidence”, “Manager's evidence” and “Court's findings”. Do not present disputed testimony as undisputed fact. |
+| SHI-05 | Report pp. 101–102 / PDF pages 199–200 | Judge found Shidiak did not know the existing overdraft amount and believed he was guaranteeing £800 only; manager knew or realised this belief | Establish the factual foundation for the court's decision | Highlight the judge's findings, not the parties' earlier pleadings. |
+| SHI-06 | Report pp. 102–104 / PDF pages 200–202 | Judge distinguished the bank's lack of general duty to volunteer the state of the debtor's account from its duty, on these facts, to explain that the prepared document contained materially different and more bank-favourable terms than Shidiak expected | Core legal reasoning for the case study | Display as two separate propositions: (1) no general duty to volunteer the debtor's account position; (2) on these facts, duty to explain the unexpected, materially broader document to a person the manager knew could not read English. |
+| SHI-07 | Report p. 104 / PDF page 202 | Judge held that the bank manager's silence when presenting the document implied that it contained the terms Shidiak expected; failure to explain amounted to implied misrepresentation | Explain why the guarantee was not binding against Shidiak in this case | Use a short highlighted excerpt and a plain-language explanation. Do not imply silence always amounts to misrepresentation in every guarantee transaction. |
+| SHI-08 | Report p. 105 / PDF page 203 | Court rescinded the guarantee obligation as against Shidiak, entered judgment for him on the claim and counterclaim, and awarded costs of eighty guineas inclusive of disbursements | Give the actual outcome | Show “Judgment for Shidiak” and the precise limited effect: release from obligations as surety under this particular guarantee. |
+
+### Case narrative — what happened
+
+1. Maroun Bichara had an overdraft with the Bank of West Africa. In May 1960 he sought an additional £800.
+2. Shidiak agreed to stand as surety because he understood the arrangement to concern that £800 advance.
+3. The bank required broader security for the existing overdraft. The written guarantee signed on 20 May 1960 was capped at £3,500 plus interest and used broad wording covering sums then or later owed, including liabilities where the customer was principal debtor, guarantor or surety.
+4. Shidiak could read Arabic but not English. The judge accepted that he did not read the guarantee and that the bank manager did not explain its contents.
+5. The judge found that Shidiak believed he was guaranteeing £800 only and that the manager realised this. The judge also found that the £3,500 amount was already inserted before the document was signed; the plaintiff did not prove that it had been added afterwards.
+6. The judge held that the bank was not generally obliged to volunteer the existing overdraft information. But, in the circumstances found, the manager had a duty to explain that the document prepared by the bank contained materially different and more bank-favourable terms than Shidiak expected.
+7. The failure to explain amounted to an implied representation that the document reflected the limited £800 arrangement. The court rescinded Shidiak's obligation as surety under that document and entered judgment for him.
+
+### Critical interpretation safeguards
+
+1. **Do not simplify the holding to “the bank must always explain every guarantee”.** The decision is fact-specific. The judge relied on the manager's knowledge that Shidiak could not read English and believed the guarantee covered only £800, while the written document imposed a materially broader obligation.
+2. **Do not say the £3,500 was secretly inserted after signature.** The court expressly found that the amount was already on the document when it was signed; the plaintiff failed to prove later insertion.
+3. **Do not say the bank had a general duty to disclose the debtor's existing overdraft.** The judge held that the bank was not obliged to volunteer that information in the circumstances. The successful point was the failure to explain the materially different terms in the document.
+4. **Do not describe Shidiak as unable to read or write any language.** The court found he could read Arabic but not English. It held that he did not qualify for the protection of the then Illiterates Protection Ordinance, which applied to a person unable to read or write in any language. This historical statutory discussion should not be presented as a statement of the current law.
+5. **The written guarantee was broader than a single £800 advance.** It covered sums then or later owed and included obligations arising where the customer was principal debtor, guarantor or surety, subject to the £3,500 principal cap plus interest. Explain the broad language without reading out the entire clause.
+6. **The judgment did not establish a general rule that all guarantees are invalid if a guarantor misunderstands them.** The result followed from the specific facts and the implied misrepresentation found by the court.
+7. **The court rescinded Shidiak's obligation under this document.** Do not say the borrower's debt was cancelled or that the bank lost its claim against the principal borrower. The decision concerned Shidiak's liability as surety.
+8. **Historical currency and terminology.** This is a 1963 judgment reported in the 1964 Northern Nigeria Law Reports. Use the historical date and citation accurately. It is not a current CBN rule or a modern statutory guarantee template.
+9. **Name discrepancy in the report.** The case title and narrative refer to Bank of West Africa Limited, while the reproduced printed guarantee form is addressed to Bank of British West Africa Limited. Preserve the case title as reported; if the guarantee form is shown, do not silently alter its printed wording.
+10. **Historical monetary values.** The £800 and £3,500 figures are historical case amounts, not modern naira equivalents. Do not convert them into current naira or imply a direct comparison with present-day loan sizes.
+11. **No interviews or reenactment claims.** The evidence is the reported judgment. Any illustrative reenactment or actor portrayal must be clearly identified as a reconstruction, not original footage or a recording of the parties.
+
+### Capture production checklist
+
+- [ ] Save the full NILDS law-report PDF in the source archive with retrieval date and URL.
+- [ ] Capture the report heading and case metadata on report page 96.
+- [ ] Capture the key guarantee wording on report page 97, including the broad liability language and £3,500 cap.
+- [ ] Capture the judge's factual findings on report pages 101–102.
+- [ ] Capture the legal distinction and implied-misrepresentation reasoning on report pages 102–104.
+- [ ] Capture the actual order and outcome on report page 105.
+- [ ] Clearly distinguish pleadings, witness testimony, judicial findings, legal reasoning and final order.
+- [ ] Build the £800-versus-£3,500 comparison from the report, then explain in plain language why the difference mattered.
+- [ ] Do not imply that the principal borrower's debt was cancelled.
+- [ ] Cite the case as 1964 N.N.L.R. 96 and give the judgment date as 25 July 1963.
+- [ ] Recheck whether later appellate decisions or current legislation affect how this historical decision should be described before publication.
+
 ## Source register
 
 1. CBN, *Consumer Protection Regulations* (2019): https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
