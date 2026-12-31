@@ -2,7 +2,7 @@
 
 **Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
 **Date:** 31 December 2026  
-**Status:** Opening and original Sections 1–8 plus closing were reviewed and accepted. Section 1 has since been corrected following the end-to-end audit and approved by the user on 31 December 2026. Corrected Sections 2–8 remain subject to staged user review. This is a working narration draft, not final recording copy and not approved for production.  
+**Status:** Opening and original Sections 1–8 plus closing were reviewed and accepted. Corrected Sections 1–5 have since been reviewed and approved by the user on 31 December 2026. Corrected Sections 6–8 remain subject to staged user review. This is a working narration draft, not final recording copy and not approved for production.  
 **Research scope:** Nigeria first.  
 **Runtime:** Not fixed; determine after narration and comprehension review.  
 **Editorial control:** Do not draft the next section until the current section has been reviewed and accepted. Preserve the conversational bridges and plain-language explanation standard.
@@ -431,17 +431,25 @@ It may also take lawful steps to recover the debt.
 
 But there is a difference between asking someone to repay a debt and using threats or intimidation to force payment.
 
-The regulations also require the financial institution to notify the customer of outstanding obligations before debt collection.
+The regulations also require the financial institution to notify the customer of outstanding obligations before debt collection begins.
 
 There are rules about contacting other people too.
 
-For example, a debt collector cannot simply turn your family, employer, neighbours or friends into targets of pressure because you owe a bank money.
+For example, a recovery agent cannot simply turn your family, employer, neighbours or friends into targets of pressure because you owe a bank money.
 
-The regulations restrict contact with these people, subject to limited permitted purposes.
+The regulations restrict what the institution can ask these people.
 
-There are also restrictions on the timing of recovery calls and personal visits.
+In general, it may contact them only for limited information, such as your employment status, telephone number or address.
 
-Debt-recovery calls or visits between 9 p.m. and 8 a.m. are prohibited without the customer's prior consent.
+There are exceptions where the person has guaranteed the loan or has consented to being contacted.
+
+But the institution cannot demand that your friends, relatives, employer or neighbours pay your debt merely because they know you.
+
+They can be required to pay under this arrangement only where they are your guarantors.
+
+There are also restrictions on the timing of recovery calls and personal contact.
+
+The institution must not make telephone or personal contact with you for debt recovery between 9 p.m. and 8 a.m. unless you gave prior consent.
 
 Why does this matter?
 
@@ -451,11 +459,13 @@ And what if the bank hires an outside recovery agent?
 
 The bank cannot simply escape responsibility by saying that the person harassing you is an independent agent.
 
-Under the regulations, the financial institution remains responsible for the conduct of its recovery agents.
+Under the regulations, the financial institution remains liable for the actions of agents it engages for debt collection.
 
 So, if you experience conduct that appears to violate these protections, keep the messages, call records and other relevant evidence.
 
-You can first make a formal complaint through the bank's complaint channel. Keep the complaint reference number and any response.
+You can first make a formal complaint through the bank's complaint channel.
+
+Keep the complaint reference number and any response.
 
 Where the applicable requirements are satisfied, you can escalate the complaint to the Central Bank of Nigeria.
 
@@ -465,19 +475,23 @@ Some borrowers fear that failing to repay a bank loan automatically means they c
 
 Is that really what happens?
 
-Ordinary inability to repay a loan is generally a contractual debt matter.
+The Nigeria Police Act 2020 addresses this directly.
 
-A borrower who cannot meet a repayment obligation does not automatically become a criminal simply because the loan remains unpaid.
+Section 32(2) says that a person shall not be arrested merely on a civil wrong or breach of contract.
+
+In simple terms, failing to meet a loan repayment obligation does not, by itself, make you a criminal or justify arrest.
 
 The bank may pursue lawful debt-recovery remedies, but criminal liability requires a separate legal basis.
 
-For example, if there is independently established fraud or another criminal offence connected with the transaction, that conduct may raise a criminal issue.
+For example, if there is evidence of independently criminal conduct, such as fraud connected with obtaining the loan, that may raise a separate criminal issue.
 
 But the mere fact that a borrower owes money is not, by itself, proof of fraud.
 
 That distinction is important.
 
-A bank has a right to pursue a genuine debt. A borrower also has rights against unlawful or abusive recovery practices.
+A bank has a right to pursue a genuine debt.
+
+A borrower also has rights against unlawful or abusive recovery practices.
 
 So far, we have looked at the money owed, the possibility of recovery from eligible accounts, credit records and the limits on debt collection.
 
@@ -700,6 +714,7 @@ Before you accept a bank loan or agree to guarantee someone else's loan, what ex
 - Section 1 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 2 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 3 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the GSI operational framework from the broader contractual undertaking and regulatory set-off process in the CBN's August 2019 circular, and includes the 2022 change to GSI attempt frequency with the relevant conditions preserved.
+- Section 5 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It clarifies fair debt-recovery requirements, limits on third-party contact and requests, permitted contact hours, financial-institution responsibility for collection agents, complaint evidence/escalation, and the distinction between civil breach of contract and independently criminal conduct. Verify the exact scope of CBN Regulation 5.5 and applicable complaint-escalation conditions before publication.
 - Section 4 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the CBN's CRMS from licensed private credit bureaus and adds the borrower's annual free-report and dispute rights under the Credit Reporting Act 2017. It distinguishes overdue instalments from contractual default, clarifies the seven-day default-charge rule is not a general recovery moratorium, and adds the CBN financial-difficulty engagement requirement. Its APR explanation now distinguishes the applicable CBN calculation methods, and its KFS explanation makes clear that the KFS is neither an offer of credit nor the loan contract.
 - The ₦500,000 illustration is hypothetical: ₦10,000 upfront fees deducted, ₦490,000 net proceeds, ₦75,000 interest and ₦575,000 scheduled repayments. The ₦85,000 difference is relative to net proceeds. Do not invent an APR for this example without a defined repayment schedule and the correct CBN formula.
 - The GSI explanation is intentionally qualified. Before final recording, verify current guideline wording, qualifying accounts, joint-account treatment, participating institutions and any amendments.
