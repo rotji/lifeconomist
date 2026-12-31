@@ -297,3 +297,40 @@ The original Official Gazette PDF was opened and the statutory text for sections
 - No persistent production image assets saved.
 - Visual capture, later-amendment/current-law check and legal review pending.
 - Batch status: **statutory text inspection complete; visual asset capture and final legal review pending**.
+
+
+
+## Batch 6 — Nigeria Police Act 2020: civil debt and arrest
+
+**Inspection date:** 31 December 2026  
+**Primary source:** *Nigeria Police Act 2020*, Official Gazette, Act No. 2, Gazette No. 148, Vol. 107, 21 September 2020. Publicly hosted Gazette PDF: https://sabilaw.org/wp-content/uploads/2020/11/Police-Act-2020-1.pdf  
+**Corroborating current-text check:** Consolidated online text labelled “Nigeria Police Act, 2020 (as amended by Nigeria Police (Amendment) Act, 2024)”: https://repo.podus.ai/laws/nigeria-police-act-2020-as-amended-by-nigeria-police-amendment-act-2024/  
+**Narration:** Section 5.  
+**Status:** Official Gazette page containing sections 31–38 text-inspected and visually rendered in the research session. Section 32(2) is on Gazette page A46 (PDF viewer page 23). The consolidated text labelled as amended in 2024 retains the same wording at section 32(2). Exact amendment Gazette and final legal-currentness review remain outstanding. No persistent production screenshot has been saved.
+
+### Verified provisions and interpretation
+
+1. **Section 32(2):** “A person shall not be arrested merely on a civil wrong or breach of contract.” Preserve the word **“merely”** in narration and on screen.
+2. **Section 31:** Where an alleged offence is reported, the Police are to investigate in accordance with due process and report findings to the relevant Attorney-General for legal advice.
+3. **Section 32(1) and section 38:** The Act continues to provide for arrest and investigation where a person is reasonably suspected of an offence. Therefore, the section 32(2) protection is not immunity from investigation or arrest for an independently alleged criminal offence.
+4. **Section 35:** A person arrested must generally be informed promptly of the reason and of the rights listed in the section, including the right to consult a legal practitioner and applicable access to free legal representation.
+5. **Section 36:** A person shall not be arrested in place of a suspect. This may be a useful adjacent protection, but it is not needed for the core narration unless the user approves an expansion.
+6. **Editorial boundary:** Non-payment or breach of a loan agreement, by itself, is a civil matter. Do not state that every allegation connected to a loan is necessarily civil. An allegation of fraud, forgery, obtaining by false pretence or another independently defined offence must be assessed on its own facts and legal elements; do not imply that a lender's label alone establishes an offence.
+7. **No overstatement:** The section does not prevent a lender from pursuing lawful civil debt-recovery remedies, nor does it determine whether a particular complaint is civil or criminal. That distinction depends on the facts and applicable law.
+
+### Capture status
+
+| Capture ID | Source anchor | Inspection result | Production asset status | Notes |
+|---|---|---|---|---|
+| POL-01 | Official Gazette title / Act identity | Gazette PDF opened; title and Gazette identity text-inspected | Pending | Gazette No. 148, Vol. 107, 21 September 2020; Act No. 2. |
+| POL-02 | Gazette page A46, section 32(2), PDF viewer page 23 | Original Gazette page visually rendered and operative text inspected | Pending | Keep the complete sentence and the word “merely” legible; include surrounding section 31 and 32 context. |
+| POL-03 | Gazette page A46–A48, sections 31, 32, 35 and 38 | Text inspected | Pending | Context for investigation, suspect rights and independently alleged offences. Use only if required to prevent overstatement. |
+
+### Current batch outcome
+
+- Official Gazette source and section 32(2) text: verified.
+- Visual inspection in research session: completed for Gazette page A46.
+- Consolidated text labelled as amended in 2024: same section 32(2) wording located.
+- Official 2024 amendment Gazette and authoritative current-law verification: pending.
+- Persistent production screenshot files: **0 verified**.
+- POL batch: **source inspection completed; asset capture and final legal-currentness check pending**.
