@@ -1,0 +1,328 @@
+# Episode 02 — Staged Narration Working Draft (v0.3)
+
+**Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
+**Date:** 31 December 2026  
+**Status:** Sections 1–4 below have been reviewed and explicitly accepted by the user in staged narration review. This is a working narration draft, not final recording copy and not approved for production.  
+**Research scope:** Nigeria first.  
+**Runtime:** Not fixed; determine after narration and comprehension review.  
+**Editorial control:** Do not draft the next section until the current section has been reviewed and accepted. Preserve the conversational bridges and plain-language explanation standard.
+
+## Accepted narration
+
+### Opening — the moment before accepting
+
+Imagine this.
+
+You need money urgently. Perhaps you want to pay school fees, expand your business, handle an emergency, or meet an important personal expense.
+
+You approach a bank and apply for a loan.
+
+After reviewing your application, the bank approves ₦500,000.
+
+You receive a message on your phone. The loan is ready. All you need to do is accept the offer.
+
+It may feel like the difficult part is over.
+
+But before you press that button, there is something important you need to understand.
+
+**What exactly are you agreeing to when you accept a bank loan?**
+
+Are you simply agreeing to return the money you borrowed?
+
+Or are you also accepting interest, fees, repayment conditions, and consequences that may affect you if something goes wrong?
+
+And what rights does the bank receive under that agreement?
+
+In this investigation, we will follow a loan from the moment it is offered to what may happen when the borrower cannot repay.
+
+But first, let's understand what the borrower is actually agreeing to pay.
+
+### Section 1 — What exactly are you agreeing to repay?
+
+Let's return to our example.
+
+A bank approves a loan of ₦500,000.
+
+At first glance, you might assume that you will receive ₦500,000 and simply pay it back over an agreed period, together with interest.
+
+But that is not always how the transaction works.
+
+Suppose the bank deducts ₦10,000 in fees before releasing the money.
+
+That means the loan amount recorded is ₦500,000, but the money that enters your account is only ₦490,000.
+
+Now suppose the interest charged over the agreed repayment period is ₦75,000.
+
+Your scheduled repayments would then add up to ₦575,000.
+
+Look at the difference.
+
+You received ₦490,000 in your account, but you are scheduled to repay ₦575,000.
+
+That is a difference of ₦85,000.
+
+Where does that difference come from?
+
+The first part is the ₦10,000 deducted before the money reached you. The second part is the ₦75,000 interest charged on the loan.
+
+This is why you should not look at a loan offer and focus only on the amount the bank says it has approved.
+
+You need to understand at least four things.
+
+First, **the loan amount**. This is the amount the bank agrees to lend you.
+
+Second, **the amount you will actually receive**. This is what enters your account after any deductions.
+
+Third, **the interest and other charges**. Interest is the price you pay for using the bank's money. Other charges may include management fees, insurance premiums, or other costs specified in the offer.
+
+And fourth, **the total amount you are expected to repay**, including the dates and amounts of the instalments.
+
+These are not interchangeable figures. Each tells you something different about the loan.
+
+But there is another term you may encounter when comparing loan offers: **APR**, or Annual Percentage Rate.
+
+APR is intended to express the annualised cost of borrowing, taking relevant interest and charges into account under the applicable calculation method.
+
+Why does that matter?
+
+Imagine two banks offer you loans with the same advertised interest rate. One loan has additional charges, while the other has fewer charges.
+
+Looking at the interest rate alone may make the offers appear similar, even though their overall costs are different.
+
+APR can help you compare the cost of borrowing more fairly. But you should still examine the actual repayment schedule and the individual charges. Do not assume that one number tells you everything.
+
+So, before accepting a loan, ask the bank for its **Key Facts Statement**, commonly called the KFS.
+
+The KFS is a document designed to help you understand the important features and costs of the loan before you commit.
+
+Read it carefully.
+
+Check the amount being offered, the interest rate, the fees, the repayment period, the instalments, the total repayment amount, and what happens if you miss a payment.
+
+Then compare those details with the actual loan agreement.
+
+The KFS helps you understand the offer. The agreement contains the contractual terms you are accepting. Do not assume that reading one means you can ignore the other.
+
+And if something is unclear, ask the bank to explain it before you sign or accept digitally.
+
+Because once you accept the loan, you are not merely receiving money.
+
+**You are entering an agreement that creates obligations for you and gives the bank rights under the contract and applicable law.**
+
+Now that we understand what the loan may cost, we need to examine another question.
+
+What happens when the borrower cannot make a repayment?
+
+### Section 2 — What happens when you cannot repay?
+
+Let's continue with our ₦500,000 loan.
+
+Imagine that you have accepted the offer, received the money, and started making your monthly repayments.
+
+For the first few months, everything goes well.
+
+Then something changes.
+
+Perhaps your business loses customers. Your salary is delayed. An unexpected expense comes up. Whatever the reason, the repayment date arrives, but you do not have enough money to pay.
+
+What happens now?
+
+The first thing to understand is that missing a repayment does not automatically mean the bank can do anything it wants.
+
+Your loan agreement should explain when each payment is due, what happens when a payment is missed, and what charges may apply.
+
+Let's look at how this can develop.
+
+**First, the repayment becomes overdue.**
+
+Suppose your monthly instalment is ₦50,000 and the due date passes without payment.
+
+You now have an outstanding payment.
+
+The bank may contact you to remind you that the payment is due or overdue. You should not ignore that communication. If you are experiencing financial difficulty, contact the bank and find out whether any repayment arrangement is available.
+
+**Second, default charges may become relevant.**
+
+A default charge is an additional amount that may be imposed when a borrower fails to meet a repayment obligation, subject to the contract and applicable regulations.
+
+But there are rules about how financial institutions communicate these charges.
+
+Under the Central Bank of Nigeria's 2019 Consumer Protection Regulations, a deposit money bank must notify the consumer within three days from the first day of default that a default charge will apply after seven days from the date the obligation became due.
+
+The regulation also requires the default charge to be shown separately from interest.
+
+Why is that distinction important?
+
+Because interest and default charges are not the same thing.
+
+Interest is the cost of borrowing under the loan arrangement. A default charge relates to failing to meet an obligation when it is due.
+
+You should be able to identify what you are being charged for, rather than seeing unexplained amounts added to your outstanding balance.
+
+**Third, the unpaid obligation may remain outstanding and affect the rest of the loan.**
+
+If you miss one instalment and do not resolve the situation, the amount you owe may continue to accumulate according to the agreement and applicable rules.
+
+Depending on the contract, repeated missed payments may trigger further consequences, including the lender treating the loan as being in default and beginning recovery procedures.
+
+This is why you should not assume that missing one payment simply means you can add it to the end of the loan whenever you are ready.
+
+You need to understand what your agreement says.
+
+And if you cannot pay, communicate with the bank early. Ask what options are available, what the revised terms would be, and whether any proposed arrangement will create additional costs.
+
+But there is another important question.
+
+When a borrower fails to repay, does the bank have to wait for that borrower to bring the money back?
+
+Or can it recover the outstanding loan from money the borrower holds in another bank?
+
+That brings us to a particularly important feature of Nigeria's banking system.
+
+### Section 3 — Can the bank recover your loan from another bank account?
+
+Let's return to our borrower.
+
+You took a loan from Bank A.
+
+But perhaps you also have a savings account with Bank B. You may even have another account with a different participating financial institution.
+
+Now you have defaulted on your loan.
+
+Can Bank A recover the money from those other accounts?
+
+In Nigeria, there is a mechanism designed to make this possible in certain circumstances.
+
+It is called the **Global Standing Instruction**, or GSI.
+
+The Central Bank of Nigeria introduced the GSI framework to help financial institutions recover qualifying outstanding loans from eligible accounts linked to a borrower's Bank Verification Number, commonly called a BVN.
+
+Let's break that down.
+
+Your BVN is a unique identification number used across the Nigerian banking system.
+
+Under the GSI framework, a borrower gives a written or digital mandate authorising the recovery process.
+
+If the borrower defaults and the conditions in the guidelines are met, the lending institution can initiate a GSI recovery request through the system.
+
+The system can then identify eligible BVN-linked accounts held with participating financial institutions and recover qualifying amounts from available funds, subject to the guidelines.
+
+So, imagine you borrowed from Bank A but keep some money in Bank B.
+
+If the GSI conditions are satisfied, the recovery process may reach eligible funds in that Bank B account.
+
+This is why taking a loan from one bank does not necessarily mean that only the money in your account with that bank is relevant to recovery.
+
+But we need to be precise.
+
+GSI does not mean that a bank has unrestricted access to every account you own.
+
+There are conditions and limits.
+
+The guidelines treat GSI as a last-resort recovery mechanism. The borrower must have provided the required mandate, the loan must qualify, and the recovery must follow the prescribed process.
+
+The amount recoverable is also limited by the GSI rules. It covers qualifying outstanding principal and accrued interest, not penal charges.
+
+The guidelines also contain provisions about eligible accounts, including certain joint accounts. So, you should not assume that every account arrangement is automatically protected or automatically available for recovery. The applicable eligibility rules matter.
+
+Why should you care about this before accepting a loan?
+
+Because the money you keep in another participating bank may not be completely separate from your borrowing obligations.
+
+If you default, funds in eligible accounts may be used to recover the qualifying debt.
+
+And this leads to an important distinction.
+
+GSI is not simply the same thing as a bank deducting money from an account you hold with that same bank under a contractual right of set-off.
+
+They are different recovery mechanisms, with different legal and operational foundations.
+
+So, when you take a loan, you should understand the mandate you are giving and the recovery rights that may apply if you fail to repay.
+
+But recovering money is only one possible consequence of default.
+
+There is another consequence that may follow you even after the immediate repayment problem has passed.
+
+**Can a loan default affect your ability to borrow money in the future?**
+
+### Section 4 — Can a loan default affect your ability to borrow again?
+
+Imagine that our borrower eventually settles the outstanding loan.
+
+The bank has recovered its money, and the loan is no longer outstanding.
+
+Does that mean the matter is completely over?
+
+Not necessarily.
+
+There is another part of the banking system that borrowers need to understand: credit reporting.
+
+When you borrow money from a financial institution, information about that credit facility and how you repay it may be reported to credit information systems.
+
+This information can form part of your credit history.
+
+Think of your credit history as a record of your borrowing behaviour.
+
+It may show the loans you have taken, how much you owe, whether repayments were made as agreed, and whether any obligations became overdue or remained unpaid.
+
+Why does this matter?
+
+Because when you apply for another loan, a lender may examine your credit information as part of deciding whether to lend to you.
+
+Let's say two people apply for the same loan.
+
+The first person has a record of making repayments as agreed.
+
+The second has a history of missed repayments and unresolved defaults.
+
+The lender may consider those records when assessing the risk of lending to each person.
+
+This does not mean the first person is guaranteed approval or the second person is automatically rejected.
+
+The lender may also consider income, existing debts, employment or business circumstances, the amount requested, and its own lending policy.
+
+But your repayment history can influence that decision.
+
+Now, there are two important credit information systems in Nigeria that we should distinguish.
+
+The first is the **Credit Risk Management System**, commonly called CRMS, operated by the Central Bank of Nigeria.
+
+The second is the system of licensed private credit bureaus.
+
+These are not the same institution.
+
+CRMS is a central credit-risk information system used by the Central Bank and participating financial institutions under the applicable framework.
+
+Credit bureaus collect and maintain credit information and provide credit reports to authorised users, subject to the relevant rules.
+
+A credit report is not necessarily the same thing as a credit score.
+
+A report contains information about your credit accounts and repayment history.
+
+A score is a numerical assessment produced using a particular scoring method. Different providers may use different models.
+
+So, do not assume that every credit report automatically gives you one universal score that every bank must use.
+
+What should you take away from this?
+
+A loan is not only about the money you receive today.
+
+Your repayment behaviour may become part of the information lenders consider when you need credit again.
+
+That is why you should take repayment dates seriously, check your credit information when appropriate, and challenge inaccurate information through the proper channels.
+
+But credit records are not the only concern when a borrower defaults.
+
+We still need to understand something more immediate.
+
+**When a bank wants its money back, how far is it legally allowed to go?**
+
+## Review record and next steps
+
+- Opening and Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026.
+- The ₦500,000 illustration is hypothetical: ₦10,000 upfront fees deducted, ₦490,000 net proceeds, ₦75,000 interest and ₦575,000 scheduled repayments. The ₦85,000 difference is relative to net proceeds. Do not invent an APR for this example without a defined repayment schedule and the correct CBN formula.
+- The GSI explanation is intentionally qualified. Before final recording, verify current guideline wording, qualifying accounts, joint-account treatment, participating institutions and any amendments.
+- The CBN 2019 Consumer Protection Regulations remain the cited baseline in this draft; check for later final instruments before publication.
+- Credit reporting narration distinguishes credit history, credit report, credit score, CRMS, private bureaus and lender assessment. Recheck current operational details and relevant legal provisions before publication.
+- Next narration section to draft: **How far can a bank go to recover its money?** Explain fair debt recovery, prohibited conduct and contact restrictions, recovery agents' accountability, and the distinction between ordinary inability to repay and independently established criminal conduct. Follow with the separate collateral/guarantee section and the Shidiak case.
+- This file is a working narration record, not a final legal opinion, recording script or production approval.
