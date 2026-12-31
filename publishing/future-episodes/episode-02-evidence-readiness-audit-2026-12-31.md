@@ -136,3 +136,20 @@ The evidence log now records direct CBN public-web copies of:
 These strengthen the CRMS primary-source trail. However, the attached full 2017/2018 operative guideline texts still need retrieval and inspection; the 2022 one-page circular needs a saved, visually reviewed capture if selected for production. The National Credit Reporting System Regulation 2019 has not yet been obtained as a clean official instrument. The current CBN list naming the three licensed bureaux remains outstanding. The legacy ₦1 million threshold on the CBN webpage and the two-bureau rule remain excluded from narration pending reconciliation against current, publication-cleared operative sources.
 
 No new recording or editing clearance is granted by this source retrieval.
+
+
+## CRMS primary-source review update (31 December 2026)
+
+The full public CBN 2017 redesigned CRMS guideline and the public 24 May 2022 OFI enrolment circular have now been text-inspected. The 2017 guideline directly states that:
+- CRMS is provided by the CBN and is distinct from private credit bureaux;
+- rendition occurs before disbursement after approval, without dictating the bank's lending decision;
+- all credit by way of loans and advances is reported with no upper or lower limits;
+- the reporting institution is responsible for data accuracy and borrower disputes begin with that institution.
+
+The 2022 public circular applies the 2017 and 2018 guidelines to all OFIs and confirms enforcement of the OFI submit-before-disbursement requirement from 1 August 2022.
+
+**Threshold correction:** the CBN public CRMS webpage's ₦1 million threshold conflicts with the 2017 guideline's “no upper or lower limits” provision. The threshold is excluded from the narration and should be treated as stale for this issue unless a later operative amendment proves otherwise.
+
+**Still outstanding:** a persistent visual capture of the 2017/2022 PDFs if needed for the production evidence pack; clean public copy of the 2018 additional guideline; official National Credit Reporting System Regulation 2019; current official names/licence list for the three private bureaux; 2025/2026 confirmation of the two-bureau report procurement rule; later amendments/current-law review; and publication clearance for confidentially marked materials. The research log contains the full source-by-source notes and links.
+
+No production capture batch was created in this review. This improves source confidence but does not authorise recording/editing.
