@@ -2,7 +2,7 @@
 
 **Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
 **Date:** 31 December 2026  
-**Status:** Sections 1–4 below have been reviewed and explicitly accepted by the user in staged narration review. This is a working narration draft, not final recording copy and not approved for production.  
+**Status:** Opening and Sections 1–7 have been reviewed and explicitly accepted by the user in staged narration review. Section 8 and closing are drafted and awaiting review. This is a working narration draft, not final recording copy and not approved for production.  
 **Research scope:** Nigeria first.  
 **Runtime:** Not fixed; determine after narration and comprehension review.  
 **Editorial control:** Do not draft the next section until the current section has been reviewed and accepted. Preserve the conversational bridges and plain-language explanation standard.
@@ -622,3 +622,118 @@ Before you accept a bank loan or agree to guarantee someone else's loan, what ex
 - Section 7 presents the Jos decision as a fact-specific case: Shidiak's understanding of a limited £800 one-month guarantee differed from the wider written guarantee; the manager knew of the misunderstanding and failed to explain the material difference; the court found implied misrepresentation and set the guarantee aside as between Shidiak and the bank. Do not generalise the judgment into an automatic defence for all guarantors or claim that inability to read English alone invalidated this guarantee. Recheck the original report and exact legal terminology before recording.
 - Next narration section: a practical pre-signing checklist and closing that brings the viewer back to the opening loan offer. Keep the checklist actionable and avoid presenting it as legal advice or a guarantee of outcomes.
 - This file is a working narration record, not a final legal opinion, recording script or production approval.
+
+
+### Section 8 — Before you sign: what should you check?
+
+Let's return to where we started.
+
+You need money. You apply for a bank loan. The bank approves ₦500,000, and the offer is waiting on your phone.
+
+Now you understand that accepting the loan means more than receiving money and promising to pay it back.
+
+So, before you press that button or sign the agreement, what should you check?
+
+Let's go through it.
+
+**First: How much am I actually receiving?**
+
+Do not look only at the approved loan amount.
+
+Check whether the bank will deduct management fees, insurance premiums or other charges before releasing the money.
+
+Make sure you know the amount that will actually enter your account.
+
+**Second: What is the full cost of this loan?**
+
+Check the interest rate, all applicable fees, the repayment period and the total amount you are expected to repay.
+
+Ask for the Key Facts Statement.
+
+Understand the APR and how it has been calculated.
+
+And do not compare loans using only their advertised interest rates.
+
+**Third: When must I repay, and what happens if I miss a payment?**
+
+Check every repayment date and the amount due.
+
+Understand how default charges work, when they may apply and how they will be communicated to you.
+
+Do not assume that you can change the repayment dates simply because your circumstances change.
+
+**Fourth: What recovery rights am I authorising?**
+
+Understand the loan agreement and any mandate you are asked to give.
+
+In particular, know whether the Global Standing Instruction applies to your facility and what eligible accounts and funds may be reached if you default.
+
+Do not sign a mandate you do not understand.
+
+**Fifth: What happens to my credit history if I fail to repay?**
+
+Understand that your repayment behaviour may be reported and may influence future lending decisions.
+
+Ask how you can access your credit information and challenge errors.
+
+**Sixth: Am I providing collateral?**
+
+If you are using a vehicle, equipment or another asset as security, understand the conditions under which the lender may enforce that security.
+
+Ask how the asset may be valued and sold, how the proceeds will be applied, and whether you could still owe money if the sale does not cover the outstanding debt.
+
+**Seventh: Am I signing as a guarantor?**
+
+If you are guaranteeing someone else's loan, understand the exact amount, the scope and duration of the guarantee, and the circumstances in which the bank can demand payment from you.
+
+Do not rely only on what the borrower or bank officer tells you. Read the actual guarantee document.
+
+And if you do not understand a term, ask for an explanation and consider getting independent professional advice before signing.
+
+There is one final point.
+
+Do not allow the pressure of an urgent financial need to make you skip the documents.
+
+Ask for the Key Facts Statement and the draft agreement.
+
+Take time to read them.
+
+Under the CBN's 2019 Consumer Protection Regulations, there are provisions concerning pre-contract disclosure, time to review a draft contract and a cooling-off period after signing, subject to the applicable conditions and any permitted waiver.
+
+Understand how those provisions apply to your particular loan.
+
+If the bank cannot clearly explain the costs, obligations and consequences, do not pretend you understand them just to complete the transaction.
+
+A loan may help you solve a real problem.
+
+But you should know what you are accepting before you take that money.
+
+Because the most important question is not simply:
+
+**How much is the bank willing to lend me?**
+
+It is:
+
+**Do I understand what I am agreeing to repay, what I am putting at risk, and what the bank can lawfully do if I cannot pay?**
+
+That is what you should know before you sign.
+
+## Closing
+
+A bank loan can provide an opportunity, meet an urgent need, or help you move forward.
+
+But every loan comes with obligations.
+
+Before you accept one, understand the cost, the repayment conditions, the recovery rights and the risks.
+
+And if you are guaranteeing someone else's loan, remember that you may be accepting a responsibility that is not yours to spend, but may become yours to repay.
+
+**Read before you sign. Understand before you commit.**
+
+This is Lifeconomist — the intelligence behind the decisions that shape our financial lives.
+
+## Section 8 and closing — review status
+
+- Drafted and added to this working file on 31 December 2026.
+- Awaiting the user's explicit review and acceptance.
+- Pre-contract disclosure, draft-review period and cooling-off wording requires final verification against the applicable binding CBN instrument and its conditions before recording.
