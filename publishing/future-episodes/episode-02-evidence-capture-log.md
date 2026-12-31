@@ -204,3 +204,47 @@ The CBN's *Monetary, Credit, Foreign Trade and Exchange Guidelines for Fiscal Ye
 - Persistent production image files saved in repository: **0 verified**.
 - Asset register: **not yet populated with saved files**.
 - Set-off batch: **text inspection complete; visual capture and final current-status/legal review pending**.
+
+
+## Batch 4 — Credit Reporting Act 2017, CRMS and CBN Credit Bureau Guidelines
+
+**Inspection date:** 31 December 2026  
+**Act copy:** PLAC-hosted *Credit Reporting Act 2017*: https://placng.org/i/wp-content/uploads/2019/12/Credit-Reporting-Act-2017.pdf  
+**CBN CRMS overview:** https://www.cbn.gov.ng/supervision/crms.html  
+**CBN Rule Book Volume I:** https://www.cbn.gov.ng/out/2020/fmd/cbn%20rule%20book%20volume%201.pdf  
+**Additional current-period evidence:** CBN Monetary, Credit, Foreign Trade and Exchange Guidelines 2024/2025; CBN Financial Stability Report, December 2025 edition (published in 2026).
+
+The PLAC-hosted Act PDF was opened and its extracted text inspected through sections 1–13 and the interpretation provisions. CBN's CRMS webpage was opened. The relevant CBN Rule Book section 10.1–10.4 was located and text-inspected. No persistent source-page images have been saved.
+
+| Capture ID | Source anchor | Inspection result | Production asset status | Key finding |
+|---|---|---|---|---|
+| CRA-01 | Act title, explanatory memorandum, section 1 | Text inspected | Pending | Framework for credit reporting and licensing/regulation of credit bureaus; objectives include reliable information, privacy, risk management and responsible credit. |
+| CRA-02 | Sections 2–4 | Text inspected | Pending | Credit bureau operation requires CBN licence. CRMS retains regulatory/prudential functions; private bureaus may request CRMS and other public-registry data and include it in reports. |
+| CRA-03 | Sections 5–7 | Text inspected | Pending | Credit information retention is at least six years from the statutory reference point, then archived for a further ten years. Credit application assessment is a permissible purpose. |
+| CRA-04 | Section 9(1)–(6) | Text inspected | Pending | One free credit report per year; challenge accuracy within 15 working days of receiving the report; where an application/transaction is declined based on report information, reasons and a free report must be provided within 15 working days. Privacy/confidentiality is the starting rule but has statutory exceptions. |
+| CRA-05 | Sections 12–13 | Text inspected | Pending | Credit users must use reports for permissible purposes and provide bureau contact details where a report underlies a denial. Written accuracy complaints go to provider or bureau; investigation/outcome within 10 working days; if unresolved, referral to CBN within up to 3 working days; CBN has 10 working days; dissatisfied party may go to court. Information must be marked “under dispute” during investigation/resolution. |
+| CRMS-01 | CBN CRMS webpage, Background/Objectives | Opened and text inspected | Pending | CBN describes CRMS as a central database supporting credit appraisal and regulatory functions. Its public webpage states a ₦1m reporting threshold; do not use that threshold in narration without checking the currently controlling circular. |
+| CRMS-02 | CBN Rule Book Volume I, section 10.1–10.4 | Text inspected | Pending | CRMS remains a public registry for regulatory functions and shares information with licensed private credit bureaus, which may include it in credit reports. |
+| CRMS-03 | CBN 2024/2025 Monetary/Credit Guidelines, section 3.3.8 | Search-result text inspected | Pending | Confirms continued reference to the Credit Reporting Act 2017 and National Credit Reporting System Regulation 2019; requires at least two bureau reports in specified lending/review cases in addition to CBN CRMS. |
+| CRMS-04 | CBN Financial Stability Report, December 2025, credit bureau section | Search-result text inspected | Pending | CBN reported three licensed credit bureaus during the review period. This is a dated snapshot, not a timeless claim. |
+
+### Mechanism and accuracy findings
+
+1. **CRMS and private bureaus are not the same system.** CRMS is CBN's regulatory/prudential credit-information system. The Act allows private bureaus to request CRMS and other public-registry information and include it in reports.
+2. **A bureau compiles and supplies information; it does not decide creditworthiness.** Section 3(3)(a) says a bureau shall not offer an opinion on a data subject's creditworthiness when issuing a report. Lenders and other authorised users make decisions for permissible purposes.
+3. **A default does not automatically create a universal ban on future credit.** Credit application assessment is a permissible purpose, and the report can influence a lender's decision. Avoid claiming that every default automatically blocks every future loan.
+4. **The two 15-working-day rights are distinct:** (a) the borrower must contest report accuracy within 15 working days after receiving the report; (b) if an application/transaction is declined based on report information, the user must give reasons and a free report within 15 working days.
+5. **The dispute timetable is different:** provider/bureau 10 working days to investigate and communicate; if unresolved, referral to CBN within up to three working days; CBN 10 working days to resolve. The report information must be marked as under dispute during the process.
+6. **Retention is not a simple six-year blacklist.** The Act says not less than six years from the statutory reference point, followed by archive for a further ten years. Do not say all defaults disappear exactly six years later.
+7. **Consent is not an absolute yes/no.** The Act sets privacy/confidentiality as a starting point but contains exceptions and permissible-purpose/data-exchange routes. Avoid saying either that consent is always required or that lenders can access everything without it.
+8. **Avoid the ₦1m CRMS threshold in narration for now.** The CBN webpage gives that threshold, but the currently applicable reporting requirements need to be checked against later circulars and guidelines.
+
+### Current-status caveats
+
+- CBN's 2024/2025 guidance continued to refer to the 2017 Act and 2019 National Credit Reporting System Regulation. This confirms reference during that period, not absence of later instruments.
+- CBN's December 2025 Financial Stability Report (published in 2026) reported three licensed bureaus in its review period. Recheck before naming bureaus or stating a current count.
+- The CRMS webpage includes historical and operational information; use it as context, not as a substitute for controlling instruments.
+- Compare the PLAC-hosted Act copy against an official Gazette/current legal copy and verify amendments and the 2019 National Credit Reporting System Regulation before publication.
+- No persistent production image assets have been saved.
+
+**Batch status:** Act and CBN source text inspection complete; visual capture, official-copy comparison, and final current-status review pending.
