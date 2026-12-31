@@ -159,3 +159,64 @@ Targeted evidence audit completed on 31 December 2026 and recorded in the resear
 - actual read-through and runtime check.
 
 No visual asset commissioning or final production until the complete narration is approved.
+
+
+## 13. Corrected teaching sequence after completed evidence audit (31 December 2026)
+
+This section controls the next narration pass and supersedes any earlier sequence notes that conflict with it. The research log contains the detailed source-by-source audit.
+
+### Teaching sequence and transitions
+
+**Opening — the moment before acceptance**
+- Keep the selected opening and central question.
+- Establish that accepting credit creates a contractual obligation; do not imply that every bank agreement is identical.
+
+**Section 1 — What exactly are you agreeing to repay?**
+- Begin with the repayment promise and a realistic borrower situation.
+- Separate approved principal, amount actually disbursed, interest, fees/insurance, scheduled total repayment and repayment dates.
+- Introduce APR only after the viewer understands the naira cashflows. Explain it as an annualised comparison measure using the applicable CBN method; do not use an invented monthly-rate-times-12 calculation.
+- Explain that the CBN KFS is a pre-contract summary/comparison aid, expressly not the offer or contract. The signed agreement and incorporated documents govern the specific facility.
+- Show that scheduled repayment figures may exclude contingent charges such as late-payment fees.
+- Transition: once the borrower knows what must be paid and when, what happens if a payment is missed?
+
+**Section 2 — What happens when a payment is missed?**
+- Use one continuing hypothetical borrower, with clearly labelled illustrative facts.
+- Explain the difference between a payment due date, a missed instalment/arrears and default as defined by the relevant contract and applicable rules. Do not treat these as interchangeable.
+- Explain default charges and the CBN notice timing accurately: for deposit money banks, the relevant notice is within three days from the first day of default and the charge applies after seven days from the due date; the Regulations set a different timeline for other covered institutions. Keep default charges separate from interest.
+- Explain fair debt recovery: notice, courteous and non-harassing conduct, restrictions on inappropriate third-party contact and timing, and the institution's responsibility for its agents. Do not imply legitimate recovery contact is prohibited.
+- Explain credit reporting as a separate process: credit report/history, score and lender's own assessment are not the same. Settlement updates the current status but does not automatically erase accurate historical late-payment information; inaccurate data can be disputed.
+- Keep ordinary inability to repay distinct from a separate criminal offence.
+- Transition: default may lead to recovery. What money or property can the lender have rights over?
+
+**Section 3 — What money or property could be at risk?**
+Teach the mechanisms separately and compare only after each is understood:
+1. **Collateral:** a security interest over an identified asset. For movable assets, explain that enforcement is subject to the security agreement and the STMA 2017 process, including applicable notice/recovery/disposal safeguards; possession is not automatically taken after one missed instalment. A sale may leave a shortfall still owed.
+2. **Guarantee:** a personal promise to answer for another person's debt within the actual guarantee's scope. Explain maximum amount, interest/costs, duration, future facilities and demand conditions. A personal guarantee does not by itself automatically create a security interest over a named car or house.
+3. **Account recovery / set-off / GSI:** distinguish contractual set-off and the broad 2019 CBN circular from the later operational GSI framework. Do not reduce the distinction to “same bank versus other bank.” Explain mandate, BVN, qualifying accounts, participating institutions, last-resort status and eligible amount under the GSI Guidelines; exclude penal charges from GSI recovery. Product-specific direct debit, salary domiciliation and set-off clauses must be checked individually.
+- Transition: these are not abstract legal terms; a real Nigerian judgment shows why the exact words and the signer's understanding matter.
+
+**Section 4 — What the Shidiak case teaches (integrated case study)**
+- Present *John Shidiak v Bank of West Africa Limited* as a specific historical guarantee dispute decided in Jos, not a typical or universal bank practice.
+- State that Shidiak believed he was guaranteeing an additional £800, while the document contained a materially wider guarantee up to £3,500 plus specified interest/charges. The bank manager knew Shidiak could not read English and did not explain the wider terms.
+- Explain the court's actual reasoning and outcome: implied misrepresentation in those circumstances; Shidiak was not bound by the guarantee and his surety obligation was rescinded.
+- Preserve the limits: the decision did not establish that all guarantees are invalid if a person cannot read English, nor a general duty to volunteer every fact about the borrower's existing overdraft.
+- Use the case to demonstrate why a guarantor should obtain and understand the complete document, not as an allegation against banks generally.
+
+**Section 5 — Before you accept: a practical review**
+- Read the KFS and the full agreement together; identify incorporated schedules, mandates and security documents.
+- Use the CBN review/cooling-off protections accurately: at least two days for draft review unless waived in writing; three working days after signing for cooling off, subject to written waiver and the regulation's conditions.
+- Check the amount actually received, total scheduled repayment, APR and calculation basis, instalment dates, variable-rate terms and contingent default charges.
+- Check collateral, guarantee, set-off, GSI, direct debit and salary-domiciliation wording separately.
+- Ask about early liquidation, noting the CBN restriction on early-liquidation fees for consumer and SME loans with variable interest rates; do not generalise this rule to all loan types/rate structures.
+- If acting as guarantor, include rights to periodic loan-performance updates and a free discharge letter within five business days after liquidation, as provided in the Regulations.
+- Keep copies, ask for unclear terms in writing, use the institution's complaint process and escalate to CBN where the regulatory eligibility conditions are met.
+- Close by returning to the central question: signing is a decision to accept specific obligations and give specified rights, not merely a way to receive cash.
+
+### Continuity and teaching controls
+- Use one fictional borrower and one coherent loan scenario where practical; introduce other people only when a guarantee or third-party collateral requires them.
+- Do not repeat the same definition in multiple sections. Briefly recall a concept only when it is needed to understand a new consequence.
+- Avoid a disconnected list of legal mechanisms. Explain each mechanism through the borrower's situation, then compare them.
+- Every technical term is defined at first use. Every legal claim is tied to the applicable jurisdiction and source.
+- Do not put a full legal lecture into narration. Keep technical detail in source notes or on-screen citations where it would overload speech.
+- Do not script all sections at once. Draft one section, read it for clarity and spoken rhythm, obtain user approval, then proceed.
+- The completed evidence audit is the factual foundation; it is not a legal opinion and must be rechecked for currentness before publication.
