@@ -545,3 +545,39 @@ Two selected pages were rendered at 160 DPI and opened for full-resolution visua
 - This capture verifies the supplied 2020 Gazette copy, not the current consolidated state of the law. The 2024 amendment/current-law check remains open.
 
 **Status:** 2 persistent PNG assets created and visually reviewed. Nigeria Police Act production-capture batch 1 completed. Current-law and publication-use checks remain open.
+
+
+## Batch — Credit Reporting Act 2017 scan: selected-page production captures
+
+**Capture date:** 31 December 2026  
+**Source file:** User-uploaded `Credit-Reporting-Act-2017.pdf` (16-page scan; sourced by the user from the PLACNG-hosted copy).  
+**Local output directory:** `/mnt/data/lifeconomist-episode02-cra-captures/`  
+**Download package:** `/mnt/data/lifeconomist-episode02-cra-evidence-captures.zip`
+
+Seven selected pages were rendered at 160 DPI (1325 × 1869 pixels) and visually reviewed at full resolution:
+
+| Asset | PDF physical page (1-based) | Printed page | Content | Saved file | Review |
+|---|---:|---|---|---|---|
+| CRA-01 | 5 | — | Sections 4–6: CRMS relationship, retention and bureau obligations | `CRA-01.png` | Passed; scan mark crosses section 6(1)(a) |
+| CRA-02 | 6 | — | Sections 7–8: permissible purposes and CBN powers | `CRA-02.png` | Passed; scan mark crosses section 7(2)(i) |
+| CRA-03 | 7 | — | Section 9: confidentiality, disclosure and consent framework | `CRA-03.png` | Passed |
+| CRA-04 | 8 | — | Section 9(6), sections 10–12: annual free report, dispute/decline rights and user obligations opening | `CRA-04.png` | Passed |
+| CRA-05 | 9 | — | Sections 12–13: credit-information-user responsibilities and dispute process | `CRA-05.png` | Passed |
+| CRA-06 | 10 | — | Section 13 continuation: disputed-data marking and liability | `CRA-06.png` | Passed |
+| CRA-07 | 15 | — | Clerk's certification page | `CRA-07.png` | Passed |
+
+### Source identity and limits
+
+The scan's main instrument labels itself **“Credit Reporting Act, 2017 — A Bill”**. Its final certification page states that it is a true copy of the Bill passed by both Houses, dated 26 May 2017. This uploaded copy is useful for page-level research and capture, but it is not by itself proof of Federal Gazette publication or current consolidated legal status. It must be compared with an authoritative enacted/Gazetted copy and checked for subsequent amendments before final publication.
+
+The scan has visible horizontal strike-through/scan marks across portions of pages 5–10. These marks must not be interpreted as legislative deletions without comparison to a clean authoritative copy. PDF page 16 is an appended schedule relating to the Secured Transactions in Movable Assets Bill and was not treated as part of this Act capture.
+
+### Editorial content checks
+
+- Section 4 describes the CRMS as continuing to perform regulatory and prudential functions on behalf of the CBN; it also allows a credit bureau to request information from CRMS and other public registries.
+- Section 7 lists permissible purposes for accessing credit information, including credit applications, guarantor assessment, review/renewal/restructuring/monitoring of facilities, debt collection/enforcement and data-subject validation.
+- Section 9(6) provides for one free credit report per year; a data subject contesting accuracy must do so within 15 working days of receiving the report; where an application is declined based on a report, the user must be told the reason within 15 working days and receive a copy without extra cost.
+- Section 13 provides an institution/provider/bureau complaint path, investigation and communication within 10 working days, and referral to the Bank where unresolved within the specified period. The narration must preserve the statute's exact sequence and avoid collapsing separate deadlines.
+- The Act's text distinguishes the CBN's CRMS from licensed private credit bureaus. Do not present them as one database or one institution.
+
+**Status:** Seven persistent PNG captures created and visually reviewed. Page-level capture complete for this uploaded scan. Authoritative enacted-text comparison, current-law check, later rules/directives reconciliation and publication-use review remain open.
