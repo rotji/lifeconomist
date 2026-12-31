@@ -334,3 +334,37 @@ The original Official Gazette PDF was opened and the statutory text for sections
 - Official 2024 amendment Gazette and authoritative current-law verification: pending.
 - Persistent production screenshot files: **0 verified**.
 - POL batch: **source inspection completed; asset capture and final legal-currentness check pending**.
+
+
+
+## Batch 7 — John Shidiak v Bank of West Africa Ltd: source-access checkpoint
+
+**Checkpoint date:** 31 December 2026  
+**Case:** *John Shidiak v Bank of West Africa Ltd*, (1964) N.N.L.R. 96; Jos High Court, Suit JD/88/1962; judgment dated 25 July 1963.  
+**Previously mapped report:** NILDs repository scan, https://ir.nilds.gov.ng/bitstream/handle/123456789/832/144.pdf?isAllowed=y&sequence=1#page=194
+
+### Existing research record (not newly re-verified in this checkpoint)
+
+The previously prepared research record describes these facts and outcome:
+- Shidiak understood that he was guaranteeing an additional £800 advance.
+- The written guarantee contained a broader obligation, with a principal cap of £3,500 plus interest and costs.
+- He could read Arabic but not English; the bank manager knew or realised that he did not understand the wider written terms and did not explain them.
+- The court treated the manager's omission as an implied misrepresentation in the circumstances and rescinded Shidiak's obligation as surety under that guarantee.
+- The borrower's original debt was not cancelled.
+- The decision is fact-specific; it is not a general rule that every misunderstood guarantee is invalid.
+- The case title refers to Bank of West Africa Ltd; the reproduced guarantee form refers to Bank of British West Africa Ltd. Preserve that distinction.
+
+### Access and verification status on this checkpoint
+
+The original NILDs PDF URL was attempted for direct opening and download during this checkpoint, but the source could not be retrieved through the available research/download route. Therefore the report pages, quotations, pagination and visual details have **not** been freshly inspected in this checkpoint. The prior mapped case summary remains a research lead, not a new verification event.
+
+### Required next actions
+
+1. Re-open the original report from the NILDs repository or obtain a reliable library/legal-report copy.
+2. Verify the case caption, court, suit number, judgment date and report citation.
+3. Inspect report pages 98–105 against the scan and confirm the exact page numbering.
+4. Check the guarantee wording, manager's knowledge, language facts, reasoning and precise order.
+5. Capture and visually review SHI-01 to SHI-04 only after the original pages are accessible.
+6. Do not quote the judgment or present a page image as verified until this check is complete.
+
+**Current status:** Prior case research mapped; original-source reinspection blocked by access failure; no persistent production images saved; final case verification pending.
