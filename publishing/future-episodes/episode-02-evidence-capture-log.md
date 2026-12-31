@@ -633,3 +633,31 @@ The CBN 2020/2021 and 2024/2025 fiscal guidelines found in this research say ban
 - Confidentiality: CBN Rule Book Volumes I and II and the located 2024/2025 policy guideline copies carry confidentiality markings. Do not treat online availability as publication/reproduction permission. Prefer narration grounded in public legislation and CBN public reports, plus original explanatory graphics.
 
 **Status:** Research checkpoint recorded. No new PNG production assets created in this checkpoint. Current-law, authoritative-text, confidential-source and publication-clearance gates remain open.
+
+
+## Follow-up — direct CBN CRMS circulars retrieved
+
+**Research date:** 31 December 2026
+
+The CBN's public website search returned the original 2017 CRMS circular and the 2022 OFI-enrolment circular directly. These improve the primary-source trail beyond the earlier policy-guideline summaries.
+
+| Source | What the document establishes | Editorial use / limitation |
+|---|---|---|
+| CBN circular FPR/DIR/GEN/CRM/06/012, 27 February 2017 — *Regulatory Guidelines for the Redesigned CRMS for Commercial, Merchant and Non-Interest Banks* | The redesigned CRMS guidelines were issued to banks; rendition requirements took effect with the system going live on 21 February 2017, with compliance enforcement from 3 April 2017. | Circular landing/cover is available. The attached operative guideline text still needs full retrieval and page-level review. |
+| CBN circular FPR/DIR/PUB/CIR/001/049, 24 May 2022 — *Enrolment of Other Financial Institutions (OFIs) on the CRMS* | Explicitly makes the 2017 and 2018 CRMS guidelines applicable to all OFIs; the “submit before disbursement” requirement for OFIs was to be enforced from 1 August 2022; account records must be tagged with BVN/TIN as applicable and profiled on NIBSS ICAD as prerequisites. | One-page circular is publicly accessible and text-readable. Capture and visual review still required before it enters the production asset register. |
+| CBN circular FPR/DIR/GEN/CIR/07/002, 6 June 2018 — CRMS compliance status checks | Refers to the 2017 guidelines and requires monthly reconciliation of CRMS returns with FiNA returns; live CRMS records were to be updated by the eighth day after month-end. | Useful operational detail, but likely not necessary for the consumer-facing episode. Do not confuse this with the 10 September 2018 “Additional Regulatory Guidelines” circular FPR/DIR/GEN/CIR/07/007. |
+
+**Official links**
+- 2017 redesigned CRMS circular: https://www.cbn.gov.ng/out/2017/fprd/circular%20to%20banks%20on%20redesigned%20crms.pdf
+- 2022 OFI enrolment circular: https://www.cbn.gov.ng/Out/2022/FPRD/CIRCULAR%20ON%20ENROLLMENT%20OF%20OFIS%20ON%20CRMS.pdf
+- 2018 compliance-check circular: https://www.cbn.gov.ng/out/2018/fprd/june%202018%20circular%20on%20commencemnt%20of%20crms%20live.pdf
+
+### Revised confidence and outstanding issues
+
+- The 2022 circular is direct evidence that the CBN extended the 2017/2018 CRMS guidelines to OFIs. It is stronger than relying only on a later policy summary.
+- The attached 2017 and 2018 operative guideline texts, including reporting thresholds and required data fields, have not yet been fully captured. The legacy ₦1 million threshold on the CBN CRMS webpage remains excluded from narration.
+- The National Credit Reporting System Regulation 2019 has not yet been retrieved as a clean official instrument. Do not claim its detailed requirements or current status from secondary summaries alone.
+- CBN's December 2025 Financial Stability Report confirms three licensed bureaux remained in operation during the review period, but the current official names/licence list remain unverified.
+- The two-bureau report requirement is visible in older and 2024/2025 policy material, but the latter copy carries a confidentiality marking and a current public 2025/2026 confirmation has not been located. It remains out of narration.
+
+**Status:** Primary circular leads located; visual production captures and full operative-guideline retrieval remain pending.
