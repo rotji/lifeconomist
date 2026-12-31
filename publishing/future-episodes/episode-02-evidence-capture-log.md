@@ -167,3 +167,40 @@ The PDF page-image renderer repeatedly failed for this page in this session. It 
 - CBN 2020 Guidelines, especially definitions, sections 1.0–3.2.3 and 3.2.4.
 - CBN 2022 amendment circular, 19 January 2022.
 - CBN 2022 Annual Activity Report, which independently records the January 2022 change to continuous and unrestricted recovery attempts: https://www.cbn.gov.ng/out/2023/fmd/financial%20markets%20department%20-%202022%20annual%20activity%20report%20%281%29.pdf
+
+
+## Batch 3 — CBN August 2019 cross-industry set-off circular
+
+**Inspection date:** 31 December 2026  
+**Source:** CBN Banking Supervision Department, *Letter to All Banks — New Offer Letter Clause for Credit Facilities*, circular BSD/DIR/GEN/LAB/12/054, dated 26 August 2019.  
+**Official PDF:** https://www.cbn.gov.ng/out/2019/bsd/circular%20on%20new%20clause%20for%20credit%20facilities.pdf  
+**PDF length:** 3 pages.  
+**Inspection method:** Official PDF text opened and checked. Screenshot/page-image rendering failed in the research tool; therefore this batch is text-inspected, not visually inspected.
+
+| Capture ID | PDF page / anchor | Inspection result | Production asset status | Notes |
+|---|---|---|---|---|
+| SETOFF-01 | PDF page 1, heading, date and background | Text inspected | Pending | Confirms CBN Banking Supervision Department, circular reference BSD/DIR/GEN/LAB/12/054, date 26 August 2019, “Letter to All Banks” and title “New Offer Letter Clause for Credit Facilities”. |
+| SETOFF-02 | PDF page 2, paragraph 1 and prescribed borrower undertaking | Text inspected | Pending | Requires offer letters/loan agreements to include a signed undertaking. The quoted wording provides for reporting a delinquent loan to CBN through CRMS or other means and requesting CBN to exercise regulatory powers to direct banks and other regulated financial institutions to set off indebtedness from money in the borrower's bank accounts and other financial assets held for the borrower's benefit. The undertaking also contains a set-off covenant and a broad confidentiality waiver. |
+| SETOFF-03 | PDF page 2, paragraphs 2–3; PDF page 3, paragraph 4 | Text inspected | Pending | Loan documentation is to include BVN for individual obligors; corporate-loan identification details include directors' BVNs and the company's TIN. Where personal guarantees are provided, guarantor BVN is also required. On default, the originating bank requests CBN to invoke the use of the borrower's deposits in other banks. |
+
+### Mechanism and interpretation findings
+
+1. **The loan-document clause matters:** The circular requires the specified undertaking to appear in offer letters and loan agreements and to be signed by prospective obligors. Do not tell viewers that BVN alone creates the set-off undertaking.
+2. **The process is not simply direct bank access:** The prescribed wording describes the originating bank reporting the delinquent loan and requesting CBN action. Paragraph 4 states that the originating bank shall request CBN to invoke use of deposits held in other banks. The CBN then exercises its regulatory power to direct institutions under its regulatory purview. Do not draw the lender as directly logging into another bank's systems.
+3. **The wording is broad:** The template refers to money standing to the borrower's credit in any bank account and other financial assets held for the borrower's benefit, within the stated regulatory framework. Do not narrow this to same-bank set-off.
+4. **Do not conflate it with GSI:** The 2019 set-off circular and the 2020 GSI Guidelines are distinct instruments and mechanisms. GSI has its own mandate, eligible-account and trigger-amount rules, including the express exclusion of penal charges. Do not automatically import GSI's amount/account restrictions into the 2019 set-off undertaking, or imply the 2019 circular cancels GSI requirements. Explain each separately and obtain legal review of their interaction before publication.
+5. **Corporate and guarantee identification:** The circular separately addresses BVNs for individual obligors, directors' BVNs and TIN for corporate loans, and guarantor BVNs where personal guarantees are provided. Do not imply a company has a personal BVN.
+6. **Confidentiality waiver:** The prescribed undertaking contains broad confidentiality-waiver wording. If this is discussed, quote or paraphrase it carefully and explain that the circular's wording is being described, not making a general claim that every privacy right is erased in every context.
+7. **Date control:** Use the circular's actual date, 26 August 2019. A CBN 2019 annual-report search result contains an apparent date inconsistency; the original circular itself is the controlling source for the date in this capture log.
+
+### Corroboration / current-status evidence
+
+The CBN's *Monetary, Credit, Foreign Trade and Exchange Guidelines for Fiscal Years 2022/2023*, section 3.3.8.4, expressly states that banks are mandated to adhere to circular BSD/DIR/GEN/LAB/12/054 dated 26 August 2019. This is useful later corroboration that the circular was still referenced in that CBN guidance. It is not, by itself, proof that no later amendment or replacement exists as of publication; perform a final current-status check before release.
+
+### Current set-off batch status
+
+- Official 3-page PDF opened and text inspected.
+- PDF screenshot/page-image rendering: failed in this session.
+- Persistent production image files saved in repository: **0 verified**.
+- Asset register: **not yet populated with saved files**.
+- Set-off batch: **text inspection complete; visual capture and final current-status/legal review pending**.
