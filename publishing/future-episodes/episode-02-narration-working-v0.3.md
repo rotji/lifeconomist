@@ -317,12 +317,102 @@ We still need to understand something more immediate.
 
 **When a bank wants its money back, how far is it legally allowed to go?**
 
+### Section 5 — How far can a bank go to recover its money?
+
+Let's imagine that our borrower has missed several repayments.
+
+The bank has contacted the borrower, but the outstanding loan has not been settled.
+
+Naturally, the bank wants its money back.
+
+And it has a right to pursue repayment under the loan agreement and applicable law.
+
+But does that mean the bank or its recovery agents can use any method they choose?
+
+No.
+
+Debt recovery is subject to rules.
+
+The Central Bank of Nigeria's 2019 Consumer Protection Regulations require financial institutions to conduct debt recovery in a transparent, courteous and fair manner.
+
+They must not use undue pressure, intimidation, harassment, humiliation or threats.
+
+Let's make that practical.
+
+A bank may contact you about an outstanding loan.
+
+It may remind you of your repayment obligations and explain the amount it says you owe.
+
+It may also take lawful steps to recover the debt.
+
+But there is a difference between asking someone to repay a debt and using threats or intimidation to force payment.
+
+The regulations also require the financial institution to notify the customer of outstanding obligations before debt collection.
+
+There are rules about contacting other people too.
+
+For example, a debt collector cannot simply turn your family, employer, neighbours or friends into targets of pressure because you owe a bank money.
+
+The regulations restrict contact with these people, subject to limited permitted purposes.
+
+There are also restrictions on the timing of recovery calls and personal visits.
+
+Debt-recovery calls or visits between 9 p.m. and 8 a.m. are prohibited without the customer's prior consent.
+
+Why does this matter?
+
+Because owing money does not mean you lose your right to fair treatment and personal dignity.
+
+And what if the bank hires an outside recovery agent?
+
+The bank cannot simply escape responsibility by saying that the person harassing you is an independent agent.
+
+Under the regulations, the financial institution remains responsible for the conduct of its recovery agents.
+
+So, if you experience conduct that appears to violate these protections, keep the messages, call records and other relevant evidence.
+
+You can first make a formal complaint through the bank's complaint channel. Keep the complaint reference number and any response.
+
+Where the applicable requirements are satisfied, you can escalate the complaint to the Central Bank of Nigeria.
+
+But there is one more issue we need to clear up.
+
+Some borrowers fear that failing to repay a bank loan automatically means they can be arrested or prosecuted.
+
+Is that really what happens?
+
+Ordinary inability to repay a loan is generally a contractual debt matter.
+
+A borrower who cannot meet a repayment obligation does not automatically become a criminal simply because the loan remains unpaid.
+
+The bank may pursue lawful debt-recovery remedies, but criminal liability requires a separate legal basis.
+
+For example, if there is independently established fraud or another criminal offence connected with the transaction, that conduct may raise a criminal issue.
+
+But the mere fact that a borrower owes money is not, by itself, proof of fraud.
+
+That distinction is important.
+
+A bank has a right to pursue a genuine debt. A borrower also has rights against unlawful or abusive recovery practices.
+
+So far, we have looked at the money owed, the possibility of recovery from eligible accounts, credit records and the limits on debt collection.
+
+But what if the loan was secured by something valuable?
+
+What if you used your vehicle, equipment or another asset as collateral?
+
+That brings us to another question.
+
+**What exactly are you putting at risk when you use property to secure a bank loan?**
+
 ## Review record and next steps
 
 - Opening and Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026.
+- Section 5, on debt-recovery limits and borrower protections, was reviewed and accepted by the user on 31 December 2026.
 - The ₦500,000 illustration is hypothetical: ₦10,000 upfront fees deducted, ₦490,000 net proceeds, ₦75,000 interest and ₦575,000 scheduled repayments. The ₦85,000 difference is relative to net proceeds. Do not invent an APR for this example without a defined repayment schedule and the correct CBN formula.
 - The GSI explanation is intentionally qualified. Before final recording, verify current guideline wording, qualifying accounts, joint-account treatment, participating institutions and any amendments.
 - The CBN 2019 Consumer Protection Regulations remain the cited baseline in this draft; check for later final instruments before publication.
 - Credit reporting narration distinguishes credit history, credit report, credit score, CRMS, private bureaus and lender assessment. Recheck current operational details and relevant legal provisions before publication.
-- Next narration section to draft: **How far can a bank go to recover its money?** Explain fair debt recovery, prohibited conduct and contact restrictions, recovery agents' accountability, and the distinction between ordinary inability to repay and independently established criminal conduct. Follow with the separate collateral/guarantee section and the Shidiak case.
+- Section 5 teaches fair debt recovery, restrictions on intimidation/harassment, contact restrictions, agent accountability, complaint escalation and the distinction between ordinary inability to repay and independently established criminal conduct. Verify the precise scope of clause 5.5 and complaint-escalation conditions before publication.
+- Next narration section: **What exactly are you putting at risk?** Explain collateral, enforcement, sale proceeds, possible shortfall and guarantees. Keep movable assets distinct from land and buildings. Follow with the Jos case of John Shidiak v Bank of West Africa Ltd.
 - This file is a working narration record, not a final legal opinion, recording script or production approval.
