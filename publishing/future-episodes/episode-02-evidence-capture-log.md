@@ -489,3 +489,33 @@ The uploaded original was available in the working container. Pages were rendere
 - This batch verifies the content and image quality of the 2019 document only. It does not close the legal-currentness check.
 
 **Status:** 9 persistent PNG assets created and visually reviewed. First CBN production-capture batch completed. Legal-currentness and publication-use review remain open.
+
+
+## Secured Transactions in Movable Assets Act — production asset batch
+
+**Capture date:** 31 December 2026  
+**Source file:** User-uploaded *Secured Transactions in Movable Assets Act.pdf* (27 pages).  
+**Official source URL:** https://www.ncr.gov.ng/docs/Secured%20Transactions%20in%20Movable%20Assets%20Act.pdf  
+**Local output directory:** `/mnt/data/lifeconomist-episode02-sta-captures/`  
+**Download package:** `/mnt/data/lifeconomist-episode02-sta-evidence-captures.zip`
+
+Five selected Gazette pages (A51–A55; PDF physical pages 17–21) were rendered directly from the uploaded PDF at 160 DPI. The A4 scans render at 1323 × 1872 pixels. All five PNGs were opened and visually inspected at full resolution; text is legible and printed page identities match the register.
+
+| Asset | PDF physical page (1-based) | Printed Gazette page | Content | Saved file | Review |
+|---|---:|---:|---|---|---|
+| STA-04 | 17 | A51 | Section 35 good faith and reasonable commercial standards; sections 36–38 | `STA-04.png` | Passed |
+| STA-05 | 18 | A52 | Sections 39–40 default remedies, repossession notice and consent condition | `STA-05.png` | Passed |
+| STA-06 | 19 | A53 | Sections 40(7)–45(1)(b), collateral assembly, disposal and sale-notice opening | `STA-06.png` | Passed |
+| STA-07 | 20 | A54 | Section 45 continuation and exceptions; sections 47–49(1) | `STA-07.png` | Passed |
+| STA-08 | 21 | A55 | Sections 49(2)–53, redemption and reinstatement | `STA-08.png` | Passed |
+
+### Capture and editorial checks
+
+- STA-04 visibly confirms section 35's good-faith and reasonable-commercial-standards requirement.
+- STA-05 visibly confirms the section 40 notice and the **10 days** after sending it; this is not expressed as 10 working days. Non-judicial repossession requires the grantor's consent in the security agreement.
+- STA-06 and STA-07 together show section 45's general **10 working days** sale-notice rule and its continuation/exceptions. Keep this distinct from section 40's repossession notice.
+- STA-07 shows section 47's written account within 15 working days after sale, to persons entitled to receive notice of sale; section 48 sets the distribution order and confirms the borrower remains liable for outstanding financial liabilities.
+- STA-08 shows redemption priority and section 50 reinstatement before sale, including sums owed, remedying other default and reasonable creditor expenses; unless otherwise agreed, reinstatement is limited to twice per year.
+- The scans are 1323 × 1872 pixels because they preserve the A4 page geometry at 160 DPI; they were not stretched to the CBN batch's different dimensions.
+
+**Status:** 5 persistent PNG assets created and visually reviewed. Secured Transactions Act production-capture batch completed. Legal-currentness, later amendment/current interpretation and publication-use review remain open.
