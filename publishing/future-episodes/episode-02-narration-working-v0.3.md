@@ -2,7 +2,7 @@
 
 **Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
 **Date:** 31 December 2026  
-**Status:** Opening and Sections 1–7 have been reviewed and explicitly accepted by the user in staged narration review. Section 8 and closing are drafted and awaiting review. This is a working narration draft, not final recording copy and not approved for production.  
+**Status:** Opening and Sections 1–8 plus closing have been reviewed and explicitly accepted by the user in staged narration review. This is a working narration draft, not final recording copy and not approved for production.  
 **Research scope:** Nigeria first.  
 **Runtime:** Not fixed; determine after narration and comprehension review.  
 **Editorial control:** Do not draft the next section until the current section has been reviewed and accepted. Preserve the conversational bridges and plain-language explanation standard.
@@ -734,6 +734,13 @@ This is Lifeconomist — the intelligence behind the decisions that shape our fi
 
 ## Section 8 and closing — review status
 
-- Drafted and added to this working file on 31 December 2026.
-- Awaiting the user's explicit review and acceptance.
+- Drafted, added to this working file, reviewed and explicitly accepted by the user on 31 December 2026.
 - Pre-contract disclosure, draft-review period and cooling-off wording requires final verification against the applicable binding CBN instrument and its conditions before recording.
+
+
+## Full narration review status
+
+- Opening, Sections 1–8 and closing have all been explicitly accepted by the user in staged review.
+- This acceptance confirms the teaching sequence and working narration direction. It does not constitute final legal/source clearance, final recording-copy approval after factual corrections, or production approval.
+- Next stage: complete end-to-end continuity and factual audit. Check numerical consistency, terminology, legal claims, source currency, section transitions, repetition and whether every explanation is understandable when heard aloud.
+- After the audit, present any material corrections for review before preparing the detailed production plan.
