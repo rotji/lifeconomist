@@ -2,7 +2,7 @@
 
 **Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
 **Date:** 31 December 2026  
-**Status:** Corrected Sections 1–8 and closing have been reviewed and approved by the user on 31 December 2026. The final source revalidation record and claim-to-source clearance still need to be completed and checked before recording or production. This is a working narration draft, not final recording copy and not approved for production.  
+**Status:** Corrected Sections 1–8 and closing have been reviewed and approved by the user. The source-to-narration reconciliation and eight evidence-capture sheets are documented; the production evidence pack is prepared. Actual visual asset capture, final legal/regulatory currency checks and final recording-copy review remain outstanding. This is a working narration draft, not approved for recording or production.  
 **Research scope:** Nigeria first.  
 **Runtime:** Not fixed; determine after narration and comprehension review.  
 **Editorial control:** Do not draft the next section until the current section has been reviewed and accepted. Preserve the conversational bridges and plain-language explanation standard.
