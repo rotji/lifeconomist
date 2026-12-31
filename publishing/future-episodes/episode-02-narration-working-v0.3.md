@@ -221,59 +221,83 @@ Let's return to our borrower.
 
 You took a loan from Bank A.
 
-But perhaps you also have a savings account with Bank B. You may even have another account with a different participating financial institution.
+But perhaps you also have a savings account with Bank B. You may even keep money in another account with a different bank.
 
 Now you have defaulted on your loan.
 
-Can Bank A recover the money from those other accounts?
+Can the lending bank recover the money from those other accounts?
 
-In Nigeria, there is a mechanism designed to make this possible in certain circumstances.
+In Nigeria, there are rules and arrangements that can make this possible in certain circumstances.
 
-It is called the **Global Standing Instruction**, or GSI.
+One important mechanism is called the **Global Standing Instruction**, or GSI.
 
-The Central Bank of Nigeria introduced the GSI framework to help financial institutions recover qualifying outstanding loans from eligible accounts linked to a borrower's Bank Verification Number, commonly called a BVN.
+The Central Bank of Nigeria introduced the GSI framework to help financial institutions recover qualifying outstanding loans from eligible accounts linked to an individual borrower's Bank Verification Number, commonly called a BVN.
 
 Let's break that down.
 
-Your BVN is a unique identification number used across the Nigerian banking system.
+Your BVN helps identify you across the Nigerian banking system.
 
-Under the GSI framework, a borrower gives a written or digital mandate authorising the recovery process.
+Under the GSI framework, an individual borrower gives a written or digital mandate authorising the recovery process.
 
-If the borrower defaults and the conditions in the guidelines are met, the lending institution can initiate a GSI recovery request through the system.
+If the borrower defaults and the conditions in the guidelines are met, the lending institution can initiate a GSI recovery request.
 
-The system can then identify eligible BVN-linked accounts held with participating financial institutions and recover qualifying amounts from available funds, subject to the guidelines.
+The system can then identify eligible BVN-linked accounts held with participating financial institutions and recover qualifying amounts from available funds, subject to the rules.
 
-So, imagine you borrowed from Bank A but keep some money in Bank B.
+So, imagine you borrowed from Bank A but keep some money in an eligible account with Bank B.
 
-If the GSI conditions are satisfied, the recovery process may reach eligible funds in that Bank B account.
+If the GSI conditions are satisfied, the recovery process may reach those funds.
 
-This is why taking a loan from one bank does not necessarily mean that only the money in your account with that bank is relevant to recovery.
+But we need to understand the limits.
 
-But we need to be precise.
+GSI is not unrestricted access to every account you own.
 
-GSI does not mean that a bank has unrestricted access to every account you own.
+It is a defined recovery mechanism. The loan must qualify, the required mandate must exist, and the prescribed process must be followed.
 
-There are conditions and limits.
+The framework is designed as a last-resort recovery mechanism.
 
-The guidelines treat GSI as a last-resort recovery mechanism. The borrower must have provided the required mandate, the loan must qualify, and the recovery must follow the prescribed process.
+The amount recoverable is also limited. Under the GSI guidelines, recovery covers qualifying outstanding principal and accrued interest. Penal charges are excluded.
 
-The amount recoverable is also limited by the GSI rules. It covers qualifying outstanding principal and accrued interest, not penal charges.
+The guidelines also identify eligible account types, including certain joint accounts. So, you should not assume that an account is automatically protected simply because it is held jointly with another person.
 
-The guidelines also contain provisions about eligible accounts, including certain joint accounts. So, you should not assume that every account arrangement is automatically protected or automatically available for recovery. The applicable eligibility rules matter.
+There is another detail worth understanding.
 
-Why should you care about this before accepting a loan?
+The CBN later changed the frequency of GSI recovery attempts. The process may be attempted continuously and without restriction on frequency during the life of the loan until repayment, subject to the other GSI requirements.
 
-Because the money you keep in another participating bank may not be completely separate from your borrowing obligations.
+That does not remove the need for a valid mandate, a qualifying loan, an eligible account or the limits on the amount recoverable.
 
-If you default, funds in eligible accounts may be used to recover the qualifying debt.
+But GSI is not the whole story.
 
-And this leads to an important distinction.
+There is also a broader contractual issue.
 
-GSI is not simply the same thing as a bank deducting money from an account you hold with that same bank under a contractual right of set-off.
+In August 2019, the CBN issued a circular requiring banks to include a particular undertaking in credit offer letters and loan agreements.
 
-They are different recovery mechanisms, with different legal and operational foundations.
+The wording allows a bank, following default and the required process, to report the delinquent loan and request the CBN to exercise its regulatory powers to direct banks and other regulated financial institutions to set off the indebtedness against money or other financial assets held for the borrower's benefit.
 
-So, when you take a loan, you should understand the mandate you are giving and the recovery rights that may apply if you fail to repay.
+The circular also requires the relevant undertaking and identification details to be included in loan documentation.
+
+Why does this matter?
+
+Because it means you should not assume that the only clause capable of affecting funds outside your lending bank is a GSI mandate.
+
+The GSI framework is a specific operational recovery mechanism, with its own mandate, eligibility and amount limits.
+
+The 2019 circular, meanwhile, addresses contractual wording and a regulatory set-off process across the banking industry.
+
+They are related in their recovery purpose, but they should not be treated as identical mechanisms.
+
+So, what should you do before accepting a loan?
+
+Read the repayment and set-off clauses in the offer letter and loan agreement.
+
+Read any GSI mandate separately.
+
+Understand which recovery arrangements apply to your facility, what accounts or assets may be affected, and what limits and procedures govern them.
+
+Do not assume that money held in another bank is automatically beyond the reach of a loan recovery process.
+
+And do not assume that every account or every amount can be accessed without conditions.
+
+The actual documents and applicable rules matter.
 
 But recovering money is only one possible consequence of default.
 
@@ -645,12 +669,13 @@ Before you accept a bank loan or agree to guarantee someone else's loan, what ex
 
 ## Review record and next steps
 
-- Opening and original Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026. Corrected Sections 1 and 2 have since been separately reviewed and approved on 31 December 2026.
+- Opening and original Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026. Corrected Sections 1, 2 and 3 have since been separately reviewed and approved on 31 December 2026.
 - Section 5, on debt-recovery limits and borrower protections, was reviewed and accepted by the user on 31 December 2026.
 - Section 6, on collateral, enforcement, possible shortfalls and guarantees, was reviewed and accepted by the user on 31 December 2026.
 - Section 7, on John Shidiak v Bank of West Africa Ltd, was reviewed and accepted by the user on 31 December 2026.
 - Section 1 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
-- Section 2 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes overdue instalments from contractual default, clarifies the seven-day default-charge rule is not a general recovery moratorium, and adds the CBN financial-difficulty engagement requirement. Its APR explanation now distinguishes the applicable CBN calculation methods, and its KFS explanation makes clear that the KFS is neither an offer of credit nor the loan contract.
+- Section 2 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
+- Section 3 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the GSI operational framework from the broader contractual undertaking and regulatory set-off process in the CBN's August 2019 circular, and includes the 2022 change to GSI attempt frequency with the relevant conditions preserved. It distinguishes overdue instalments from contractual default, clarifies the seven-day default-charge rule is not a general recovery moratorium, and adds the CBN financial-difficulty engagement requirement. Its APR explanation now distinguishes the applicable CBN calculation methods, and its KFS explanation makes clear that the KFS is neither an offer of credit nor the loan contract.
 - The ₦500,000 illustration is hypothetical: ₦10,000 upfront fees deducted, ₦490,000 net proceeds, ₦75,000 interest and ₦575,000 scheduled repayments. The ₦85,000 difference is relative to net proceeds. Do not invent an APR for this example without a defined repayment schedule and the correct CBN formula.
 - The GSI explanation is intentionally qualified. Before final recording, verify current guideline wording, qualifying accounts, joint-account treatment, participating institutions and any amendments.
 - The CBN 2019 Consumer Protection Regulations remain the cited baseline in this draft; check for later final instruments before publication.
