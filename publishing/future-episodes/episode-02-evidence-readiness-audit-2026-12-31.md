@@ -153,3 +153,16 @@ The 2022 public circular applies the 2017 and 2018 guidelines to all OFIs and co
 **Still outstanding:** a persistent visual capture of the 2017/2022 PDFs if needed for the production evidence pack; clean public copy of the 2018 additional guideline; official National Credit Reporting System Regulation 2019; current official names/licence list for the three private bureaux; 2025/2026 confirmation of the two-bureau report procurement rule; later amendments/current-law review; and publication clearance for confidentially marked materials. The research log contains the full source-by-source notes and links.
 
 No production capture batch was created in this review. This improves source confidence but does not authorise recording/editing.
+
+
+## Credit Reporting Act / private bureau / 2019 Regulation checkpoint (31 December 2026)
+
+CBN's Banking Supervision Annual Report 2019 identifies three licensed private credit bureaux: CRC Credit Bureau Limited, CR Services Credit Bureau Plc, and First Central Credit Bureau Limited (formerly XDS Credit Bureau Limited). CBN's Financial Stability Report June 2024 independently lists those three names in its bureau statistics table. CBN's December 2025 Financial Stability Report confirms that three licensed bureaux remained in operation at end-2025. This is adequate for a carefully dated statement about the three operators reported by CBN, but a current dated CBN licence register is still preferable before naming them as currently licensed in 2026.
+
+The actual *National Credit Reporting System Regulation, 2019* has **not** been located as a clean primary instrument. CBN policy guidelines have referred to it as part of the framework, but this is not a substitute for the instrument itself. Do not quote its provisions or assign section numbers until the text and current status are verified.
+
+The uploaded PLACNG scan remains labelled as a Bill, certified as a true copy of the Bill passed by both Houses on 26 May 2017. A text-readable copy of the Act is available from other legal repositories, and its provisions on permissible purposes, annual free report, dispute rights and complaints can be cross-checked, but the enacted Federal Gazette copy remains outstanding. Do not treat the Bill scan alone as legal publication clearance.
+
+The Act's section 12 requirement for a credit report from at least one bureau before granting credit is distinct from the CBN's operational two-bureau requirement found in older policy guidance and confidentially marked Rule Book material. A current public 2025/2026 or 2026/2027 source confirming the two-bureau rule was not found. Keep that institutional requirement out of narration for now.
+
+**Next evidence actions:** obtain the 2019 Regulation and enacted Gazette Act; seek a current CBN licence list; resolve the two-bureau requirement from public current material; then capture selected pages and visually inspect. No new visual captures were created in this checkpoint. No recording/editing clearance.
