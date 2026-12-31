@@ -2,7 +2,7 @@
 
 **Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
 **Date:** 31 December 2026  
-**Status:** Opening and original Sections 1–8 plus closing were reviewed and accepted. Corrected Sections 1–6 have since been reviewed and approved by the user on 31 December 2026. Corrected Sections 7–8 remain subject to staged user review. This is a working narration draft, not final recording copy and not approved for production.  
+**Status:** Opening and original Sections 1–8 plus closing were reviewed and accepted. Corrected Sections 1–7 have since been reviewed and approved by the user on 31 December 2026. Corrected Section 8 remains subject to staged user review. This is a working narration draft, not final recording copy and not approved for production.  
 **Research scope:** Nigeria first.  
 **Runtime:** Not fixed; determine after narration and comprehension review.  
 **Editorial control:** Do not draft the next section until the current section has been reviewed and accepted. Preserve the conversational bridges and plain-language explanation standard.
@@ -659,7 +659,7 @@ The case was heard by the High Court sitting in Jos, and judgment was delivered 
 
 It concerned a man named John Shidiak, a bank customer named Maroun Bichara, and a guarantee document prepared by the bank.
 
-To understand what happened, we need to go back to the arrangement between the two men.
+To understand what happened, we need to look at the arrangement between the two men.
 
 Maroun Bichara already had an overdraft with the bank.
 
@@ -679,25 +679,29 @@ Think about the difference.
 
 Shidiak believed he was accepting responsibility for an additional £800 for one month.
 
-But the written guarantee exposed him to a much wider set of obligations, up to the stated limit and associated terms.
+But the written guarantee exposed him to a much wider set of obligations, up to the stated principal limit and the associated terms.
 
-How did this happen?
+There is an important detail about when this happened.
 
-The bank manager knew that Shidiak could not read English.
+Shidiak signed the guarantee before the bank advanced the additional £800.
 
-Shidiak could read Arabic, but he could not read the language used in the guarantee document.
+So, we should not imagine that he signed after the money had already been released.
 
-The manager also knew that Shidiak believed he was signing a guarantee for only £800.
+How did the misunderstanding arise?
 
-Yet the manager did not explain that the document contained broader terms.
+The bank manager knew that Shidiak could read Arabic but could not read English, the language used in the guarantee document.
 
-The court examined the evidence and found that the manager understood Shidiak's belief about the limited guarantee but failed to explain the important difference in the document.
+More importantly, the manager knew that Shidiak believed he was signing a guarantee for only £800.
 
-There is an important detail here.
+Yet the manager did not explain that the document contained much broader terms.
+
+The court examined the evidence and found that the manager understood Shidiak's belief about the limited guarantee but failed to explain the material difference in the document.
+
+There is an important distinction here.
 
 The court did not simply say that Shidiak was protected because he could not read English.
 
-In fact, the court held that he could not claim protection under the Illiterates' Protection Ordinance because he was not totally illiterate; he could read and write Arabic.
+In fact, it held that he could not claim protection under the Illiterates' Protection Ordinance because he was not totally illiterate; he could read and write Arabic.
 
 The court also explained that a guarantor does not automatically have a right to demand that a bank disclose every circumstance surrounding the borrower's account.
 
@@ -717,7 +721,7 @@ Second, a guarantee may cover more than one particular loan or advance if its wo
 
 And third, you should never rely only on someone's verbal description of a guarantee. You need to understand the actual written terms.
 
-This case is not a rule that every guarantee can be cancelled whenever someone says they misunderstood it.
+This case does not mean that every guarantee can be cancelled whenever someone says they misunderstood it.
 
 The court reached its decision based on the particular evidence, including what the bank manager knew and failed to explain.
 
@@ -742,6 +746,7 @@ Before you accept a bank loan or agree to guarantee someone else's loan, what ex
 - Section 1 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 2 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 3 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the GSI operational framework from the broader contractual undertaking and regulatory set-off process in the CBN's August 2019 circular, and includes the 2022 change to GSI attempt frequency with the relevant conditions preserved.
+- Section 7 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It preserves the case's factual sequence, including that Shidiak signed before the additional £800 was advanced, and limits the legal lesson to the manager's knowledge of the guarantor's misunderstanding and failure to explain the wider guarantee. Recheck the original report and exact legal terminology before publication.
 - Section 6 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It qualifies movable-asset repossession without a court order by reference to consent in the security agreement; distinguishes the Movable Assets Act from CBN consumer-protection provisions; explains net sale proceeds, possible shortfall or surplus; and adds guarantor protections, including the five-business-day discharge-letter requirement. Verify current statutory and regulatory wording before publication.
 - Section 5 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It clarifies fair debt-recovery requirements, limits on third-party contact and requests, permitted contact hours, financial-institution responsibility for collection agents, complaint evidence/escalation, and the distinction between civil breach of contract and independently criminal conduct. Verify the exact scope of CBN Regulation 5.5 and applicable complaint-escalation conditions before publication.
 - Section 4 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the CBN's CRMS from licensed private credit bureaus and adds the borrower's annual free-report and dispute rights under the Credit Reporting Act 2017. It distinguishes overdue instalments from contractual default, clarifies the seven-day default-charge rule is not a general recovery moratorium, and adds the CBN financial-difficulty engagement requirement. Its APR explanation now distinguishes the applicable CBN calculation methods, and its KFS explanation makes clear that the KFS is neither an offer of credit nor the loan contract.
