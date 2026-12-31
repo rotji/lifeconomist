@@ -277,6 +277,62 @@ Immediately explain in plain language: this circular describes a contractual und
 - [ ] Avoid the unresolved ₦1 million threshold and automatic-ban wording in the narration.
 - [ ] Recheck current CBN instruments and live CRMS guidance immediately before publication.
 
+## Evidence capture sheet 5 — Secured Transactions in Movable Assets Act 2017
+
+**Primary source:** Federal Republic of Nigeria, *Secured Transactions in Movable Assets Act, 2017*, Act No. 3 of 2017. Official National Collateral Registry PDF (27 pages): https://www.ncr.gov.ng/docs/Secured%20Transactions%20in%20Movable%20Assets%20Act.pdf
+
+**Inspection status:** The official 27-page PDF was opened on 31 December 2026. The relevant original page images were visually inspected, including printed pages A51–A55 (PDF pages 17–21, counting the cover as page 1). This is direct inspection of the enacted text, not a legal opinion about a particular security agreement or every class of asset. Recheck for amendments, regulations and later judicial interpretation before publication.
+
+### Capture list
+
+| Capture ID | PDF page / printed page | Exact provision or visible evidence | Episode use | Screen treatment |
+|---|---:|---|---|---|
+| STA-01 | PDF 17 / printed A51, section 35(1) | Rights and duties under the Act must be exercised and discharged in good faith and in accordance with reasonable commercial standards | Section 6, collateral sale | Highlight section 35(1). Explain that the creditor must act in good faith and according to reasonable commercial standards. |
+| STA-02 | PDF 18 / printed A52, section 40(1)–(2) | On borrower default, creditor must give borrower and grantor notice of default and intention to repossess; notice may be delivered by hand, courier, email, registered mail or another means agreed in the security agreement | Section 6, repossession | Show section 40(1) and the agreed notice methods. Keep “borrower and grantor” visible; do not imply notice is necessarily only to the borrower. |
+| STA-03 | PDF 18 / printed A52, section 40(3) | Creditor may take possession of collateral or render it inoperative ten days after sending the notice of default | Section 6, repossession timing | Highlight “10 days after sending the notice”. State that this is the Act's timing rule; do not convert it into an assertion that every repossession is automatic on day ten. |
+| STA-04 | PDF 18 / printed A52, section 40(4) | Repossession may occur pursuant to judicial process, or without judicial process if the grantor consented in the security agreement to relinquishing possession without a court order | Section 6, court-order qualification | Show both alternatives together. Emphasise that non-judicial repossession depends on the grantor's consent in the security agreement. |
+| STA-05 | PDF 18 / printed A52, section 40(5)–(6) | For non-judicial repossession, creditor may request assistance from Nigeria Police with authority in the collateral's location; police assistance is for peaceful repossession upon presentation of the relevant security agreement and certified confirmation statement | Research safeguard for Section 6 | Not required in narration. If a visual implies police may seize collateral on a lender's informal request, do not use it. |
+| STA-06 | PDF 19 / printed A53, section 44(1)–(3) | Creditor may dispose of collateral by sale, lease, licence or other method, in present condition or after commercially reasonable preparation/processing; methods may include auction, public tender, private sale or another method in the security agreement; creditor must obtain a reasonable price available at time of sale/disposal | Section 6, sale process and price | Capture subsections 44(1)–(3). Distinguish commercially reasonable preparation/processing under subsection (1) from the reasonable-price requirement in subsection (3). |
+| STA-07 | PDF 19–20 / printed A53–A54, section 45(1)–(2) | A creditor intending to sell collateral must send notice at least ten working days before sale, in the section 40(2) manner, to borrower, grantor and other creditors with a registered financing statement before repossession; subsection (2) sets out exceptions | Section 6, notice before sale | Show the ten-working-day rule and preserve the addressees and exceptions. Do not state the notice is always required without qualification. |
+| STA-08 | PDF 20 / printed A54, section 47 | Within fifteen working days after sale, creditor must give persons entitled to receive notice of sale a written statement of account showing amount realised, sale costs and balance due to grantor or creditor | Section 6, post-sale account | Highlight the deadline and the three required account items. Explain that the statutory recipients are those entitled to receive notice of sale, not simply “any person”. |
+| STA-09 | PDF 20 / printed A54, section 48(1)–(4) | Sale proceeds are applied first to reasonable sale costs/expenses and then secured debt; surplus is distributed to subordinate secured creditors in priority order and then grantor; borrower remains liable for outstanding financial liabilities | Section 6, shortfall and surplus | Use a simple proceeds waterfall, followed by a plain-language paragraph explaining each step. Do not imply the entire gross sale price goes directly to the bank. |
+| STA-10 | PDF 20 / printed A54, section 49 | Before sale, borrower, grantor or another creditor may redeem collateral by fulfilling secured obligations and paying reasonable creditor expenses | Optional practical safeguard | Not currently in narration. Consider whether a brief mention would help; do not add without user review. |
+
+### Mechanism explanation for the visual
+
+Use a clear sequence:
+
+**Default → notice of default/intention to repossess → ten days after sending notice → possession or making the asset inoperative, subject to the Act and security agreement → notice of intended sale → sale and application of proceeds → written statement of account.**
+
+Immediately explain in plain language: the law sets out separate steps for repossession and sale. The ten-day period after the default notice is not the same as the ten-working-day notice before sale. The security agreement also matters, especially for repossession without a court order. After sale, the creditor must account for the proceeds and apply them in the statutory order.
+
+### Critical interpretation safeguards
+
+1. **Scope is movable assets.** This Act concerns security interests in movable assets. Do not apply its vehicle/equipment procedure automatically to land, buildings or mortgages.
+2. **Default notice and sale notice are different.** Section 40 concerns notice of default and intention to repossess; section 45 concerns notice before selling collateral. Keep the two periods distinct: ten days after sending the section 40 notice for possession/inoperability, and at least ten working days before sale under section 45, subject to exceptions.
+3. **Notice recipients matter.** Section 40(1) says borrower and grantor. Section 45(1) additionally refers to other creditors with a registered financing statement before repossession. Avoid simplifying this into a borrower-only notice rule.
+4. **Non-judicial repossession is conditional.** Section 40(4)(b) allows repossession without judicial process only if the grantor consented in the security agreement to relinquishing possession without a court order. Do not imply that the lender can simply seize an asset whenever an instalment is missed.
+5. **Police assistance is limited.** Sections 40(5)–(6) refer to assistance for peaceful repossession and require presentation of the relevant security agreement and certified confirmation statement. Do not depict police as debt collectors or as having an unrestricted power to seize assets for a lender.
+6. **Commercial reasonableness has multiple parts.** Section 35(1) requires good faith and compliance with reasonable commercial standards. Section 44(1) refers to commercially reasonable preparation or processing, and section 44(3) requires a reasonable price available at the time of sale or disposal. Keep these ideas accurate and do not claim a guaranteed market value.
+7. **Section 45 has exceptions.** The Act specifies circumstances in which the subsection (1) notice rule does not apply, including perishable collateral, a reasonable belief of substantial value decline if not promptly disposed of, disproportionately high care/storage costs, and inventory or farm products. Preserve “subject to exceptions” in the narration.
+8. **Written account recipients are defined.** Section 47 requires the statement to be given to persons entitled to receive a notice of sale. The statement must show amount realised, sale costs and the balance due to the grantor or creditor.
+9. **Apply proceeds in the correct order.** Section 48 provides for reasonable sale costs and expenses before satisfaction of the secured obligation; surplus is then paid to subordinate secured creditors by priority and to the grantor. Section 48(4) says a borrower remains liable for outstanding financial liabilities. Do not simplify this to “sale price minus debt” without explaining costs and priorities.
+10. **A right to redeem exists before sale.** Section 49 allows redemption before sale by satisfying secured obligations and reasonable creditor expenses. It is not currently in the narration; adding it would be an editorial change requiring review.
+11. **Illustrative amounts are hypothetical.** The ₦1.8 million debt, ₦1.5 million proceeds and ₦300,000 shortfall are teaching examples, not a reported case or a statutory formula.
+12. **Currency check remains open.** Confirm no later amendment, regulation or judicial decision changes the provisions relied upon immediately before publication.
+
+### Capture production checklist
+
+- [ ] Save the original official 27-page Act PDF in the source archive with retrieval date and URL.
+- [ ] Capture printed pages A51–A54 at readable resolution, preserving page number and section number.
+- [ ] Capture section 40(1)–(4) as one coherent proof sequence; keep the ten-day timing and consent condition visible.
+- [ ] Capture section 45 with both the ten-working-day notice and its exceptions.
+- [ ] Capture sections 47–48 together to prove the statement-of-account deadline and proceeds distribution.
+- [ ] Keep the ten-day repossession period visually distinct from the ten-working-day pre-sale notice.
+- [ ] Use an original proceeds waterfall graphic, followed by a plain-language mechanism paragraph.
+- [ ] Do not use the Act's movable-asset procedure to illustrate mortgages over land/buildings.
+- [ ] Recheck current legal status immediately before publication.
+
 ## Source register
 
 1. CBN, *Consumer Protection Regulations* (2019): https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
