@@ -88,11 +88,11 @@ The next useful work is source capture and evidence organisation. Descript becom
 - [x] Production evidence pack prepared.
 - [x] Police Act source inspection recorded.
 - [x] Shidiak source-access limitation explicitly recorded.
-- [ ] Actual source image assets saved and visually reviewed.
-- [ ] Asset register populated.
+- [x] Persistent source image assets saved and visually reviewed for the CBN, Movable Assets Act and Police Act batches; remaining source groups still require capture.
+- [x] Asset registers populated for the completed CBN, Movable Assets Act and Police Act batches; remaining source groups still require registers.
 - [ ] GSI confidentiality/reproduction decision made.
 - [ ] Shidiak original report re-inspected.
 - [ ] Current-law and regulatory checks completed.
 - [ ] Final captured-evidence-to-recording-copy comparison completed.
 
-**Final audit disposition:** Ready for controlled evidence-asset capture. Not ready for recording, editing, publication or final production approval.
+**Updated audit disposition (31 December 2026):** Controlled production captures are now complete for the CBN 2019 Regulations (9 images), Secured Transactions in Movable Assets Act 2017 (5 images), and Nigeria Police Act 2020 (2 images). Other source groups still require capture or resolution. Not ready for recording, editing, publication or final production approval.
