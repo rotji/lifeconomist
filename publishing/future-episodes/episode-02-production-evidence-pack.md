@@ -278,3 +278,24 @@ The case summary already mapped in the research record states that Shidiak belie
 | SHI-04 | Report pp. 103–105, reasoning and order | Previously mapped; fresh source inspection pending | Verify the precise order and confirm that only the surety obligation was rescinded. |
 
 **Release hold:** No case-page screenshots, quotations or page-specific visuals may be labelled verified until the original report is accessible and re-inspected. No persistent production images have been saved.
+
+
+## First CBN asset batch — completed
+
+**Status:** 9 PNG production captures created from the user-uploaded original PDF and visually reviewed at full resolution.
+
+Files are in `/mnt/data/lifeconomist-episode02-cbn-captures/`; packaged at `/mnt/data/lifeconomist-episode02-cbn-evidence-captures.zip`. The package includes CBN-03 through CBN-11 (excluding no IDs in that range: CBN-03, CBN-04, CBN-05, CBN-06, CBN-07, CBN-08, CBN-09, CBN-10, CBN-11), an asset-register CSV, README and contact sheet.
+
+| ID | PDF page | Printed page | Status |
+|---|---:|---:|---|
+| CBN-03 | 13 | 11 | Saved PNG; visually reviewed |
+| CBN-04 | 16 | 14 | Saved PNG; visually reviewed; previous render issue resolved |
+| CBN-05 | 17 | 15 | Saved PNG; visually reviewed |
+| CBN-06 | 18 | 16 | Saved PNG; visually reviewed |
+| CBN-07 | 19 | 17 | Saved PNG; visually reviewed |
+| CBN-08 | 20 | 18 | Saved PNG; visually reviewed |
+| CBN-09 | 21 | 19 | Saved PNG; visually reviewed |
+| CBN-10 | 23 | 21 | Saved PNG; visually reviewed |
+| CBN-11 | 30 | 28 | Saved PNG; visually reviewed |
+
+**Important:** Production-image capture is now complete for this first CBN batch. The document's legal-currentness, reproduction/editorial review and any further relevant page selection are still separate release gates. Do not mark the full Episode 2 evidence pack or episode as production-cleared.
