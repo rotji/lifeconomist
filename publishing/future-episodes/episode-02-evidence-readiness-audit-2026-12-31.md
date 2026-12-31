@@ -107,3 +107,20 @@ This closes the **page-capture task for the uploaded scan only**. It does not cl
 **Remaining for this source group:** obtain/verify the enacted Gazette text; check later regulations, directives and current CBN bureau/CRMS requirements; resolve the status of confidentially marked CBN Rule Book material; then complete the final narration-to-source check. Do not treat the CRA capture batch as legal clearance or recording approval.
 
 **Updated overall capture status:** CBN Regulations (9 images), Secured Transactions Act (5 images), Police Act (2 images), and the uploaded Credit Reporting Act scan (7 images) have controlled page captures and registers. GSI/set-off reproduction/access questions and Shidiak source retrieval remain open. Current-law checks remain open across all source groups. Not ready for recording, editing, publication or final production approval.
+
+
+## Research update — CRMS and private credit bureaux (31 December 2026)
+
+A fresh CBN currentness checkpoint has been added to the evidence capture log.
+
+**New authoritative operational evidence:** CBN's *Financial Stability Report — December 2025*, published in 2026, reports 10.95 million facilities on the CRMS database and 5.11 million with outstanding balances at end-December 2025. It also confirms that three licensed private credit bureaux remained in operation during the review period. This confirms the continued operation and scale of both systems, but does not identify the bureaux by name or establish all operative legal requirements.
+
+**CRMS rule trail:** CBN's 2024/2025 policy guidelines reaffirm the 2017 and 2018 CRMS circulars and identify the 24 May 2022 circular extending CRMS enrolment to Other Financial Institutions. The guidelines state that banks and OFIs report credit facilities before disbursement. The copy located is marked “Classified as Confidential”; it is not cleared for public reproduction.
+
+**Important conflict / stale-page warning:** The public CBN CRMS webpage still displays a ₦1 million reporting threshold. That figure has not been reconciled with the later circulars and reporting framework. It is excluded from narration pending examination of the operative circulars. Likewise, the two-bureau report requirement appears in 2024/2025 confidential policy material, but a current public 2025/2026 confirmation has not yet been found.
+
+**Remaining gates for this topic:** verify the enacted/Gazetted Credit Reporting Act; obtain the National Credit Reporting System Regulation 2019; retrieve and inspect the 2017, 2018 and 2022 CRMS circulars; obtain a current CBN list identifying the three licensed bureaux; resolve confidentiality/reproduction restrictions; then compare the approved narration against the verified texts.
+
+The safe editorial distinction is now better supported: CBN CRMS is the CBN's regulatory credit-risk database, while private credit bureaux are separately licensed entities that provide credit reports for authorised purposes. The Act itself recognises CRMS as a source/provider that can collaborate with bureaux. Neither should be described as one and the same system.
+
+This research update does not authorise recording or editing.
