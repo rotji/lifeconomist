@@ -368,3 +368,52 @@ The original NILDs PDF URL was attempted for direct opening and download during 
 6. Do not quote the judgment or present a page image as verified until this check is complete.
 
 **Current status:** Prior case research mapped; original-source reinspection blocked by access failure; no persistent production images saved; final case verification pending.
+
+
+
+## CBN Consumer Protection Regulations — first visual capture-review batch
+
+**Review date:** 31 December 2026  
+**Primary document:** CBN Consumer Protection Regulations 2019, official CBN-hosted PDF (39 pages): https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
+
+### Pages rendered and visually reviewed in the browser research session
+
+| Capture ID | Printed page | PDF viewer page index (zero-based) | Content checked | Research visual result | Persistent production file |
+|---|---:|---:|---|---|---|
+| CBN-03 | 11 | 12 | Section 4.3 pre-contract disclosure; KFS; two-day draft review; three-working-day cooling-off | Rendered and legible | Not saved |
+| CBN-04 | 14 | 15 | Section 4.6 default repayment disclosure | Render failed in viewer; text extraction available | Not saved; still outstanding |
+| CBN-05 | 15 | 16 | Section 5.1 general business conduct | Rendered and legible | Not saved |
+| CBN-06 | 16 | 17 | Section 5.2 responsible lending; repayment capacity; financial difficulty; guarantor confirmation | Rendered and legible | Not saved |
+| CBN-07 | 17 | 18 | Sections 5.2.8–5.2.10; guarantor updates and discharge letter | Rendered and legible | Not saved |
+| CBN-08 | 18 | 19 | Sections 5.4 and opening of 5.5; data protection and prior notice | Rendered and legible | Not saved |
+| CBN-09 | 19 | 20 | Sections 5.5.3–5.5.7; private-sale option, collateral-sale report, agent liability and contact restrictions | Rendered and legible | Not saved |
+| CBN-10 | 21 | 22 | Section 6.3 internal dispute resolution; 24-hour acknowledgement and tracking information | Rendered and legible | Not saved |
+| CBN-11 | 29 | 30 | Annexure A KFS form: contingent fees excluded from scheduled repayment amount; penalties/additional requirements; complaint escalation wording | Rendered and legible | Not saved |
+
+**Important page-number correction:** The PDF table of contents labels section 4.6 as printed page 14, but the section text itself appears on printed page 14 in the PDF extraction (PDF viewer page 15, zero-based). Do not confuse the page footer on the rendered page: viewer page index 15 displays printed page 14. Earlier notes that called this printed page 15 were wrong; revert to **printed page 14**. Keep both labels in the asset register: printed page 14 / viewer page index 15.
+
+### Batch findings and source-quality notes
+
+- Section 4.3.5 and 4.3.6 are distinct: two calendar days to review a draft before signing (unless waived in writing), then three working days after signing to cancel without penalty or charges (unless waived in writing).
+- Section 5.2.2 requires assessment of sustainable repayment capacity; sections 5.2.4–5.2.5 require a financial-difficulty policy and engagement when early repayment difficulty is detected.
+- Sections 5.2.7–5.2.9 contain guarantor understanding/advice, periodic update and discharge-letter requirements.
+- Section 5.5.7 restricts specified third-party contact and debt-recovery calls between 9pm and 8am absent prior consent; retain the stated exceptions.
+- Annexure A warns that scheduled repayment amounts do not include event-dependent fees such as late-payment fees. The form's generic example of a late-payment fee must not be presented as a universal bank charge.
+- The page image for section 4.6 still failed to render in the browser screenshot tool. The text extraction remains readable and confirms the operative text, but a production screenshot is still not available.
+- The KFS annexure page is an example/template, not evidence that every lender's actual loan offer uses the same numbers or penalty terms.
+
+### Asset handling limitation
+
+The browser screenshot tool rendered these pages for research inspection, but did not expose downloadable image files or a persistent asset path in the working container. Therefore **zero production image files have been created or verified** in this batch. Do not mark CBN-03, CBN-05–CBN-11 as production assets saved. They are research-session visual inspections only. A separate PDF download/render workflow is required to create reusable PNG/JPG files and populate the production asset register.
+
+### Research screenshot references
+
+- CBN-03: `turn569985view1`
+- CBN-05: `turn409282view0`
+- CBN-06: `turn409282view1`
+- CBN-07: `turn409282view2`
+- CBN-08: `turn409282view3`
+- CBN-09: `turn197226view0`
+- CBN-10: `turn409282view4`
+- CBN-11: `turn197226view3`
+- CBN-04 render failed: `turn569985view3`
