@@ -2,7 +2,7 @@
 
 **Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
 **Date:** 31 December 2026  
-**Status:** Opening and original Sections 1–8 plus closing were reviewed and accepted. Corrected Sections 1–7 have since been reviewed and approved by the user on 31 December 2026. Corrected Section 8 remains subject to staged user review. This is a working narration draft, not final recording copy and not approved for production.  
+**Status:** Opening and Sections 1–8 plus closing have been reviewed and accepted. Corrected Sections 1–8 have also been reviewed and approved by the user on 31 December 2026. The working narration is ready for final source and legal-clearance review; it is not yet approved for recording or production. This is a working narration draft, not final recording copy and not approved for production.  
 **Research scope:** Nigeria first.  
 **Runtime:** Not fixed; determine after narration and comprehension review.  
 **Editorial control:** Do not draft the next section until the current section has been reviewed and accepted. Preserve the conversational bridges and plain-language explanation standard.
@@ -746,6 +746,7 @@ Before you accept a bank loan or agree to guarantee someone else's loan, what ex
 - Section 1 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 2 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 3 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the GSI operational framework from the broader contractual undertaking and regulatory set-off process in the CBN's August 2019 circular, and includes the 2022 change to GSI attempt frequency with the relevant conditions preserved.
+- Section 8 and the closing were corrected after the final narration audit and explicitly approved by the user on 31 December 2026. The seven-question checklist now includes both GSI and broader contractual set-off provisions, and the draft-review/cooling-off periods are qualified. Final legal-source verification of the applicable CBN provisions remains required before recording.
 - Section 7 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It preserves the case's factual sequence, including that Shidiak signed before the additional £800 was advanced, and limits the legal lesson to the manager's knowledge of the guarantor's misunderstanding and failure to explain the wider guarantee. Recheck the original report and exact legal terminology before publication.
 - Section 6 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It qualifies movable-asset repossession without a court order by reference to consent in the security agreement; distinguishes the Movable Assets Act from CBN consumer-protection provisions; explains net sale proceeds, possible shortfall or surplus; and adds guarantor protections, including the five-business-day discharge-letter requirement. Verify current statutory and regulatory wording before publication.
 - Section 5 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It clarifies fair debt-recovery requirements, limits on third-party contact and requests, permitted contact hours, financial-institution responsibility for collection agents, complaint evidence/escalation, and the distinction between civil breach of contract and independently criminal conduct. Verify the exact scope of CBN Regulation 5.5 and applicable complaint-escalation conditions before publication.
@@ -771,7 +772,7 @@ Now you understand that accepting the loan means more than receiving money and p
 
 So, before you press that button or sign the agreement, what should you check?
 
-Let's go through it.
+Let's go through seven important questions.
 
 **First: How much am I actually receiving?**
 
@@ -805,13 +806,15 @@ Understand the loan agreement and any mandate you are asked to give.
 
 In particular, know whether the Global Standing Instruction applies to your facility and what eligible accounts and funds may be reached if you default.
 
-Do not sign a mandate you do not understand.
+Read the repayment and set-off provisions too. Do not assume that the GSI mandate is the only recovery provision that may affect your funds.
+
+Do not sign a mandate or accept a clause you do not understand.
 
 **Fifth: What happens to my credit history if I fail to repay?**
 
 Understand that your repayment behaviour may be reported and may influence future lending decisions.
 
-Ask how you can access your credit information and challenge errors.
+Know how you can access your credit information and challenge errors.
 
 **Sixth: Am I providing collateral?**
 
@@ -835,9 +838,13 @@ Ask for the Key Facts Statement and the draft agreement.
 
 Take time to read them.
 
-Under the CBN's 2019 Consumer Protection Regulations, there are provisions concerning pre-contract disclosure, time to review a draft contract and a cooling-off period after signing, subject to the applicable conditions and any permitted waiver.
+The CBN's 2019 Consumer Protection Regulations contain provisions concerning the time to review a draft contract and a cooling-off period after signing.
 
-Understand how those provisions apply to your particular loan.
+For the applicable draft-review provision, the regulations provide a minimum two-day review period unless it is waived in writing.
+
+They also provide a three-working-day cooling-off period after signing, subject to the applicable conditions and any permitted waiver.
+
+Understand how those provisions apply to your particular loan, and do not assume that every facility or circumstance is treated identically.
 
 If the bank cannot clearly explain the costs, obligations and consequences, do not pretend you understand them just to complete the transaction.
 
@@ -855,7 +862,7 @@ It is:
 
 That is what you should know before you sign.
 
-## Closing
+### Closing
 
 A bank loan can provide an opportunity, meet an urgent need, or help you move forward.
 
