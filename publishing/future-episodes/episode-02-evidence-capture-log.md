@@ -519,3 +519,29 @@ Five selected Gazette pages (A51–A55; PDF physical pages 17–21) were rendere
 - The scans are 1323 × 1872 pixels because they preserve the A4 page geometry at 160 DPI; they were not stretched to the CBN batch's different dimensions.
 
 **Status:** 5 persistent PNG assets created and visually reviewed. Secured Transactions Act production-capture batch completed. Legal-currentness, later amendment/current interpretation and publication-use review remain open.
+
+
+## Nigeria Police Act 2020 — production asset batch
+
+**Capture date:** 31 December 2026  
+**Source file:** User-uploaded `Police-Act-2020-1.pdf` (70 physical PDF pages).  
+**Source identity:** Federal Republic of Nigeria, Official Gazette No. 148, Lagos, 21 September 2020, Vol. 107, Act No. 2 — Nigeria Police Act, 2020.  
+**Local output directory:** `/mnt/data/lifeconomist-episode02-police-act-source/captures/`  
+**Download package:** `/mnt/data/lifeconomist-episode02-police-act-source/lifeconomist-episode02-npa-evidence-captures.zip`
+
+Two selected pages were rendered at 160 DPI and opened for full-resolution visual inspection:
+
+| Asset | PDF physical page (1-based) | Printed page | Content | Saved file | Dimensions | Review |
+|---|---:|---|---|---|---|---|
+| NPA-01 | 1 | Cover | Gazette identity, issue number, volume, date and Act listing | `NPA-01-01.png` | 1147 × 1527 | Passed |
+| NPA-02 | 23 | A46 | Sections 31–35, including section 32(2) and suspect rights | `NPA-02-23.png` | 1162 × 1539 | Passed |
+
+### Visual and editorial checks
+
+- NPA-01 visibly identifies Official Gazette No. 148, Lagos, 21 September 2020, Vol. 107, and lists the Nigeria Police Act 2020 as Act No. 2, pages A25–92.
+- NPA-02 visibly shows printed page A46 and sections 31–35. Section 32(2) reads: “A person shall not be arrested merely on a civil wrong or breach of contract.”
+- Preserve the word **“merely”**. The provision is not a blanket immunity from arrest where an independently alleged criminal offence exists.
+- The supplied PDF carries SabiLaw download watermarks. Publication-use and reproduction clearance remain open.
+- This capture verifies the supplied 2020 Gazette copy, not the current consolidated state of the law. The 2024 amendment/current-law check remains open.
+
+**Status:** 2 persistent PNG assets created and visually reviewed. Nigeria Police Act production-capture batch 1 completed. Current-law and publication-use checks remain open.
