@@ -746,3 +746,79 @@ CBN's 2020/2021 and 2022/2023 public fiscal policy guidelines state that banks a
 The 2017 guideline and 2022 circular have been text-inspected from official CBN PDFs, but no new persistent PNGs have yet been created and visually reviewed. This is not a production capture batch. If selected for the final visual evidence pack, capture the relevant pages from clean PDFs and record exact physical/printed page numbers and image dimensions.
 
 **Status:** Public primary texts inspected; CRMS identity, bank decision role, pre-disbursement timing, no-upper-or-lower-limit wording and 2022 OFI extension are now supported. Later-amendment check, clean 2018 public text, 2019 Regulation, bureau licence list and publication capture/clearance remain outstanding.
+
+
+## Research checkpoint — National Credit Reporting System Regulation 2019 and bureau identities
+
+**Research date:** 31 December 2026  
+**Purpose:** Locate the 2019 regulatory instrument, verify the names of licensed private credit bureaux from CBN material, and clarify which borrower rights can be stated safely.
+
+### 1. National Credit Reporting System Regulation 2019 — instrument not yet obtained
+
+Searches of CBN's public domain and other official-facing sources did not locate a clean, directly downloadable copy of the full *National Credit Reporting System Regulation, 2019*. CBN policy guidelines for 2020/2021, 2022/2023 and 2024/2025 identify the Credit Reporting Act 2017 and the 2019 Regulation as the framework for private credit bureaux. This confirms that CBN has publicly referred to the Regulation as part of the governing framework, but it does not supply the Regulation's full text or prove its current status in 2026.
+
+Do not infer the Regulation's detailed clauses from summaries or reproduce unverified section numbers. Obtain the actual instrument, its issuing authority, commencement/publication details and any amendment/replacement history before treating it as a primary source.
+
+### 2. Names of the three private credit bureaux — CBN historical official confirmation
+
+CBN's *Banking Supervision Annual Report 2019* states that three private credit bureaux were licensed:
+- CRC Credit Bureau Limited;
+- CR Services Credit Bureau Plc; and
+- First Central Credit Bureau Limited (formerly XDS Credit Bureau Limited).
+
+Official CBN report:
+https://www.cbn.gov.ng/out/2021/bsd/banking%20supervision%20annual%20report%202019.pdf
+
+CBN's *Financial Stability Report — June 2024*, Table 3.16, lists bureau-specific statistics under:
+- CRC Credit Bureau Ltd;
+- CR Services Credit Bureau Plc; and
+- First Central Credit Bureau Ltd.
+
+Official CBN report:
+https://www.cbn.gov.ng/Out/2025/FPRD/JUNE%202024%20FSR%20-%20FINAL.pdf
+
+CBN's December 2025 Financial Stability Report confirms that the number of licensed bureaux remained three in the review period. The June 2024 report provides the three names in a CBN table. Together these are stronger than bureau self-description alone and support the editorial statement that these were the three bureau operators reported by CBN in its 2024 statistics, with three still licensed at end-2025. Do not imply that the June 2024 list itself is a fresh licence register as at December 2026. A current dated CBN licence list is still preferable if one can be obtained.
+
+The Credit Bureau Association of Nigeria (CBAN) public website also identifies the three operators by linking to CreditRegistry, FirstCentral and CRC. CBAN is an industry association, not the licensing authority:
+https://cban.ng/
+
+### 3. Borrower rights and obligations — Credit Reporting Act text cross-check
+
+The following Act provisions are available in a text-readable copy and have been cross-checked against the uploaded Bill scan, but the enacted Gazette copy is still required for final legal clearance:
+
+- **Section 2:** a person may not operate as a credit bureau without CBN licensing.
+- **Section 4:** CBN's CRMS retains regulatory/prudential functions; a bureau may request information from CRMS and other public registries.
+- **Section 6:** bureau data-quality and correction duties, including procedures for disputes and correction of inaccurate, invalid or incomplete information.
+- **Section 7:** credit information may be accessed only for a statutory permissible purpose. These include credit applications, guarantor assessment, review/renewal/restructuring/monitoring of existing facilities, debt collection/enforcement and a data subject's request to validate their own information.
+- **Section 9:** privacy/confidentiality rights; data providers may supply information to bureaux without first obtaining the subject's consent; disclosure by a bureau to a user is controlled by data-exchange agreement/permissible purpose or written consent, subject to statutory exceptions. A data subject is entitled to one free credit report per year. A person contesting accuracy must notify the bureau within 15 working days after receipt. If a credit application is declined based on a report, the user must communicate the reason and provide a copy of the report without additional cost within the statutory 15-working-day period.
+- **Section 12:** credit-information users must protect confidentiality and use information only for permissible purposes; they must obtain reports from at least one bureau before granting credit, subject to the statutory exception. Do not merge this Act minimum with CBN operational guidance requiring two bureau reports.
+- **Section 13:** written complaints to the provider or bureau; investigation and outcome communication within 10 working days; unresolved matter referral to CBN within the statutory period; CBN resolution within 10 working days. Data must be marked as disputed while the dispute is investigated. Preserve the exact statutory sequence in any narration.
+
+Text sources used for cross-checking:
+- PLACNG uploaded scan (labelled a Bill, certification dated 26 May 2017): https://placng.org/i/wp-content/uploads/2019/12/Credit-Reporting-Act-2017.pdf
+- Text-readable copy of the Act: https://repo.podus.ai/laws/credit-reporting-act/
+- CBN Rule Book Volume I, Credit Bureau Guidelines: https://www.cbn.gov.ng/out/2020/fmd/cbn%20rule%20book%20volume%201.pdf (marked “Classified as Confidential”; not cleared for reproduction).
+
+### 4. Two-bureau report rule — do not overstate currentness
+
+The CBN Rule Book Volume I contains clauses 5.4.1–5.4.5 requiring banks/OFIs to have data-exchange agreements with at least two bureaux, obtain reports from at least two bureaux for new facilities and specified review events, and update data at least monthly. The compendium is marked “Classified as Confidential”. CBN 2020/2021 and 2022/2023 policy material also contains the two-bureau requirement; a 2024/2025 copy repeats it but is likewise marked confidential. No clean, public 2025/2026 or 2026/2027 confirmation was found in this checkpoint. The Act section 12 requirement to obtain at least one report and the CBN operational two-bureau rule are distinct legal/regulatory layers. Keep the two-bureau procurement requirement out of consumer-facing narration until a current, publication-cleared operative source is obtained.
+
+### 5. Editorially useful explanation
+
+A credit bureau is not simply a blacklist. It compiles credit information from permitted sources and provides reports for statutory purposes. A report may contain positive and negative repayment information. A lender uses the information in its own credit assessment; the bureau does not itself make the lender's decision. A borrower can request their free annual report and challenge inaccurate or incomplete information through the statutory dispute process.
+
+Do not describe every late payment as an automatic permanent ban on borrowing. The effect depends on the data reported, the lender's own assessment and applicable policies.
+
+### 6. Capture status and outstanding work
+
+No new production PNG captures were created in this checkpoint. This is research and text cross-checking only.
+
+Outstanding:
+1. Obtain the actual National Credit Reporting System Regulation 2019 from an authoritative source and verify its current status.
+2. Obtain the enacted Federal Gazette copy of the Credit Reporting Act 2017 and compare it with the uploaded scan and text copies.
+3. Seek a current dated CBN licence list for the three bureaux, rather than relying on historical CBN reports plus the December 2025 count.
+4. Resolve the two-bureau operational rule from a public, current and publication-cleared source.
+5. Do not reproduce confidentially marked CBN Rule Book content.
+6. Once authoritative documents are obtained, capture selected pages and visually inspect them before adding production asset IDs.
+
+**Status:** Bureau names corroborated by CBN reports for the 2019 and June 2024 reporting periods; three licensed bureaux reconfirmed by CBN at end-2025. Regulation 2019 not located as a primary instrument. Enacted Gazette text and current licence list remain open. No new visual capture batch.
