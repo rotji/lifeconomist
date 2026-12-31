@@ -307,7 +307,9 @@ There is another consequence that may follow you even after the immediate repaym
 
 ### Section 4 — Can a loan default affect your ability to borrow again?
 
-Imagine that our borrower eventually settles the outstanding loan.
+Let's return to our borrower.
+
+You eventually settle the outstanding loan.
 
 The bank has recovered its money, and the loan is no longer outstanding.
 
@@ -315,61 +317,83 @@ Does that mean the matter is completely over?
 
 Not necessarily.
 
-There is another part of the banking system that borrowers need to understand: credit reporting.
+There is another part of the financial system you need to understand: **credit reporting**.
 
 When you borrow money from a financial institution, information about that credit facility and how you repay it may be reported to credit information systems.
 
-This information can form part of your credit history.
+That information can become part of your credit history.
 
 Think of your credit history as a record of your borrowing behaviour.
 
-It may show the loans you have taken, how much you owe, whether repayments were made as agreed, and whether any obligations became overdue or remained unpaid.
+It may show the credit facilities you have taken, how much you owe, whether you made repayments as agreed, and whether any payments became overdue or remained unpaid.
 
 Why does this matter?
 
-Because when you apply for another loan, a lender may examine your credit information as part of deciding whether to lend to you.
+Because when you apply for another loan, a lender may examine your credit information when deciding whether to lend to you.
 
-Let's say two people apply for the same loan.
+Imagine two people applying for credit.
 
-The first person has a record of making repayments as agreed.
+The first has a record of making repayments as agreed.
 
 The second has a history of missed repayments and unresolved defaults.
 
-The lender may consider those records when assessing the risk of lending to each person.
+A lender may consider those records when assessing the risk of lending to each person.
 
-This does not mean the first person is guaranteed approval or the second person is automatically rejected.
+This does not mean the first person is guaranteed approval or that the second person will automatically be rejected.
 
-The lender may also consider income, existing debts, employment or business circumstances, the amount requested, and its own lending policy.
+A lender may also consider income, existing debts, employment or business circumstances, the amount requested, and its own lending policy.
 
 But your repayment history can influence that decision.
 
-Now, there are two important credit information systems in Nigeria that we should distinguish.
+Now, there are two important systems in Nigeria that we need to distinguish.
 
 The first is the **Credit Risk Management System**, commonly called CRMS, operated by the Central Bank of Nigeria.
 
 The second is the system of licensed private credit bureaus.
 
-These are not the same institution.
+These are not the same thing.
 
-CRMS is a central credit-risk information system used by the Central Bank and participating financial institutions under the applicable framework.
+CRMS is a credit-risk information system maintained by the CBN for regulatory and prudential purposes. Participating financial institutions submit credit information under the applicable framework.
 
-Credit bureaus collect and maintain credit information and provide credit reports to authorised users, subject to the relevant rules.
+Private credit bureaus, on the other hand, collect and maintain credit information and provide credit reports to authorised users under the Credit Reporting Act.
 
-A credit report is not necessarily the same thing as a credit score.
+The Act also provides for credit bureaus to obtain relevant information from CRMS and include it in their reports.
 
-A report contains information about your credit accounts and repayment history.
+So, CRMS and private credit bureaus are connected, but they perform different roles.
 
-A score is a numerical assessment produced using a particular scoring method. Different providers may use different models.
+There is another distinction worth understanding.
 
-So, do not assume that every credit report automatically gives you one universal score that every bank must use.
+A credit report is not necessarily the same as a credit score.
 
-What should you take away from this?
+A credit report contains information about your credit accounts and repayment history.
+
+A credit score is a numerical assessment produced using a particular scoring method.
+
+Different providers may use different scoring models. So, do not assume that every lender uses one universal score or that a single number automatically determines whether you qualify for a loan.
+
+Now, what happens if you have already repaid a loan that previously went into default?
+
+Repayment matters, but you should not assume that settling the debt automatically removes every record of the earlier repayment problem.
+
+The information held by credit reporting systems is governed by applicable rules. A lender may still consider the history when assessing a new application.
+
+But you also have rights.
+
+Under the Credit Reporting Act, you can request one free credit report from a credit bureau each year.
+
+You also have the right to challenge information in your report that you believe is inaccurate.
+
+The Act sets a 15-working-day period from receiving the report for making that challenge.
+
+And if a credit application is declined because of information in your credit report, the Act gives you the right to be informed of the reason and to receive a copy of the report at no extra cost, within the period stated in the Act.
+
+So, what should you take away from this?
 
 A loan is not only about the money you receive today.
 
-Your repayment behaviour may become part of the information lenders consider when you need credit again.
+How you repay it may affect the information available to lenders when you need credit again.
 
-That is why you should take repayment dates seriously, check your credit information when appropriate, and challenge inaccurate information through the proper channels.
+That is why you should take repayment dates seriously, check your credit information when appropriate, and challenge inaccurate records through the proper channels.
 
 But credit records are not the only concern when a borrower defaults.
 
@@ -669,13 +693,14 @@ Before you accept a bank loan or agree to guarantee someone else's loan, what ex
 
 ## Review record and next steps
 
-- Opening and original Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026. Corrected Sections 1, 2 and 3 have since been separately reviewed and approved on 31 December 2026.
+- Opening and original Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026. Corrected Sections 1, 2, 3 and 4 have since been separately reviewed and approved on 31 December 2026.
 - Section 5, on debt-recovery limits and borrower protections, was reviewed and accepted by the user on 31 December 2026.
 - Section 6, on collateral, enforcement, possible shortfalls and guarantees, was reviewed and accepted by the user on 31 December 2026.
 - Section 7, on John Shidiak v Bank of West Africa Ltd, was reviewed and accepted by the user on 31 December 2026.
 - Section 1 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 2 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
-- Section 3 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the GSI operational framework from the broader contractual undertaking and regulatory set-off process in the CBN's August 2019 circular, and includes the 2022 change to GSI attempt frequency with the relevant conditions preserved. It distinguishes overdue instalments from contractual default, clarifies the seven-day default-charge rule is not a general recovery moratorium, and adds the CBN financial-difficulty engagement requirement. Its APR explanation now distinguishes the applicable CBN calculation methods, and its KFS explanation makes clear that the KFS is neither an offer of credit nor the loan contract.
+- Section 3 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the GSI operational framework from the broader contractual undertaking and regulatory set-off process in the CBN's August 2019 circular, and includes the 2022 change to GSI attempt frequency with the relevant conditions preserved.
+- Section 4 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the CBN's CRMS from licensed private credit bureaus and adds the borrower's annual free-report and dispute rights under the Credit Reporting Act 2017. It distinguishes overdue instalments from contractual default, clarifies the seven-day default-charge rule is not a general recovery moratorium, and adds the CBN financial-difficulty engagement requirement. Its APR explanation now distinguishes the applicable CBN calculation methods, and its KFS explanation makes clear that the KFS is neither an offer of credit nor the loan contract.
 - The ₦500,000 illustration is hypothetical: ₦10,000 upfront fees deducted, ₦490,000 net proceeds, ₦75,000 interest and ₦575,000 scheduled repayments. The ₦85,000 difference is relative to net proceeds. Do not invent an APR for this example without a defined repayment schedule and the correct CBN formula.
 - The GSI explanation is intentionally qualified. Before final recording, verify current guideline wording, qualifying accounts, joint-account treatment, participating institutions and any amendments.
 - The CBN 2019 Consumer Protection Regulations remain the cited baseline in this draft; check for later final instruments before publication.
