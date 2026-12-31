@@ -96,3 +96,14 @@ The next useful work is source capture and evidence organisation. Descript becom
 - [ ] Final captured-evidence-to-recording-copy comparison completed.
 
 **Updated audit disposition (31 December 2026):** Controlled production captures are now complete for the CBN 2019 Regulations (9 images), Secured Transactions in Movable Assets Act 2017 (5 images), and Nigeria Police Act 2020 (2 images). Other source groups still require capture or resolution. Not ready for recording, editing, publication or final production approval.
+
+
+## Updated disposition — Credit Reporting Act capture batch (31 December 2026)
+
+A user-uploaded 16-page scan labelled *Credit Reporting Act, 2017 — A Bill* was rendered and seven selected pages were saved and visually reviewed (CRA-01–CRA-07). The asset register is now recorded at `episode-02-cra-asset-register-batch-1.md`; the evidence capture log records the page-level results.
+
+This closes the **page-capture task for the uploaded scan only**. It does not close the legal-source verification. The final page certifies a true copy of the Bill passed by both Houses, dated 26 May 2017; the copy does not itself establish Federal Gazette publication or current consolidated status. Visible scan/strike-through marks also cross portions of operative pages and require comparison with a clean authoritative copy.
+
+**Remaining for this source group:** obtain/verify the enacted Gazette text; check later regulations, directives and current CBN bureau/CRMS requirements; resolve the status of confidentially marked CBN Rule Book material; then complete the final narration-to-source check. Do not treat the CRA capture batch as legal clearance or recording approval.
+
+**Updated overall capture status:** CBN Regulations (9 images), Secured Transactions Act (5 images), Police Act (2 images), and the uploaded Credit Reporting Act scan (7 images) have controlled page captures and registers. GSI/set-off reproduction/access questions and Shidiak source retrieval remain open. Current-law checks remain open across all source groups. Not ready for recording, editing, publication or final production approval.
