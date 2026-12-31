@@ -45,3 +45,40 @@ The PDF contains a circular cover and then the body of the Regulations. The PDF 
 **Source inspection progress:** Partial; relevant text and several original PDF pages have been checked.  
 **Production image assets saved:** None verified yet.  
 **Next action:** Complete the remaining CBN page previews, capture the correct pages as persistent image files, visually inspect them at intended on-screen size, and populate the asset register. Do not mark the CBN batch complete until those files exist and pass review.
+
+
+## Batch 1 — second visual inspection pass
+
+**Inspection date:** 31 December 2026  
+**Original source opened:** Official CBN PDF (39 pages).  
+**Important limitation:** The following are successful rendered-page inspections in the research session. They are not persistent PNG files in the repository. Therefore all production asset statuses remain **Pending**.
+
+| Capture ID | Printed page / clause | Second-pass result | Notes |
+|---|---|---|---|
+| CBN-01 | PDF viewer page 1, circular dated 20 December 2019 | Visually inspected successfully | The first page is a CBN circular titled “Issuance of Consumer Protection Regulations”, reference CPD/DIR/GEN/CIR/01/002. It is not the Regulations' own cover page. |
+| CBN-02 | Printed page 29, Annexure A — KFS | Visually inspected successfully | The lower part of the template shows that event-dependent fees (for example, late-payment fees) may not be included in the scheduled repayment amounts. The template also contains example penalty/cooling-off wording; do not treat the example fee as a universal tariff or let it override applicable contract terms and rules. |
+| CBN-03 | Printed pages 30–31, Annexures B and C | Both pages visually inspected successfully | Annexure B is specifically for term loans of one year and above. Annexure C is specifically for overdrafts and other short-term loans below one year. Both define total cost to include other fees and third-party charges. |
+| CBN-04 | Printed page 14, clause 4.6 | Text inspected; visual render attempt failed | The extracted official PDF text remains readable and confirms the separate DMB and non-DMB notification rules. A production image is still required. |
+| CBN-05 | Printed page 16, clauses 5.2.4–5.2.5 | Visually inspected successfully | The page also contains responsible-lending provisions 5.2.1–5.2.3. The engagement duty follows early detection of repayment difficulties; it is not a promise of automatic restructuring. |
+| CBN-06 | Printed pages 16–17, clauses 5.2.7–5.2.9 | Visually inspected successfully | Page 17 continues the guarantor advice alternatives and then sets out periodic updates and the discharge letter rule. |
+| CBN-07 | Printed pages 18–19, clauses 5.5.1–5.5.7 | Visually inspected successfully | Both pages are readable. Page 19 contains the 30-day private-sale option, proceeds/reporting rules and restrictions on third-party contact and collection hours. |
+| CBN-08 | Printed page 12, clauses 4.3.5–4.3.6 | Visually inspected successfully | The two-day draft-review period and three-working-day post-signing cooling-off period appear together but are distinct. Both contain written-waiver qualifications. |
+| CBN-09 | Printed pages 20–23, clauses 6.1–6.4 | Pages 20–22 visually inspected; page 23 not inspected in this pass | Page 20 establishes institution-first complaints and acknowledgement within 24 hours. Page 21 sets out the internal dispute-resolution process and second-level review. Page 22 continues that process. These acknowledgement and resolution timelines must not be conflated. |
+
+### Corrections and safeguards from this pass
+
+1. **CBN-01 naming:** Refer to the first page as the CBN circular issuing the Regulations, not as the Regulations' own cover.
+2. **KFS template examples:** The example late-payment fee and early-liquidation wording in Annexure A are template content. Do not present them as a universal fee or as a substitute for checking the actual offer and applicable rules.
+3. **APR:** Both formulas explicitly include other fees and third-party charges in total cost. They remain category-specific; do not use one formula for every loan.
+4. **Complaints:** Acknowledgement within 24 hours is not the same as resolution within 24 hours. The applicable resolution period depends on the complaint category in Annexure D.
+5. **Visual capture failures:** CBN-04 (printed page 14) and CBN-09 (printed page 23) still need successful page rendering. Do not mark either production-ready.
+
+### Current CBN batch status
+
+- Official PDF opened and its page count confirmed: **39 pages**.
+- Core source passages text-inspected.
+- Most relevant pages rendered and visually reviewed.
+- Remaining visual inspection: CBN-04 printed page 14 and CBN-09 printed page 23.
+- Persistent production image files saved in repository: **0 verified**.
+- Asset register: **not yet populated with saved files**.
+- CBN batch: **not complete**.
