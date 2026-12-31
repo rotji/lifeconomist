@@ -447,3 +447,45 @@ Earlier audit wording that described clause 4.6 as printed page 15 was incorrect
 ### Current disposition
 
 The official PDF is accessible for browser text inspection and some page renders, but direct download/render-to-file is blocked in this environment. Actual reusable production image capture therefore cannot proceed through the present route. To continue without falsely claiming asset creation, obtain the PDF as a user-uploaded conversation file or use a local browser/PDF application to export the selected pages. Once the PDF file is available in the working container, render pages to PNG, visually inspect each image, and populate the asset register. Until then, all current CBN screenshot references remain research-session previews only.
+
+
+
+## CBN first production asset batch — files created and visually reviewed
+
+**Capture date:** 31 December 2026  
+**Source file:** User-uploaded copy of the CBN Consumer Protection Regulations 2019 PDF (39 pages; PDF metadata shows creation/modification date 22 December 2019).  
+**Official source URL:** https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf  
+**Local output directory:** `/mnt/data/lifeconomist-episode02-cbn-captures/`  
+**Download package:** `/mnt/data/lifeconomist-episode02-cbn-evidence-captures.zip`
+
+The uploaded original was available in the working container. Pages were rendered directly from the PDF at 160 DPI to PNG (1360 × 1760 pixels), avoiding the earlier browser screenshot failure. The saved images were visually reviewed using a contact sheet and full-resolution inspection of the key default-disclosure and complaint-handling pages.
+
+| Asset | PDF physical page (1-based) | Printed footer page | Content | Saved file | Review |
+|---|---:|---:|---|---|---|
+| CBN-03 | 13 | 11 | Section 4.3 pre-contract disclosures, KFS, draft review and cooling-off | `CBN-03.png` | Passed |
+| CBN-04 | 16 | 14 | Section 4.6 default repayment notification and disclosure | `CBN-04.png` | Passed; earlier failed page now captured |
+| CBN-05 | 17 | 15 | Section 5.1 general business conduct | `CBN-05.png` | Passed |
+| CBN-06 | 18 | 16 | Section 5.2 responsible lending and financial difficulty | `CBN-06.png` | Passed |
+| CBN-07 | 19 | 17 | Sections 5.2.7–5.2.10 guarantor confirmations, updates and discharge | `CBN-07.png` | Passed |
+| CBN-08 | 20 | 18 | Sections 5.4–5.5 privacy and debt collection opening | `CBN-08.png` | Passed |
+| CBN-09 | 21 | 19 | Sections 5.5.3–5.5.7 private sale, sale report and recovery-agent conduct | `CBN-09.png` | Passed |
+| CBN-10 | 23 | 21 | Section 6.3 internal dispute resolution and 24-hour acknowledgement | `CBN-10.png` | Passed |
+| CBN-11 | 30 | 28 | Annexure A Key Facts Statement template | `CBN-11.png` | Passed |
+
+### Asset register and package
+
+- `asset-register.csv` records asset ID, filename, source, PDF page, printed page, content, dimensions, visual review and status.
+- `README.md` records source, page mapping, editorial cautions and the official URL.
+- `contact-sheet.jpg` provides a nine-page overview.
+- ZIP package contains nine PNG captures plus the CSV register, README and contact sheet.
+
+### Visual and editorial checks
+
+- All nine PNGs are 1360 × 1760 pixels and were reviewed for legibility and correct page identity.
+- CBN-04 visibly shows printed page 14 and section 4.6. The default-charge notification text is legible.
+- CBN-10 visibly shows printed page 21 and section 6.3; it specifies acknowledgement within 24 hours and a unique tracking number, contact details, expected timeline, escalation options and assurance the complaint is being addressed.
+- CBN-11 is a KFS template/example; its illustrative fields and figures are not universal loan terms.
+- The two-day draft-review period and three-working-day post-signing cooling-off period are separate.
+- This batch verifies the content and image quality of the 2019 document only. It does not close the legal-currentness check.
+
+**Status:** 9 persistent PNG assets created and visually reviewed. First CBN production-capture batch completed. Legal-currentness and publication-use review remain open.
