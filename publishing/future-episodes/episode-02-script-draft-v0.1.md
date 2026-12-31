@@ -192,3 +192,30 @@ It is: **“How much will I receive, and how much will I have to pay back altoge
 ### Review gate
 
 This is a working narration, not approved. The user should review whether the explanation of APR, the dated Access example and the practical lesson are clear before we draft the next section.
+
+
+---
+
+## Evidence-audit correction and narration sequence (31 December 2026)
+
+The completed evidence audit in the research log supersedes any earlier placeholder or simplified legal explanation in this draft. Before a section is approved, apply the corrected teaching sequence in the script architecture.
+
+Controlling corrections:
+- Explain the borrower's actual cashflows before defining APR; do not calculate Nigerian APR by multiplying a monthly rate by twelve.
+- Identify the CBN KFS as a summary, not the offer or contract. The signed agreement and incorporated documents must be checked.
+- Distinguish missed instalment, arrears and contractual default. Explain the distinct CBN default-charge notice timing for deposit money banks and other covered institutions.
+- Explain debt-recovery protections without implying legitimate contact is prohibited.
+- Distinguish credit report/history, credit score and lender assessment.
+- Do not simplify set-off and GSI into a same-bank/other-bank split.
+- Explain STMA movable-collateral enforcement safeguards and the possibility of a shortfall after sale.
+- Preserve the precise Shidiak judgment facts and limits.
+- Include the applicable draft-review/cooling-off qualifications, variable-rate consumer/SME early-liquidation-fee restriction, guarantor update/discharge rights and complaint route in the final checklist.
+
+The corrected sequence is:
+1. What exactly are you agreeing to repay? (repayment promise, actual proceeds, cost, APR, KFS and schedule)
+2. What happens when a payment is missed? (arrears/default, charges/notices, fair recovery and credit reporting)
+3. What money or property could be at risk? (collateral, guarantee, set-off and GSI)
+4. What the Shidiak case teaches (specific guarantee dispute and its limits)
+5. Before you accept (document review and practical checklist)
+
+Do not draft the next section until the current section has been read aloud/reviewed and approved by the user.
