@@ -179,3 +179,14 @@ Further targeted searches did not locate the full National Credit Reporting Syst
 The Act transcription adds a useful precise point: section 3(3)(a) says a bureau must not offer an opinion on a data subject's creditworthiness when issuing a report. This supports explaining that the bureau reports information; the lender makes its own lending decision. Final legal reliance remains subject to Gazette comparison.
 
 **Next actions:** retrieve and inspect the Gazette scan or official National Assembly original; obtain the 2019 Regulation from CBN or an authoritative legal library; obtain a current CBN licence register; then capture/visually inspect selected pages and reconcile the narration. No new image captures or legal clearance were completed. Recording/editing remain on hold.
+
+
+## National Assembly catalogue retrieval checkpoint (31 December 2026)
+
+The official National Assembly Legislative Publications & Acts catalogue lists the Credit Reporting Act 2017 under the 8th Parliament, 3rd Session, uploaded 6 December 2017, document ID 9420. This is a verified official catalogue entry and a better provenance lead than the previously identified third-party mirror. However, the official download endpoint (both `/documents/download/9420` and `/document/download/9420`) did not open in this session; no PDF bytes were obtained, compared or visually inspected. The Official Gazette archive PDF also remained inaccessible to the reader.
+
+Further searches did not locate the actual National Credit Reporting System Regulation 2019. CBN policy publications refer to it but do not reproduce it. The title and legal form of the instrument also need confirmation; do not assume it is necessarily a standalone Gazette regulation until the source is obtained.
+
+A secondary legal transcription contains at least one apparent internal cross-reference inconsistency (its definition of “permissible purpose” points to a different section from the detailed list). This reinforces that section references and exact wording must be checked against the Gazette before narration.
+
+**Status:** Official National Assembly catalogue listing verified; underlying Act PDF and Gazette pages not retrieved; 2019 Regulation still missing. No capture or legal-clearance status changed. Recording/editing remain on hold.
