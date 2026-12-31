@@ -124,3 +124,15 @@ A fresh CBN currentness checkpoint has been added to the evidence capture log.
 The safe editorial distinction is now better supported: CBN CRMS is the CBN's regulatory credit-risk database, while private credit bureaux are separately licensed entities that provide credit reports for authorised purposes. The Act itself recognises CRMS as a source/provider that can collaborate with bureaux. Neither should be described as one and the same system.
 
 This research update does not authorise recording or editing.
+
+
+## Follow-up source retrieval — direct CBN CRMS circulars (31 December 2026)
+
+The evidence log now records direct CBN public-web copies of:
+- the 27 February 2017 redesigned CRMS circular (FPR/DIR/GEN/CRM/06/012);
+- the 24 May 2022 OFI enrolment circular (FPR/DIR/PUB/CIR/001/049), which expressly applies the 2017 and 2018 CRMS guidelines to OFIs and sets 1 August 2022 as the enforcement date for OFI submit-before-disbursement rendition;
+- the 6 June 2018 monthly compliance-check circular (FPR/DIR/GEN/CIR/07/002).
+
+These strengthen the CRMS primary-source trail. However, the attached full 2017/2018 operative guideline texts still need retrieval and inspection; the 2022 one-page circular needs a saved, visually reviewed capture if selected for production. The National Credit Reporting System Regulation 2019 has not yet been obtained as a clean official instrument. The current CBN list naming the three licensed bureaux remains outstanding. The legacy ₦1 million threshold on the CBN webpage and the two-bureau rule remain excluded from narration pending reconciliation against current, publication-cleared operative sources.
+
+No new recording or editing clearance is granted by this source retrieval.
