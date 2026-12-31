@@ -523,16 +523,102 @@ What happens when someone signs a guarantee believing it covers one limited amou
 
 There is a real Nigerian court case, decided in Jos, that helps us understand why reading and explaining a guarantee properly matters.
 
+### Section 7 — The Jos case: John Shidiak v Bank of West Africa Ltd
+
+Let's look at a real case from Jos.
+
+It is called **John Shidiak v Bank of West Africa Limited**.
+
+The case was heard by the High Court sitting in Jos, and judgment was delivered on 25 July 1963.
+
+It concerned a man named John Shidiak, a bank customer named Maroun Bichara, and a guarantee document prepared by the bank.
+
+To understand what happened, we need to go back to the arrangement between the two men.
+
+Maroun Bichara already had an overdraft with the bank.
+
+An overdraft is an arrangement that allows a customer to withdraw more money than is available in their account, up to an agreed limit.
+
+Bichara wanted an additional £800.
+
+Shidiak agreed to stand as guarantor for that additional amount. His understanding was that he was guaranteeing £800 for one month.
+
+But the document he signed said something much wider.
+
+It was a guarantee covering sums owed by Bichara to the bank, including existing and future obligations, whether Bichara owed the money alone or jointly with another person.
+
+The document placed a limit of £3,500 on the principal amount recoverable, with interest and specified banking charges and costs also covered.
+
+Think about the difference.
+
+Shidiak believed he was accepting responsibility for an additional £800 for one month.
+
+But the written guarantee exposed him to a much wider set of obligations, up to the stated limit and associated terms.
+
+How did this happen?
+
+The bank manager knew that Shidiak could not read English.
+
+Shidiak could read Arabic, but he could not read the language used in the guarantee document.
+
+The manager also knew that Shidiak believed he was signing a guarantee for only £800.
+
+Yet the manager did not explain that the document contained broader terms.
+
+The court examined the evidence and found that the manager understood Shidiak's belief about the limited guarantee but failed to explain the important difference in the document.
+
+There is an important detail here.
+
+The court did not simply say that Shidiak was protected because he could not read English.
+
+In fact, the court held that he could not claim protection under the Illiterates' Protection Ordinance because he was not totally illiterate; he could read and write Arabic.
+
+The court also explained that a guarantor does not automatically have a right to demand that a bank disclose every circumstance surrounding the borrower's account.
+
+But this case involved something different.
+
+The manager knew that Shidiak misunderstood the very document he was being asked to sign.
+
+The court held that the manager's failure to explain the material difference amounted to an implied misrepresentation.
+
+As a result, the guarantee was set aside as between Shidiak and the bank.
+
+What does this case teach us?
+
+First, the amount you believe you are guaranteeing may not be the amount or scope written in the document.
+
+Second, a guarantee may cover more than one particular loan or advance if its wording says so.
+
+And third, you should never rely only on someone's verbal description of a guarantee. You need to understand the actual written terms.
+
+This case is not a rule that every guarantee can be cancelled whenever someone says they misunderstood it.
+
+The court reached its decision based on the particular evidence, including what the bank manager knew and failed to explain.
+
+But the lesson is important.
+
+When you sign a guarantee, you may be taking on a serious financial obligation.
+
+Do not sign simply because you trust the borrower, the bank officer or the person who brought you the document.
+
+Understand what you are promising, how much you could be required to pay, and when that responsibility can arise.
+
+And that brings us to the final practical question.
+
+Before you accept a bank loan or agree to guarantee someone else's loan, what exactly should you check?
+
 ## Review record and next steps
 
 - Opening and Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026.
 - Section 5, on debt-recovery limits and borrower protections, was reviewed and accepted by the user on 31 December 2026.
 - Section 6, on collateral, enforcement, possible shortfalls and guarantees, was reviewed and accepted by the user on 31 December 2026.
+- Section 7, on John Shidiak v Bank of West Africa Ltd, was reviewed and accepted by the user on 31 December 2026.
 - The ₦500,000 illustration is hypothetical: ₦10,000 upfront fees deducted, ₦490,000 net proceeds, ₦75,000 interest and ₦575,000 scheduled repayments. The ₦85,000 difference is relative to net proceeds. Do not invent an APR for this example without a defined repayment schedule and the correct CBN formula.
 - The GSI explanation is intentionally qualified. Before final recording, verify current guideline wording, qualifying accounts, joint-account treatment, participating institutions and any amendments.
 - The CBN 2019 Consumer Protection Regulations remain the cited baseline in this draft; check for later final instruments before publication.
 - Credit reporting narration distinguishes credit history, credit report, credit score, CRMS, private bureaus and lender assessment. Recheck current operational details and relevant legal provisions before publication.
 - Section 5 teaches fair debt recovery, restrictions on intimidation/harassment, contact restrictions, agent accountability, complaint escalation and the distinction between ordinary inability to repay and independently established criminal conduct. Verify the precise scope of clause 5.5 and complaint-escalation conditions before publication.
 - Section 6 uses a hypothetical ₦1.8m secured debt and ₦1.5m vehicle sale to illustrate a possible ₦300k shortfall. This is illustrative only; actual liability depends on the security agreement, applicable enforcement law, costs and sale accounting. Movable assets are distinguished from land/buildings. Guarantees are treated separately from collateral.
-- Next narration section: the Jos case of John Shidiak v Bank of West Africa Ltd. Explain only the documented facts, the guarantee's scope, the manager's knowledge and the court's reasoning. Do not imply that inability to read English alone automatically invalidates a guarantee.
+- Section 7 presents the Jos decision as a fact-specific case: Shidiak's understanding of a limited £800 one-month guarantee differed from the wider written guarantee; the manager knew of the misunderstanding and failed to explain the material difference; the court found implied misrepresentation and set the guarantee aside as between Shidiak and the bank. Do not generalise the judgment into an automatic defence for all guarantors or claim that inability to read English alone invalidated this guarantee. Recheck the original report and exact legal terminology before recording.
+- Next narration section: a practical pre-signing checklist and closing that brings the viewer back to the opening loan offer. Keep the checklist actionable and avoid presenting it as legal advice or a guarantee of outcomes.
 - This file is a working narration record, not a final legal opinion, recording script or production approval.
