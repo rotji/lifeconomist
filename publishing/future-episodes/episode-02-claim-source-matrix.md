@@ -171,6 +171,52 @@ These are precision improvements only; the episode's structure and teaching sequ
 - [ ] Confirm every visual and narration sentence preserves the distinction between frequency of attempts and limits on recovery.
 - [ ] Recheck legal currency immediately before publication.
 
+## Evidence capture sheet 3 — CBN circular on new offer-letter clause for credit facilities (26 August 2019)
+
+**Primary source:** Central Bank of Nigeria, Banking Supervision Department, circular BSD/DIR/GEN/LAB/12/054, dated 26 August 2019, *New Offer Letter Clause for Credit Facilities*. Official CBN PDF (3 pages): https://www.cbn.gov.ng/out/2019/bsd/circular%20on%20new%20clause%20for%20credit%20facilities.pdf
+
+**Inspection status:** The official three-page CBN PDF was opened and its text inspected on 31 December 2026. The operative undertaking spans PDF page 2; the implementation instruction and paragraph 4 are on PDF pages 2–3. This records the contents of the circular, not a legal opinion on the enforceability or interaction of every clause in an individual loan agreement. Recheck for later CBN instruments and relevant judicial interpretation before publication.
+
+### Capture list
+
+| Capture ID | PDF page / paragraph | Exact provision or visible evidence | Episode use | Screen treatment |
+|---|---:|---|---|---|
+| SETOFF-01 | PDF 1, heading and date | CBN Banking Supervision Department; circular reference BSD/DIR/GEN/LAB/12/054; date 26 August 2019; title “New Offer Letter Clause for Credit Facilities” | Establish the identity and date of the source in Section 3 | Show full heading briefly, then crop to date and title. |
+| SETOFF-02 | PDF 1, paragraphs 1–3 | CBN explains that the measure is intended to improve credit culture and credit-risk management; the Bankers Committee resolved that banks should have access to defaulting customers' deposits across the banking industry to regularise non-performing facilities | Context for why the circular was issued | Use only a brief context card. Do not imply this statement alone is the operative legal mechanism. |
+| SETOFF-03 | PDF 2, paragraph 1 and quoted undertaking | From 26 August 2019, offer letters and loan agreements are to contain an undertaking signed by prospective obligors. The quoted undertaking covers repayment, reporting delinquent loans to CBN through CRMS or other means, and a request for CBN to use regulatory powers to direct regulated banks/financial institutions to set off indebtedness against money in bank accounts and other financial assets held for the borrower's benefit | Core evidence for the separate contractual/regulatory set-off explanation in Section 3 | Capture the operative quoted clause in readable segments. Keep the “request the CBN” and “exercise its regulatory power to direct” wording visible; do not shorten it to “the lending bank can directly take any money”. |
+| SETOFF-04 | PDF 2, undertaking continuation | The undertaking includes a covenant/warranty concerning set-off from monies or funds standing to the borrower's credit/benefit in accounts or other financial assets in the custody of a bank, and a confidentiality waiver | Explain the breadth of the undertaking the borrower may be asked to sign | If shown, label as text from the prescribed undertaking. Do not make the confidentiality waiver a standalone narration claim unless separately reviewed for context and legal effect. |
+| SETOFF-05 | PDF 2, paragraph 2 | Loan documentation must include the undertaking and identification details: BVN for individual obligors; for corporate loans, BVN of directors and the company's Tax Identification Number | Explain identification information in the required documentation | Show the individual-borrower BVN instruction only if needed. Do not distract the individual-loan episode with corporate detail. |
+| SETOFF-06 | PDF 2, paragraph 3 | Where personal guarantees are provided, guarantor BVN is also to be provided | Possible supporting detail for guarantee discussion | Keep as research backup; the narration does not currently need this detail. If later added, explain why guarantor identification is collected. |
+| SETOFF-07 | PDF 3, paragraph 4 | Upon default, the originating bank requests CBN to invoke use of the defaulting borrower's deposits in other banks in repayment of the obligation | Confirm the process described in the narration | Highlight paragraph 4 together with the quoted undertaking. The key sequence is borrower default → originating bank request to CBN → CBN regulatory direction to institutions within its purview. |
+
+### Mechanism explanation for the visual
+
+Use a restrained original diagram:
+
+**Borrower defaults → originating bank makes a request to CBN → CBN may exercise its regulatory power to direct regulated banks/financial institutions to set off qualifying indebtedness against funds/assets held for the borrower's benefit.**
+
+Immediately explain in plain language: this circular describes a contractual undertaking in loan documents and a regulatory set-off process. It is not the same thing as the GSI system. Under this circular, the originating bank requests CBN action; the circular's wording does not describe the lender as independently logging into every other bank account and directly withdrawing money.
+
+### Critical interpretation safeguards
+
+1. **Keep this distinct from GSI.** The GSI Guidelines establish a specific mandate-based operational recovery mechanism with eligibility rules, account categories and an amount limit. The August 2019 circular prescribes a separate undertaking for credit documents and a request to CBN to exercise regulatory set-off powers. Do not merge them into one mechanism.
+2. **Do not describe it as same-bank-only.** The circular expressly refers to deposits in other banks and regulated financial institutions, and to financial assets held for the borrower's benefit.
+3. **Do not overstate direct access.** The circular's operative wording is that the originating bank reports/requests and asks CBN to exercise its regulatory power to direct institutions. Avoid a visual implying the originating bank itself directly controls all other banks' accounts.
+4. **Do not imply every asset or every account is automatically swept.** Keep the wording anchored to the undertaking, default, CBN's regulatory purview and the applicable documentation/process.
+5. **Do not conflate individual and corporate identification requirements.** The circular specifies BVN for individual obligors and different identification details for corporate loans. The episode's individual-borrower example should stay focused on the individual rule.
+6. **Guarantor BVN is a separate clause.** Paragraph 3 refers to BVN information where personal guarantees are provided. Do not infer from this alone the full scope of the guarantor's liability; that comes from the guarantee document and applicable law.
+7. **Confidentiality waiver requires careful treatment.** The quoted undertaking includes a confidentiality waiver. The episode does not need to interpret its full legal effect. If the clause is displayed, show it faithfully and avoid broad conclusions about all bank confidentiality rights.
+8. **Legal effect and currency remain subject to review.** The circular is primary evidence of the CBN's 2019 direction. Before publication, check for subsequent amendments, court decisions and the actual loan wording relevant to any real product example.
+
+### Capture production checklist
+
+- [ ] Save the original official three-page PDF in the project source archive with retrieval date and URL.
+- [ ] Capture page 1 heading/date, page 2 operative undertaking, and page 3 paragraph 4.
+- [ ] Preserve the sequence “originating bank request → CBN regulatory power → regulated institutions” in narration and graphics.
+- [ ] Keep the set-off visual separate from the GSI mandate visual.
+- [ ] If displaying the quoted undertaking, ensure text remains readable and no wording is silently omitted in a way that changes its meaning.
+- [ ] Recheck for later binding CBN instruments and relevant legal interpretation immediately before publication.
+
 ## Source register
 
 1. CBN, *Consumer Protection Regulations* (2019): https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
