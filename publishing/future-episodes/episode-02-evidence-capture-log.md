@@ -661,3 +661,35 @@ The CBN's public website search returned the original 2017 CRMS circular and the
 - The two-bureau report requirement is visible in older and 2024/2025 policy material, but the latter copy carries a confidentiality marking and a current public 2025/2026 confirmation has not been located. It remains out of narration.
 
 **Status:** Primary circular leads located; visual production captures and full operative-guideline retrieval remain pending.
+
+
+## Full-text inspection — CBN 2017 redesigned CRMS guidelines
+
+**Research date:** 31 December 2026  
+**Primary source:** CBN, *Regulatory Guidelines for the Operation of the Redesigned Credit Risk Management System (CRMS) for Commercial, Merchant and Non-Interest Banks*, February 2017, attached to circular FPR/DIR/GEN/CRM/06/012 dated 27 February 2017. Official public PDF:
+https://www.cbn.gov.ng/out/2017/fprd/circular%20to%20banks%20on%20redesigned%20crms.pdf
+
+The full 20-page guideline was opened and text-inspected from the official CBN PDF. Key findings:
+
+1. **CRMS identity and separation from private bureaux:** Section 1 defines CRMS as the system provided by CBN. Section 4.1 names licensed private credit bureaux separately and expressly says they continue to exist and serve their functions. This is direct primary evidence that the two systems are distinct, although connected within the wider credit-information environment.
+2. **Purpose:** Section 3.2 says the system aims to identify/minimise serial defaulting borrowers and strengthen credit appraisal. Explain this neutrally as a risk-information and appraisal tool, not as an automatic loan-approval or loan-denial decision-maker.
+3. **Timing:** Section 3.1(a) requires CRMS rendition before disbursement, after approval to disburse has been given. It expressly says submission does not interfere with the participating bank's decision whether to extend credit.
+4. **Scope and threshold:** Section 5.1(a) says the CRMS is to be populated with details of all credit by way of loans and advances, **with no upper or lower limits**, before disbursement. This is the direct wording in the 2017 guideline and contradicts the old ₦1 million threshold shown on the CBN's public CRMS overview page. Do not repeat that webpage threshold. Before making a broad 2026 claim, still check whether later operative amendments changed the scope.
+5. **Identifiers and updates:** Section 5.3 identifies BVN for individuals and TIN for non-individuals as the unique identifiers and requires timely updates to reflect the borrower's true credit position. Section 4.5 makes participating banks responsible for data integrity and requires them to check CRMS as part of credit appraisal.
+6. **Credit reporting versus loan decision:** Section 3.1(a) expressly preserves the participating bank's lending decision. This supports the consumer-facing explanation that the CRMS provides information for appraisal; it does not itself grant or refuse the loan.
+7. **Disputes:** Section 7 says the reporting institution is responsible for its rendition; the borrower should first complain to that institution, then may escalate to CBN's Consumer Protection Department if dissatisfied, and may then refer the matter to arbitration or a competent court.
+8. **Scope caution:** The 2017 guideline's original application clause names commercial, merchant and non-interest banks. The 24 May 2022 CBN circular expressly applies the 2017 and 2018 guidelines to all Other Financial Institutions and states the submit-before-disbursement enforcement date. The 2017 scope clause should therefore not be read alone as the full later coverage.
+
+### Capture status
+
+The official 2017 PDF was successfully opened and text-inspected, including the full 20-page attached guideline. A persistent local PNG capture batch has **not** yet been created or visually reviewed. The official PDF is text-readable online, but direct container download failed in this session. Therefore no new CRA/CRMS image asset IDs are assigned and no capture is claimed.
+
+### Editorial/currentness cautions
+
+- The 2017 guideline is a public primary source. The separate 2018 additional guidelines are currently accessible in the CBN Rule Book Volume II, which bears a “Classified as Confidential” marking. Do not reproduce the Rule Book or treat online availability as permission.
+- The 2022 OFI circular is public and text-readable. It applies both earlier guidelines to OFIs. Its one-page visual capture remains outstanding.
+- The 2018 additional-guideline text says all loans are to be reported to CRMS. Because it is found inside a confidentially marked compendium, rely on the public 2017 guideline's no-upper-or-lower-limit provision for the core explanation and use the public 2022 circular only to explain the OFI extension.
+- Do not include detailed data fields, internal reporting mechanics, sanctions, or institution-specific operational procedures in the episode unless a clear audience need emerges.
+- The public CBN CRMS webpage's ₦1 million threshold is not consistent with the 2017 public guideline's “no upper or lower limits” wording. Flag the webpage as legacy/stale for this point and exclude the threshold from narration.
+
+**Status:** Full public 2017 guideline text inspected; no persistent image capture. The 2022 extension is confirmed by a public circular. Current-law and later-amendment check remains open.
