@@ -217,6 +217,66 @@ Immediately explain in plain language: this circular describes a contractual und
 - [ ] If displaying the quoted undertaking, ensure text remains readable and no wording is silently omitted in a way that changes its meaning.
 - [ ] Recheck for later binding CBN instruments and relevant legal interpretation immediately before publication.
 
+## Evidence capture sheet 4 — Credit Reporting Act 2017, CBN CRMS and Credit Bureau Guidelines
+
+**Primary source A:** *Credit Reporting Act, 2017*. Publicly accessible copy hosted by Policy and Legal Advocacy Centre (PLAC): https://placng.org/i/wp-content/uploads/2019/12/Credit-Reporting-Act-2017.pdf
+
+**Primary source B:** Central Bank of Nigeria, *Credit Risk Management* (CRMS overview): https://www.cbn.gov.ng/supervision/crms.html
+
+**Primary source C:** Central Bank of Nigeria, *Rule Book for Financial Institutions in Nigeria, Volume 1* (2020), including the CBN Guidelines for Licensing, Operations and Regulation of Credit Bureaux and related transactions. Official CBN PDF: https://www.cbn.gov.ng/out/2020/fmd/cbn%20rule%20book%20volume%201.pdf
+
+**Primary source D:** Central Bank of Nigeria, *Rule Book for Financial Institutions in Nigeria, Volume 2* (2020), containing additional CRMS guidelines and relevant regulatory material. Official CBN PDF: https://www.cbn.gov.ng/out/2020/fmd/cbn%20rule%20book%20volume%202.pdf
+
+**Inspection status:** The Act, CBN CRMS overview and relevant passages in the CBN Rule Book volumes were opened and inspected on 31 December 2026. The Act's relevant sections are 3–7, 9, 12 and 13. The 2013 Credit Bureau Guidelines are reproduced in the 2020 CBN Rule Book, Volume 1; their date and continuing legal context must be considered alongside the 2017 Act. The CRMS overview is a live CBN webpage and may not reflect every later operational update. Recheck legal and operational currency before publication.
+
+### Capture list — Credit Reporting Act 2017
+
+| Capture ID | PDF page / section | Exact provision or visible evidence | Episode use | Screen treatment |
+|---|---:|---|---|---|
+| CRA-01 | PDF 1, title and explanatory memorandum | Act title and purpose: framework for credit reporting, licensing and regulation of credit bureaus | Introduce the legal framework in Section 4 | Show title and explanatory memorandum briefly; cite “Credit Reporting Act 2017”. |
+| CRA-02 | PDF 5–6, sections 3–4 | Credit bureaus maintain databases, receive and compile information from providers/users, issue credit reports; CRMS continues its regulatory and prudential functions; bureaus may request information from CRMS and public registries and include it in reports | Explain the difference and relationship between CRMS and private credit bureaus | Use a two-part diagram: CBN CRMS (regulatory/prudential system) ↔ licensed private credit bureaus (credit-report services). Explain that bureaus may request CRMS information and incorporate it into reports. |
+| CRA-03 | PDF 6, section 5 | Credit bureau must retain credit information for at least six years from the relevant date, then archive for a further ten years before it may be destroyed | Research backup only | Not needed for current narration. Do not introduce retention periods unless the script is expanded and the precise calculation is checked. |
+| CRA-04 | PDF 7, section 7 | Permissible purposes include considering credit applications, guarantor qualification, reviewing/monitoring facilities and specified debt-collection purposes | Explain why lenders may access reports for lending decisions | Highlight only credit application and monitoring purposes; do not suggest any person may freely inspect a report for any reason. |
+| CRA-05 | PDF 13–14, section 9(1)–(6) | Privacy/confidentiality baseline; statutory routes for disclosure; one free report from a credit bureau per year; right to dispute inaccuracies within 15 working days after receiving the report; if a credit application/transaction is declined based on report information, right to reasons and a free copy within 15 working days | Core rights explanation in Section 4 and checklist in Section 8 | Capture the full section 9(6) rights together. Make the one-free-report-per-year and 15-working-day periods distinct. |
+| CRA-06 | PDF 15–16, sections 12–13 | User obligations include confidentiality, permissible use, contact details of bureau behind a refusal, consent requirements subject to exceptions, and obtaining a report from at least one bureau before granting credit; complaints must be investigated and communicated within 10 working days | Support consumer rights and dispute process | Highlight section 13(1)–(3) for the dispute process. Do not imply a 10-day resolution is guaranteed in every escalation: section 13 has a further CBN referral route. |
+
+### Capture list — CBN CRMS and Credit Bureau Guidelines
+
+| Capture ID | Source / page or section | Exact provision or visible evidence | Episode use | Screen treatment |
+|---|---|---|---|---|
+| CRMS-01 | CBN CRMS webpage, “Background” | CBN explains why a central database was created: fragmented bilateral status enquiries and borrowers leaving unpaid debts at one institution while seeking new credit elsewhere | Give context for the CRMS in Section 4 | Use a short excerpt or an original timeline graphic. Cite the live CBN webpage and access date. |
+| CRMS-02 | CBN CRMS webpage, “Objectives” | CRMS collates credit information and makes status information available to banks for credit appraisal and exposure monitoring | Explain how CRMS supports lending decisions | Highlight the objective and use a simple “credit information → lender assessment” graphic. |
+| CRMS-03 | Rule Book Volume 1, reproduced Credit Bureau Guidelines, section 10.1–10.3 | CRMS continues to serve regulatory functions; banks/FIs continue mandatory returns; CRMS operates as a public registry and shares information with credit bureaus, which may request and include CRMS information in reports | Establish that CRMS and private credit bureaus are connected but not identical | Capture sections 10.1–10.3 together. Use this as the primary visual proof for the relationship. |
+| CRMS-04 | Rule Book Volume 1, reproduced Credit Bureau Guidelines, section 2.7–2.12 | Definitions of credit bureau, credit information, credit report and credit scoring | Explain what a private bureau does and what a report contains | Use the definitions only as source backup; translate them into plain language rather than putting dense definitions on screen. |
+| CRMS-05 | Rule Book Volume 1, reproduced Credit Bureau Guidelines, section 6 and 7 | Data-subject rights and dispute resolution provisions in the guideline; read in conformity with the later Credit Reporting Act | Backup for the Act-based rights explanation | Prefer the 2017 Act for the final on-screen proof of statutory rights. Use the guideline only for supplementary operational context. |
+| CRMS-06 | Rule Book Volume 2, CRMS additional guidelines, section 2 and 3 | Additional CRMS guidelines describe the system's objectives, identification of borrowers and reporting requirements for participating institutions | Support regulatory/operational context if required | Use only if the episode needs to explain the CRMS reporting workflow. Do not show technical reporting details that do not help the viewer's decision. |
+
+### Important interpretation safeguards
+
+1. **A credit report is not a verdict or an automatic ban.** The Act defines a credit report as information issued by a credit bureau. It does not mean every lender must reject every applicant with a late payment. Lending decisions depend on the lender's assessment and applicable policies.
+2. **Do not equate CRMS with a private credit bureau.** Section 4 of the Act preserves CRMS's regulatory and prudential functions. It separately permits licensed credit bureaus to request CRMS information and include it in reports. Explain the relationship, not identity.
+3. **Use the Act as the primary source for data-subject rights.** The 2013 Guidelines are reproduced in the 2020 Rule Book, but the Credit Reporting Act 2017 states the statutory framework and requires the guidelines to be read in conformity with the Act unless replaced or reissued.
+4. **The free report right is one report per year from a credit bureau.** Additional reports may be requested at any time subject to applicable fees. Do not say unlimited free reports.
+5. **The dispute deadline is 15 working days from receipt of the report.** This is the deadline for the data subject to contest accuracy under section 9(6)(b). Keep it distinct from the 10-working-day initial investigation/response period under section 13(2).
+6. **A qualifying declined application carries a separate right.** Where an application or transaction is declined based on information in the credit report, the user must provide the reason within 15 working days and a copy of the report at no extra cost. This is section 9(6)(c).
+7. **Complaint resolution has stages.** A provider or bureau has 10 working days to investigate and communicate an outcome. If unresolved, the Act provides for referral to CBN within a further maximum of three working days, and CBN has 10 working days after receipt to resolve. Do not collapse this into a universal 10-day final resolution promise.
+8. **Consent and disclosure are qualified.** The Act provides for privacy and confidentiality, but also statutory permissible purposes, data-exchange arrangements and specified exceptions. Do not say a lender can access anyone's credit report for any reason, or that consent is always required in every circumstance.
+9. **Beware of the CBN webpage's threshold statement.** The current CRMS overview page refers to a ₦1 million reporting threshold. Other CBN materials in the Rule Book describe later/additional reporting requirements, including broader reporting language. The episode does not need a monetary threshold. Do not quote the ₦1 million figure or suggest it is the complete current reporting rule without reconciling the applicable later instruments.
+10. **Do not overstate the effect of adverse information.** The CBN webpage uses broad wording about delinquent customers being denied new facilities until arrears are made good. For the documentary, prefer the measured statement that credit information may influence future lenders' assessments. Avoid claiming an automatic nationwide ban.
+11. **Credit score and credit report are not interchangeable.** The Act's definition of a credit report includes a report, score or statement, while the guidelines define credit scoring as a measure of default probability. If using “score”, explain that it is one way information may be summarised, not a universal single national score.
+12. **Currency check remains open.** Verify current CBN CRMS operational guidelines, credit bureau licensing status and any later amendments before publication. Do not treat the 2020 Rule Book compilation date as proof that every included underlying circular was issued in 2020.
+
+### Capture production checklist
+
+- [ ] Save the Credit Reporting Act PDF and both CBN Rule Book volumes in the source archive with retrieval date and URLs.
+- [ ] Capture the Act cover/explanatory memorandum, sections 3–4, 7, 9(6) and 13.
+- [ ] Capture the CBN CRMS webpage's background and objectives with access date.
+- [ ] Capture Credit Bureau Guidelines sections 10.1–10.3 from the CBN Rule Book, Volume 1.
+- [ ] Make a clean original visual distinguishing the CBN CRMS from licensed private credit bureaus and showing how information can flow between them.
+- [ ] Keep the 15-working-day consumer deadline separate from the 10-working-day initial complaint investigation period.
+- [ ] Avoid the unresolved ₦1 million threshold and automatic-ban wording in the narration.
+- [ ] Recheck current CBN instruments and live CRMS guidance immediately before publication.
+
 ## Source register
 
 1. CBN, *Consumer Protection Regulations* (2019): https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
