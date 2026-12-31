@@ -21,7 +21,7 @@ The PDF's browser screenshot page index is zero-based. The following mapping is 
 | STA-07 | A54 | 20 | 19 | Sections 45(1)(c)–(2), 46–49 — exceptions, sale account, distribution, redemption | Rendered; legible | Not saved |
 | STA-08 | A55 | 21 | 20 | Sections 49(2)–50 and subsequent provisions — redemption continuation and reinstatement | Rendered; legible | Not saved |
 
-**Production capture priority:** obtain the original PDF as a conversation upload, then render PDF physical pages 17–21 to PNG at the same standard used for the CBN batch (160 DPI, 1360 × 1760 px where page dimensions permit). Inspect each PNG at full resolution, create a contact sheet, and populate the standard asset register. Do not treat the browser screenshots as saved assets.
+**Production capture completed:** the user-uploaded original PDF was rendered at 160 DPI. Five PNGs covering PDF physical pages 17–21 (Gazette A51–A55) were saved, opened and visually inspected at full resolution. The A4 page geometry produces 1323 × 1872 px images. The asset register, contact sheet and ZIP package were created. See the production capture section in `episode-02-evidence-capture-log.md` and `episode-02-sta-asset-register-batch-1.md`.
 
 ## Visual inspection findings
 
@@ -48,12 +48,11 @@ The PDF's browser screenshot page index is zero-based. The following mapping is 
 
 - Official Gazette identity and page numbering: verified.
 - Sections 35, 39–50: text inspected.
-- Gazette pages A52–A55: browser-rendered and visually inspected.
-- Gazette page A51: text inspected; visual render failed.
-- Persistent production PNGs created: **0**.
-- Standard asset register rows: **not yet created**, because there are no local image files to register.
+- Gazette pages A51–A55: persistent PNGs rendered and visually inspected at full resolution.
+- Persistent production PNGs created: **5** (`STA-04.png` through `STA-08.png`).
+- Standard asset register: created with the agreed nine-field schema; contact sheet and README also created.
 - Legal-currentness and publication-use review: **pending**.
-- Batch status: **research visual inspection substantially complete; production asset capture pending**.
+- Batch status: **production asset capture completed; legal and publication clearance pending**.
 
 ## Research screenshot references
 
@@ -66,3 +65,8 @@ The PDF's browser screenshot page index is zero-based. The following mapping is 
 - Sections 45–49 text inspection: `turn513360view2`
 - Sections 47–49 text inspection: `turn513360view3`
 - Section 48 distribution text inspection: `turn513360view4`
+
+
+## Production asset capture completion
+
+The user subsequently uploaded the official 27-page PDF. Pages 17–21 were rendered at 160 DPI, yielding five A4 PNGs at 1323 × 1872 pixels. All five were visually inspected at full resolution. The previous browser-preview-only limitation is now resolved. The five files, CSV asset register, contact sheet and README are packaged in `lifeconomist-episode02-sta-evidence-captures.zip`.
