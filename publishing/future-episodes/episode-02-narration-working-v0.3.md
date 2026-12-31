@@ -405,14 +405,134 @@ That brings us to another question.
 
 **What exactly are you putting at risk when you use property to secure a bank loan?**
 
+### Section 6 — What exactly are you putting at risk?
+
+So far, we have followed our borrower from accepting a loan to the possibility of default and debt recovery.
+
+But some loans involve something more than a promise to repay.
+
+The bank may ask the borrower to provide security.
+
+This brings us to the idea of **collateral**.
+
+Collateral is an asset that a borrower offers as security for a loan.
+
+For example, a borrower may use a vehicle, equipment or another eligible asset to secure a credit facility.
+
+Why would a bank ask for collateral?
+
+Because lending money involves risk.
+
+The bank expects the borrower to repay from income or other available funds. But if the borrower fails to do so, the collateral may provide another lawful route for recovering the outstanding debt.
+
+Let's use an example.
+
+Imagine that you borrow ₦1.8 million from a bank and use your vehicle as collateral.
+
+You continue making repayments for some time.
+
+Then your financial circumstances change, and you can no longer meet the agreed payments.
+
+If the conditions for enforcement are satisfied, the bank may be able to enforce its security over the vehicle through the applicable legal process.
+
+But what happens next?
+
+Suppose the vehicle is lawfully sold for ₦1.5 million.
+
+The outstanding secured debt is ₦1.8 million.
+
+The sale has produced ₦1.5 million, leaving a difference of ₦300,000.
+
+Does the sale automatically clear the entire loan?
+
+Not necessarily.
+
+Depending on the agreement, the applicable law and the costs properly recoverable, the borrower may still be liable for a remaining shortfall.
+
+In other words, losing the vehicle does not always mean the debt has disappeared.
+
+And what if the vehicle sells for more than the amount owed?
+
+The borrower may be entitled to the surplus after the secured obligations and properly recoverable costs have been settled, subject to the applicable rules.
+
+This is why you should understand how the collateral can be enforced, how it may be valued and sold, and how the sale proceeds will be applied.
+
+There is also an important legal distinction.
+
+A vehicle, business equipment and other movable assets are not governed by exactly the same legal framework as land and buildings.
+
+In Nigeria, the Secured Transactions in Movable Assets Act 2017 provides a framework for security interests in movable assets.
+
+Land and buildings involve separate property and mortgage laws.
+
+So, do not assume that the procedure for enforcing security over a vehicle is identical to the procedure for enforcing a mortgage over a house.
+
+But collateral is not the only way another person can become exposed to your loan.
+
+Sometimes, a bank may ask someone else to guarantee the borrowing.
+
+And this is where people need to be especially careful.
+
+A **guarantor** is someone who undertakes to answer for a borrower's obligations if the conditions in the guarantee are triggered.
+
+Imagine that your friend wants a bank loan.
+
+The bank asks you to sign as guarantor.
+
+You are not the person receiving the loan.
+
+Your friend receives the money.
+
+But by signing the guarantee, you may be accepting a legal obligation to pay if your friend fails to meet the guaranteed obligations.
+
+The exact extent of your responsibility depends on the guarantee document.
+
+It may specify a maximum amount, interest, costs and the circumstances in which the bank can demand payment from you.
+
+So, before signing, you should understand:
+
+What amount are you guaranteeing?
+
+Are you guaranteeing only one specific loan, or a wider range of obligations?
+
+How long does the guarantee last?
+
+Under what conditions can the bank demand payment from you?
+
+And how can your responsibility come to an end?
+
+The CBN's 2019 Consumer Protection Regulations also provide protections for guarantors.
+
+For example, the institution must obtain written confirmation that the guarantor understands the commitment and the maximum amount guaranteed. The regulations also address independent professional advice, periodic updates on the loan's performance and notification when the loan has been fully liquidated.
+
+These requirements matter because signing as a guarantor is not simply doing someone a favour.
+
+You may be accepting a financial responsibility that could affect your own money and property.
+
+So, remember the difference.
+
+With collateral, you put an asset forward as security.
+
+With a guarantee, you make a commitment to answer for another person's debt if the agreed conditions arise.
+
+And in some lending arrangements, a bank may require both.
+
+That raises an important question.
+
+What happens when someone signs a guarantee believing it covers one limited amount, but the document actually exposes them to a much wider obligation?
+
+There is a real Nigerian court case, decided in Jos, that helps us understand why reading and explaining a guarantee properly matters.
+
 ## Review record and next steps
 
 - Opening and Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026.
 - Section 5, on debt-recovery limits and borrower protections, was reviewed and accepted by the user on 31 December 2026.
+- Section 6, on collateral, enforcement, possible shortfalls and guarantees, was reviewed and accepted by the user on 31 December 2026.
 - The ₦500,000 illustration is hypothetical: ₦10,000 upfront fees deducted, ₦490,000 net proceeds, ₦75,000 interest and ₦575,000 scheduled repayments. The ₦85,000 difference is relative to net proceeds. Do not invent an APR for this example without a defined repayment schedule and the correct CBN formula.
 - The GSI explanation is intentionally qualified. Before final recording, verify current guideline wording, qualifying accounts, joint-account treatment, participating institutions and any amendments.
 - The CBN 2019 Consumer Protection Regulations remain the cited baseline in this draft; check for later final instruments before publication.
 - Credit reporting narration distinguishes credit history, credit report, credit score, CRMS, private bureaus and lender assessment. Recheck current operational details and relevant legal provisions before publication.
 - Section 5 teaches fair debt recovery, restrictions on intimidation/harassment, contact restrictions, agent accountability, complaint escalation and the distinction between ordinary inability to repay and independently established criminal conduct. Verify the precise scope of clause 5.5 and complaint-escalation conditions before publication.
-- Next narration section: **What exactly are you putting at risk?** Explain collateral, enforcement, sale proceeds, possible shortfall and guarantees. Keep movable assets distinct from land and buildings. Follow with the Jos case of John Shidiak v Bank of West Africa Ltd.
+- Section 6 uses a hypothetical ₦1.8m secured debt and ₦1.5m vehicle sale to illustrate a possible ₦300k shortfall. This is illustrative only; actual liability depends on the security agreement, applicable enforcement law, costs and sale accounting. Movable assets are distinguished from land/buildings. Guarantees are treated separately from collateral.
+- Next narration section: the Jos case of John Shidiak v Bank of West Africa Ltd. Explain only the documented facts, the guarantee's scope, the manager's knowledge and the court's reasoning. Do not imply that inability to read English alone automatically invalidates a guarantee.
 - This file is a working narration record, not a final legal opinion, recording script or production approval.
