@@ -1,7 +1,7 @@
 # Episode 02 — Revised Script Architecture
 
 **Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
-**Status:** Revised editorial direction approved by the user on 30 December 2026. This architecture replaces the earlier promissory-note-centred structure. Detailed research and narration remain in progress; not approved for production.  
+**Status:** Revised editorial direction approved by the user on 30 December 2026. This architecture replaces the earlier promissory-note-centred structure. The borrower-first evidence audit was completed on 31 December 2026; staged narration drafting is the next phase. Not approved for production.  
 **Research scope:** Nigeria first. Use UK comparisons only where they materially clarify a point and label the jurisdiction.  
 **Target runtime:** Provisional 5:30–7:00. The final length must follow the evidence and narration, not an arbitrary target.
 
@@ -150,7 +150,7 @@ These subjects may support a separate future documentary if a clear audience que
 
 ## 12. Script approval gates and next action
 
-Before drafting Sections 3–5, complete the targeted research above. Then draft and review each section individually with the user. The full narration must pass:
+Targeted evidence audit completed on 31 December 2026 and recorded in the research-and-evidence log. Apply the audit's corrections to the teaching sequence. Then draft and review each narration section individually with the user. The full narration must pass:
 - factual and legal accuracy;
 - fairness and jurisdiction checks;
 - plain-language and spoken-readability review;
