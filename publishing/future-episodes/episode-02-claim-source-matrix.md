@@ -119,6 +119,58 @@ These are precision improvements only; the episode's structure and teaching sequ
 - [ ] Confirm the final recording script still matches the displayed passage.
 - [ ] Recheck legal currency immediately before publication.
 
+## Evidence capture sheet 2 — CBN GSI Guidelines 2020 and January 2022 amendment
+
+**Primary source A:** Central Bank of Nigeria, *Guidelines on Global Standing Instruction (GSI) (Individuals)*, July 2020. Official CBN PDF: https://www.cbn.gov.ng/Out/2020/CCD/CBN%20-%20Operational%20Guidelines%20on%20Global%20Standing%20Instructions%20GSI%20-%20Individuals.pdf
+
+**Primary source B:** Central Bank of Nigeria, Financial Policy and Regulation Department, Circular FPR/DIR/PUB/CIR/001/039, 19 January 2022, *Re: Global Standing Instruction (GSI) — Individuals*. Official CBN PDF: https://www.cbn.gov.ng/Out/2022/FPRD/Circular%20on%20Global%20Standing%20Instruction%20%28GSI%29%20for%20Individuals.pdf
+
+**Inspection status:** Both official CBN documents were opened and inspected on 31 December 2026. The 2020 guideline is an 11-page PDF. The 2022 amendment is a one-page scanned circular; its page image was visually inspected because text extraction did not expose its body. This confirms what these documents say, not that no later instrument has changed the framework. Recheck for later CBN instruments immediately before publication.
+
+### Capture list — 2020 Guidelines
+
+| Capture ID | PDF page / section | Exact provision or visible evidence | Episode use | Screen treatment |
+|---|---:|---|---|---|
+| GSI-01 | PDF 1 | CBN identity, title “Guidelines on Global Standing Instruction (GSI) (Individuals)” and July 2020 date | Introduce the mechanism in Section 3 | Show the title and date. The PDF pages are marked “Classified as Confidential”; do not crop out or conceal that marking if showing a page. Consider using a short on-screen citation rather than reproducing full pages; confirm the appropriate use of the document before publication. |
+| GSI-02 | PDF 3–4, definitions | “Borrower” is a customer who executed a GSI mandate and used credit; “GSI Mandate” is written or digital and authorises recovery from accounts maintained across participating financial institutions; trigger follows default and is subject to CBN Prudential Guidelines | Explain mandate, borrower and BVN-linked account search | Highlight the mandate definition. Do not suggest that merely having a BVN, without the relevant mandate and qualifying credit, is enough. |
+| GSI-03 | PDF 5, Introduction | GSI is a last resort; recovers past-due principal and accrued interest only, excluding penal charges; recovery is from deposits/investments in qualifying accounts with participating financial institutions | Explain last-resort status and amount limits | Display the “last resort” and principal/accrued-interest-only phrases together. Emphasise that penal charges are excluded. |
+| GSI-04 | PDF 5, section 2.0 | Eligible accounts: individual savings, current and domiciliary accounts; investment/deposit accounts; electronic wallets. Note says the list also applies to joint accounts | Explain account eligibility | Present a clear list, with a separate note that the guideline says the eligibility list also applies to joint accounts. Do not imply every joint account will automatically be debited in every circumstance. |
+| GSI-05 | PDF 6, section 3.2.1 | Borrower must execute a hard-copy or digital GSI mandate, understand its terms and ensure qualifying accounts are linked to the borrower's BVN | Explain what the borrower authorises | Show the three duties as a simple checklist. Follow any BVN graphic with plain-language explanation. |
+| GSI-06 | PDF 6, section 3.2.2 | Creditor bank must educate borrowers about mandate implications, validate the mandate before disbursement, retain the executed mandate and ensure trigger amount excludes penal charges | Explain lender responsibilities and limits | Highlight the bank's responsibility to educate and validate. Do not present GSI as an invisible or automatic authority unrelated to the loan documentation. |
+| GSI-07 | PDF 7, section 3.2.4 | NIBSS administers the back-end, performs account balance enquiries and debit instructions on identified accounts, then transfers collated funds to the pre-designated repayment account at the creditor bank | Explain the operational flow | Use an original simple diagram: creditor bank → NIBSS → eligible participating institutions/accounts → repayment account. Immediately explain in plain language that NIBSS coordinates the search/debit instructions and transfers recovered funds to the lending bank's designated repayment account. |
+| GSI-08 | PDF 8–10, sections 6.1–6.8 | Penalties for erroneous triggers, improper restrictions, refusal to honour valid enquiries/debits, wrong-account debits and inclusion of penal charges | Optional accuracy/guardrail evidence | Not necessary for the core narration. Keep for research backup; do not turn the episode into a list of institutional sanctions. |
+
+### Capture list — 19 January 2022 circular
+
+| Capture ID | Page | Exact provision or visible evidence | Episode use | Screen treatment |
+|---|---:|---|---|---|
+| GSI-09 | PDF 1, scanned page | CBN Financial Policy and Regulation Department; reference FPR/DIR/PUB/CIR/001/039; date 19 January 2022; addressed to all banks and other financial institutions; subject “Global Standing Instruction (GSI) — Individuals” | Establish the amendment's identity and date | Use the original page image. Keep the reference number, date and subject legible. |
+| GSI-10 | PDF 1, middle and lower body | CBN says recovery-attempt frequency is amended “from a specific number to continuous and unrestricted”; the automated recovery feature is to remain in place throughout the loan's life and/or until fully repaid | Support the continuous-attempt-frequency sentence in Section 3 | Highlight these two paragraphs together. The word “unrestricted” refers to frequency of attempts; it does not erase the 2020 Guidelines' mandate, qualifying-account, eligible-institution or amount restrictions. |
+| GSI-11 | PDF 1, final paragraph and signature | Direction to review the 2020 Guidelines; signed by Chibuzo A. Efobi, Director, Financial Policy and Regulation Department | Show that the 2022 circular amends the existing guideline | Use only if needed for document provenance; no need to read the signatory's name in narration. |
+
+### Critical interpretation safeguards
+
+1. **The 2020 guideline is expressly for individuals.** Do not generalise this particular framework to corporate borrowers without a separate source.
+2. **A BVN is not itself the mandate.** The guideline defines the mandate as a written or digital instruction executed by the borrower. The borrower must understand the mandate and the qualifying accounts must be linked to the BVN.
+3. **GSI is not unlimited access to every account or every asset.** It applies to qualifying accounts at participating financial institutions, subject to the guideline and a valid mandate.
+4. **The amount is limited.** The 2020 guideline says principal and accrued interest only; penal charges are excluded. The 2022 circular changes attempt frequency, not this amount rule.
+5. **Joint accounts require careful language.** The 2020 guideline says the eligible account list also applies to joint accounts. Do not say all funds in every joint account will always be recovered; the other eligibility, mandate and process requirements still matter.
+6. **“Continuous and unrestricted” describes frequency.** The 2022 circular changes the number/frequency of recovery attempts. Do not use this phrase to imply unrestricted access, unrestricted amounts or removal of the 2020 mandate and account conditions.
+7. **Last resort is the guideline's own description.** Preserve that phrase, but do not invent a fixed sequence or waiting period that the source does not specify.
+8. **Confidential marking:** The 2020 PDF pages display “Classified as Confidential” even though the PDF is hosted on the CBN website. Preserve the marking in any screenshot. Prefer limited, contextual excerpts and confirm the intended publication treatment before using extensive reproductions. Do not imply the document is unclassified simply because it is accessible online.
+9. **Currency check remains open.** These two documents establish the 2020 framework and the 2022 frequency amendment. Check for later binding CBN amendments, circulars or court decisions immediately before publication.
+
+### Capture production checklist
+
+- [ ] Save both original official CBN PDFs in the project source archive with retrieval date and URL.
+- [ ] Preserve the 2020 PDF's “Classified as Confidential” marking in any displayed excerpt.
+- [ ] Capture the 2020 mandate definition, last-resort/amount-limit paragraph, eligible-account list and borrower duties.
+- [ ] Capture the 2022 circular as a full-page image, plus a legible crop of its frequency-amendment paragraphs.
+- [ ] Keep the 2022 circular visually distinct from the 2020 Guidelines; label each source and date.
+- [ ] Build an original diagram only after the source captures are ready. Follow the diagram with plain-language explanation of the mechanism.
+- [ ] Confirm every visual and narration sentence preserves the distinction between frequency of attempts and limits on recovery.
+- [ ] Recheck legal currency immediately before publication.
+
 ## Source register
 
 1. CBN, *Consumer Protection Regulations* (2019): https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
