@@ -2,7 +2,7 @@
 
 **Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
 **Date:** 31 December 2026  
-**Status:** Opening and Sections 1–8 plus closing have been reviewed and explicitly accepted by the user in staged narration review. This is a working narration draft, not final recording copy and not approved for production.  
+**Status:** Opening and original Sections 1–8 plus closing were reviewed and accepted. Section 1 has since been corrected following the end-to-end audit and approved by the user on 31 December 2026. Corrected Sections 2–8 remain subject to staged user review. This is a working narration draft, not final recording copy and not approved for production.  
 **Research scope:** Nigeria first.  
 **Runtime:** Not fixed; determine after narration and comprehension review.  
 **Editorial control:** Do not draft the next section until the current section has been reviewed and accepted. Preserve the conversational bridges and plain-language explanation standard.
@@ -65,45 +65,59 @@ Where does that difference come from?
 
 The first part is the ₦10,000 deducted before the money reached you. The second part is the ₦75,000 interest charged on the loan.
 
+This is a hypothetical example. Actual loan costs and repayment arrangements differ between lenders and products.
+
 This is why you should not look at a loan offer and focus only on the amount the bank says it has approved.
 
-You need to understand at least four things.
+You need to understand four things.
 
 First, **the loan amount**. This is the amount the bank agrees to lend you.
 
 Second, **the amount you will actually receive**. This is what enters your account after any deductions.
 
-Third, **the interest and other charges**. Interest is the price you pay for using the bank's money. Other charges may include management fees, insurance premiums, or other costs specified in the offer.
+Third, **the interest and other charges**. Interest is the cost of borrowing under the loan arrangement. Other charges may include management fees, insurance premiums or other costs specified in the offer.
 
 And fourth, **the total amount you are expected to repay**, including the dates and amounts of the instalments.
 
-These are not interchangeable figures. Each tells you something different about the loan.
+These figures are related, but they are not interchangeable. Each tells you something different about the loan.
 
 But there is another term you may encounter when comparing loan offers: **APR**, or Annual Percentage Rate.
 
-APR is intended to express the annualised cost of borrowing, taking relevant interest and charges into account under the applicable calculation method.
+APR is a measure designed to express the annualised cost of borrowing, taking relevant interest and charges into account.
+
+The Central Bank of Nigeria prescribes calculation methods for different categories of credit. The calculation depends on the type and duration of the facility.
+
+This is important because APR is not simply the advertised interest rate multiplied by twelve. It must be calculated using the applicable method and the relevant loan information.
 
 Why does that matter?
 
-Imagine two banks offer you loans with the same advertised interest rate. One loan has additional charges, while the other has fewer charges.
+Imagine two banks offer you loans with the same advertised interest rate.
+
+One loan has additional charges, while the other has fewer charges.
 
 Looking at the interest rate alone may make the offers appear similar, even though their overall costs are different.
 
-APR can help you compare the cost of borrowing more fairly. But you should still examine the actual repayment schedule and the individual charges. Do not assume that one number tells you everything.
+APR can help you compare the cost of borrowing more fairly.
+
+But do not rely on APR alone. Examine the actual charges, the repayment schedule and the total amount you will pay.
 
 So, before accepting a loan, ask the bank for its **Key Facts Statement**, commonly called the KFS.
 
-The KFS is a document designed to help you understand the important features and costs of the loan before you commit.
+The KFS summarises important information about the loan, including its costs and conditions. It is designed to help you understand and compare the offer before committing.
 
-Read it carefully.
+But there is something important you should know.
 
-Check the amount being offered, the interest rate, the fees, the repayment period, the instalments, the total repayment amount, and what happens if you miss a payment.
+The KFS is not itself an offer of credit or the loan contract. It does not replace the actual agreement.
 
-Then compare those details with the actual loan agreement.
+Think of it this way: the KFS helps you understand the important features of the proposed loan, while the loan agreement contains the contractual terms you are being asked to accept.
 
-The KFS helps you understand the offer. The agreement contains the contractual terms you are accepting. Do not assume that reading one means you can ignore the other.
+You need to examine both.
 
-And if something is unclear, ask the bank to explain it before you sign or accept digitally.
+Check the amount being offered, the interest rate, the fees, the repayment period, the instalments, the total repayment amount and what happens if you miss a payment.
+
+Then compare the information in the KFS with the actual loan agreement.
+
+If something is unclear or the documents appear inconsistent, ask the bank to explain before you sign or accept digitally.
 
 Because once you accept the loan, you are not merely receiving money.
 
@@ -613,6 +627,7 @@ Before you accept a bank loan or agree to guarantee someone else's loan, what ex
 - Section 5, on debt-recovery limits and borrower protections, was reviewed and accepted by the user on 31 December 2026.
 - Section 6, on collateral, enforcement, possible shortfalls and guarantees, was reviewed and accepted by the user on 31 December 2026.
 - Section 7, on John Shidiak v Bank of West Africa Ltd, was reviewed and accepted by the user on 31 December 2026.
+- Section 1 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. Its APR explanation now distinguishes the applicable CBN calculation methods, and its KFS explanation makes clear that the KFS is neither an offer of credit nor the loan contract.
 - The ₦500,000 illustration is hypothetical: ₦10,000 upfront fees deducted, ₦490,000 net proceeds, ₦75,000 interest and ₦575,000 scheduled repayments. The ₦85,000 difference is relative to net proceeds. Do not invent an APR for this example without a defined repayment schedule and the correct CBN formula.
 - The GSI explanation is intentionally qualified. Before final recording, verify current guideline wording, qualifying accounts, joint-account treatment, participating institutions and any amendments.
 - The CBN 2019 Consumer Protection Regulations remain the cited baseline in this draft; check for later final instruments before publication.
