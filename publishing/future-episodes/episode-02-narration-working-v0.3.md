@@ -539,7 +539,9 @@ The lender must follow the applicable agreement and legal procedures for enforci
 
 For movable assets, such as vehicles and equipment, the Secured Transactions in Movable Assets Act 2017 provides an important legal framework.
 
-The Act contains requirements relating to default notices, repossession and the disposal of collateral.
+The Act requires the creditor to send a notice of default and intention to repossess the asset.
+
+Under section 40, the creditor may take possession of the asset, or render it inoperative, ten days after sending that notice.
 
 There is also an important condition concerning repossession without a court order.
 
@@ -547,7 +549,13 @@ The borrower must have consented in the security agreement to giving up possessi
 
 So, do not assume that a missed instalment automatically gives a lender unrestricted permission to seize your vehicle.
 
-The agreement and the applicable enforcement rules matter.
+The required notice, the agreement and the applicable enforcement rules matter.
+
+There are also requirements before the asset is sold.
+
+Generally, the Act requires the creditor to give at least ten working days' notice before disposing of the collateral, subject to the exceptions provided by the law.
+
+The disposal must also be commercially reasonable. In simple terms, the creditor must follow a reasonable process for selling the asset and obtaining a reasonable price.
 
 Now, suppose the security is lawfully enforced and the vehicle is sold.
 
@@ -561,27 +569,21 @@ Does selling the vehicle automatically clear the entire loan?
 
 Not necessarily.
 
-Depending on the agreement, the applicable law and the account of the sale, you may still be liable for the remaining shortfall.
+The law provides for the borrower to remain liable for outstanding financial obligations after the proceeds have been applied.
 
 In other words, losing the vehicle does not always mean the debt has disappeared.
 
 And what if the vehicle produces more than the amount owed?
 
-After the secured obligations and properly recoverable costs have been settled, any surplus must be dealt with according to the applicable rules.
+Any surplus must be dealt with according to the applicable legal requirements.
 
-This is why you should understand how the collateral may be enforced, how it may be valued and sold, and how the sale proceeds will be applied.
-
-There are also specific requirements concerning how collateral is disposed of.
-
-The process must comply with the applicable legal requirements, including proper notice and commercially reasonable disposal.
-
-The borrower may also have rights to receive an account showing how the proceeds were applied.
+The borrower is also entitled to an account showing how the sale proceeds were applied.
 
 There is another distinction worth making.
 
-The CBN's 2019 Consumer Protection Regulations also address private sale and foreclosure procedures, including a specified period before foreclosure, subject to the applicable conditions and any permitted waiver.
+The CBN's 2019 Consumer Protection Regulations separately provide a customer with an option to arrange a private sale within the thirty-day period before foreclosure, unless that option has been waived.
 
-These regulatory provisions and the Secured Transactions in Movable Assets Act should not be treated as one identical procedure. The applicable rules depend on the type of security and the circumstances.
+This is a separate regulatory provision. It should not be confused with the Movable Assets Act's own notice, repossession and disposal procedures.
 
 And remember: the Act we have been discussing concerns movable assets.
 
@@ -627,9 +629,11 @@ The CBN's 2019 Consumer Protection Regulations also provide protections for guar
 
 For example, the institution must obtain written confirmation that the guarantor understands the commitment and the maximum amount guaranteed.
 
-The regulations also address the guarantor's option to declare that independent professional advice is not required, periodic updates on the loan's performance, and notification when the loan has been fully liquidated.
+The regulations also address the guarantor's option to declare that independent professional advice is not required, and the guarantor's right to receive periodic updates on the loan's performance.
 
-After liquidation, the institution is required to issue a discharge letter to the guarantor without charge within five business days.
+When the loan is fully liquidated, the institution must issue a free letter of discharge to the customer within five business days.
+
+Where the loan is guaranteed, the guarantor must also be notified.
 
 These requirements matter because signing as a guarantor is not simply doing someone a favour.
 
