@@ -141,27 +141,29 @@ Perhaps your business loses customers. Your salary is delayed. An unexpected exp
 
 What happens now?
 
-The first thing to understand is that missing a repayment does not automatically mean the bank can do anything it wants.
-
-Your loan agreement should explain when each payment is due, what happens when a payment is missed, and what charges may apply.
+The first thing to understand is that **a missed repayment can create consequences, but those consequences are governed by your loan agreement and applicable regulations.**
 
 Let's look at how this can develop.
 
-**First, the repayment becomes overdue.**
+**First, the payment becomes overdue.**
 
 Suppose your monthly instalment is ₦50,000 and the due date passes without payment.
 
-You now have an outstanding payment.
+That instalment is now unpaid and overdue.
 
-The bank may contact you to remind you that the payment is due or overdue. You should not ignore that communication. If you are experiencing financial difficulty, contact the bank and find out whether any repayment arrangement is available.
+The bank may contact you to remind you about the outstanding payment. Your agreement may also explain when an unpaid instalment is treated as a contractual default and what consequences may follow.
 
-**Second, default charges may become relevant.**
+These terms matter because a payment becoming overdue and a loan being classified as in default are related, but they are not necessarily the same event.
 
-A default charge is an additional amount that may be imposed when a borrower fails to meet a repayment obligation, subject to the contract and applicable regulations.
+You should understand how your particular agreement defines them.
 
-But there are rules about how financial institutions communicate these charges.
+**Second, a default charge may become relevant.**
 
-Under the Central Bank of Nigeria's 2019 Consumer Protection Regulations, a deposit money bank must notify the consumer within three days from the first day of default that a default charge will apply after seven days from the date the obligation became due.
+A default charge is an additional amount that may be imposed when a borrower fails to meet a repayment obligation, subject to the agreement and applicable regulations.
+
+But there are rules about how these charges must be communicated.
+
+Under the Central Bank of Nigeria's 2019 Consumer Protection Regulations, a deposit money bank must notify the customer within three days from the first day of default that a default charge will apply after seven days from the date the obligation became due.
 
 The regulation also requires the default charge to be shown separately from interest.
 
@@ -169,23 +171,43 @@ Why is that distinction important?
 
 Because interest and default charges are not the same thing.
 
-Interest is the cost of borrowing under the loan arrangement. A default charge relates to failing to meet an obligation when it is due.
+Interest is the cost of borrowing under the loan arrangement. A default charge is a separate charge associated with failing to meet a repayment obligation.
 
 You should be able to identify what you are being charged for, rather than seeing unexplained amounts added to your outstanding balance.
 
-**Third, the unpaid obligation may remain outstanding and affect the rest of the loan.**
+And there is an important point about that seven-day period.
 
-If you miss one instalment and do not resolve the situation, the amount you owe may continue to accumulate according to the agreement and applicable rules.
+It concerns when the default charge may apply under the regulation. It does not mean that every other recovery step must wait for seven days.
 
-Depending on the contract, repeated missed payments may trigger further consequences, including the lender treating the loan as being in default and beginning recovery procedures.
+The bank's other rights and procedures depend on the loan agreement and applicable law.
+
+**Third, the problem may become more serious if the missed payment is not resolved.**
+
+If you miss one instalment and do not address the situation, the unpaid amount may remain outstanding.
+
+Further missed payments may lead to additional consequences under the agreement. Depending on its terms, the lender may eventually treat the facility as being in default and begin recovery procedures.
 
 This is why you should not assume that missing one payment simply means you can add it to the end of the loan whenever you are ready.
 
 You need to understand what your agreement says.
 
-And if you cannot pay, communicate with the bank early. Ask what options are available, what the revised terms would be, and whether any proposed arrangement will create additional costs.
+But what if you genuinely cannot afford the next repayment?
 
-But there is another important question.
+Do not simply disappear or ignore the bank's communication.
+
+Contact the bank as early as possible. Explain your situation and ask whether a repayment arrangement or another form of assistance is available.
+
+The CBN's Consumer Protection Regulations require financial institutions to have policies for dealing with customers experiencing financial difficulty. They also require institutions to engage customers when early repayment difficulties are identified, to discuss possible alternatives.
+
+That does not mean the bank must automatically cancel your debt or approve every request to change your repayment terms.
+
+It means there should be a process for engaging with a customer who is having difficulty meeting their obligations.
+
+Before accepting any proposed arrangement, ask what the new repayment terms will be, whether additional costs will apply, and whether the agreement will change.
+
+So, missing a repayment does not mean that you have no rights. But it also does not make the debt disappear.
+
+And this leads to another important question.
 
 When a borrower fails to repay, does the bank have to wait for that borrower to bring the money back?
 
@@ -623,11 +645,12 @@ Before you accept a bank loan or agree to guarantee someone else's loan, what ex
 
 ## Review record and next steps
 
-- Opening and Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026.
+- Opening and original Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026. Corrected Sections 1 and 2 have since been separately reviewed and approved on 31 December 2026.
 - Section 5, on debt-recovery limits and borrower protections, was reviewed and accepted by the user on 31 December 2026.
 - Section 6, on collateral, enforcement, possible shortfalls and guarantees, was reviewed and accepted by the user on 31 December 2026.
 - Section 7, on John Shidiak v Bank of West Africa Ltd, was reviewed and accepted by the user on 31 December 2026.
-- Section 1 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. Its APR explanation now distinguishes the applicable CBN calculation methods, and its KFS explanation makes clear that the KFS is neither an offer of credit nor the loan contract.
+- Section 1 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
+- Section 2 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes overdue instalments from contractual default, clarifies the seven-day default-charge rule is not a general recovery moratorium, and adds the CBN financial-difficulty engagement requirement. Its APR explanation now distinguishes the applicable CBN calculation methods, and its KFS explanation makes clear that the KFS is neither an offer of credit nor the loan contract.
 - The ₦500,000 illustration is hypothetical: ₦10,000 upfront fees deducted, ₦490,000 net proceeds, ₦75,000 interest and ₦575,000 scheduled repayments. The ₦85,000 difference is relative to net proceeds. Do not invent an APR for this example without a defined repayment schedule and the correct CBN formula.
 - The GSI explanation is intentionally qualified. Before final recording, verify current guideline wording, qualifying accounts, joint-account treatment, participating institutions and any amendments.
 - The CBN 2019 Consumer Protection Regulations remain the cited baseline in this draft; check for later final instruments before publication.
