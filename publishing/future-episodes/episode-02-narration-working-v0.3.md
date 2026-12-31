@@ -2,7 +2,7 @@
 
 **Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
 **Date:** 31 December 2026  
-**Status:** Opening and Sections 1–8 plus closing have been reviewed and accepted. Corrected Sections 1–8 have also been reviewed and approved by the user on 31 December 2026. The working narration is ready for final source and legal-clearance review; it is not yet approved for recording or production. This is a working narration draft, not final recording copy and not approved for production.  
+**Status:** Corrected Sections 1–8 and closing have been reviewed and approved by the user on 31 December 2026. The final source revalidation record and claim-to-source clearance still need to be completed and checked before recording or production. This is a working narration draft, not final recording copy and not approved for production.  
 **Research scope:** Nigeria first.  
 **Runtime:** Not fixed; determine after narration and comprehension review.  
 **Editorial control:** Do not draft the next section until the current section has been reviewed and accepted. Preserve the conversational bridges and plain-language explanation standard.
@@ -745,12 +745,12 @@ Before you accept a bank loan or agree to guarantee someone else's loan, what ex
 
 - Opening and original Sections 1–4 were reviewed and accepted by the user in sequence on 31 December 2026. Corrected Sections 1, 2, 3 and 4 have since been separately reviewed and approved on 31 December 2026.
 - Section 5, on debt-recovery limits and borrower protections, was reviewed and accepted by the user on 31 December 2026.
-- Section 6, on collateral, enforcement, possible shortfalls and guarantees, was reviewed and accepted by the user on 31 December 2026.
+- Section 6, on collateral, enforcement, possible shortfalls and guarantees, was reviewed and accepted by the user on 31 December 2026. Its final source-reviewed correction was separately approved and saved on 31 December 2026, including the consent condition for non-judicial repossession and the distinct CBN private-sale provision.
 - Section 7, on John Shidiak v Bank of West Africa Ltd, was reviewed and accepted by the user on 31 December 2026.
 - Section 1 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 2 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026.
 - Section 3 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It distinguishes the GSI operational framework from the broader contractual undertaking and regulatory set-off process in the CBN's August 2019 circular, and includes the 2022 change to GSI attempt frequency with the relevant conditions preserved.
-- Section 8 and the closing were corrected after the final narration audit and explicitly approved by the user on 31 December 2026. The seven-question checklist now includes both GSI and broader contractual set-off provisions, and the draft-review/cooling-off periods are qualified. Final legal-source verification of the applicable CBN provisions remains required before recording.
+- Section 8 and the closing were corrected after the final narration audit and explicitly approved by the user on 31 December 2026. The final correction distinguishes the minimum two-day draft-review period (unless waived in writing) from the three-working-day post-signing cooling-off period, including cancellation without penalty or charges subject to the regulation's conditions and any permitted written waiver.
 - Section 7 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It preserves the case's factual sequence, including that Shidiak signed before the additional £800 was advanced, and limits the legal lesson to the manager's knowledge of the guarantor's misunderstanding and failure to explain the wider guarantee. Recheck the original report and exact legal terminology before publication.
 - Section 6 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It qualifies movable-asset repossession without a court order by reference to consent in the security agreement; distinguishes the Movable Assets Act from CBN consumer-protection provisions; explains net sale proceeds, possible shortfall or surplus; and adds guarantor protections, including the five-business-day discharge-letter requirement. Verify current statutory and regulatory wording before publication.
 - Section 5 was corrected after the final narration audit and explicitly approved by the user on 31 December 2026. It clarifies fair debt-recovery requirements, limits on third-party contact and requests, permitted contact hours, financial-institution responsibility for collection agents, complaint evidence/escalation, and the distinction between civil breach of contract and independently criminal conduct. Verify the exact scope of CBN Regulation 5.5 and applicable complaint-escalation conditions before publication.
@@ -842,13 +842,15 @@ Ask for the Key Facts Statement and the draft agreement.
 
 Take time to read them.
 
-The CBN's 2019 Consumer Protection Regulations contain provisions concerning the time to review a draft contract and a cooling-off period after signing.
+The CBN's 2019 Consumer Protection Regulations provide for a minimum two-day period to review a draft contract, unless that period is waived in writing.
 
-For the applicable draft-review provision, the regulations provide a minimum two-day review period unless it is waived in writing.
+There is also a separate protection after signing.
 
-They also provide a three-working-day cooling-off period after signing a credit contract, within which the consumer may cancel without penalty or charges, subject to the regulation's terms and any permitted waiver.
+Under the regulations, a consumer has a three-working-day cooling-off period after signing a credit contract. During that period, the consumer may cancel the contract without penalty or charges, subject to the regulation's conditions and any permitted waiver in writing.
 
-Understand how those provisions apply to your particular loan, and do not assume that every facility or circumstance is treated identically.
+So, remember the distinction: the draft-review period gives you time to examine the contract before signing. The cooling-off period provides an opportunity to reconsider after signing.
+
+Understand how these provisions apply to your particular loan, and do not assume that every facility or circumstance is treated identically.
 
 If the bank cannot clearly explain the costs, obligations and consequences, do not pretend you understand them just to complete the transaction.
 
@@ -883,7 +885,8 @@ This is Lifeconomist — the intelligence behind the decisions that shape our fi
 ## Section 8 and closing — review status
 
 - Drafted, added to this working file, reviewed and explicitly accepted by the user on 31 December 2026.
-- Pre-contract disclosure, draft-review period and cooling-off wording requires final verification against the applicable binding CBN instrument and its conditions before recording.
+- Final correction explicitly approved on 31 December 2026. It distinguishes the two-day draft-review period under clause 4.3.5 from the three-working-day cooling-off period under clause 4.3.6, including cancellation without penalty or charges subject to conditions and permitted written waiver.
+- The relevant CBN 2019 provisions were rechecked during the final source review; verify that no later binding instrument has superseded them immediately before publication.
 
 
 ## Full narration review status
