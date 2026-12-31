@@ -435,6 +435,54 @@ The word **“merely”** matters. It does not grant immunity from investigation
 - [ ] Cite the case as 1964 N.N.L.R. 96 and give the judgment date as 25 July 1963.
 - [ ] Recheck whether later appellate decisions or current legislation affect how this historical decision should be described before publication.
 
+## Evidence capture sheet 8 — CBN Consumer Protection Regulations 2019: complaint handling and redress
+
+**Primary source:** Central Bank of Nigeria, *Consumer Protection Regulations* (2019), official CBN PDF, 39 pages: https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
+
+**Inspection status:** The official CBN-hosted PDF was opened and inspected on 31 December 2026. The complaint-handling provisions in Part Five, clauses 6.1–6.4, were checked on printed pages 20–23; the complaint-resolution timetable in Annexure D was checked on printed pages 32–37. This sheet records the 2019 regulation's text. It does not by itself establish whether later CBN instruments have amended or replaced any provision; verify regulatory currency before publication.
+
+### Capture list
+
+| Capture ID | PDF page / printed page | Exact provision or visible evidence | Episode use | Screen treatment |
+|---|---:|---|---|---|
+| CMP-01 | PDF 21 / printed p. 20, clause 6.1 | Complaints should first be lodged with the financial institution; dispute resolution is the institution's responsibility | Section 5 practical advice | Show the “first contact the institution” rule. Explain that the customer should use the bank's published complaint channel. |
+| CMP-02 | PDF 21 / printed p. 20, clauses 6.1.3 and 6.2 | Institutions must disclose complaint channels, contact details, resolution timeframes and escalation options; channels may include letters, email, telephone, social media and digital platforms | Section 5 complaint route | Use a simple bank complaint-channel visual. Do not imply that only a physical branch letter is accepted. |
+| CMP-03 | PDF 21 / printed p. 20, clause 6.2.2 | Complaint channels must generate a unique identification number and acknowledge complaints within 24 hours of lodgment, including verbal complaints | Section 5: keep complaint reference number | Highlight “unique identification number” and “within 24 hours”. The narration can simply tell viewers to keep the reference number; the precise 24-hour rule may be shown as supporting evidence. |
+| CMP-04 | PDF 22 / printed p. 21, clauses 6.3.2–6.3.6 | Internal Dispute Resolution acknowledgement within 24 hours must include tracking number, complaints-desk contact, expected resolution timeline, escalation options and assurance complaint is being addressed; resolution time follows Annexure D | Section 5 complaint-handling process | Capture acknowledgement requirements together. Do not present one universal resolution period for all complaint types. |
+| CMP-05 | PDF 22–23 / printed pp. 21–22, clauses 6.3.11–6.3.14 | Resolved complaints receive a Summary Resolution Communication by the next business day; it explains the decision and right to second-level review and CBN/ADR escalation. A dissatisfied complainant may request second-level review in writing within 30 days after receiving the SRC. | Section 5 escalation advice | Use a three-step visual: first-level outcome → written second-level review request within 30 days → further escalation where eligible. |
+| CMP-06 | PDF 23 / printed p. 22, clause 6.4.1 | CBN escalation eligibility includes exhaustion of the institution's IDR process; failure by the institution to acknowledge within three days; or escalation within 90 days from receipt of an institutional decision, subject to the other listed eligibility conditions | Section 5: “where applicable” escalation to CBN | Highlight the eligibility conditions, not merely the CBN address. Do not imply every complaint can be sent directly to CBN at any time. |
+| CMP-07 | PDF 33–35 / printed pp. 32–34, Annexure D | Loan complaint categories include loan application issues, repayment issues, loan insurance, concessions, liquidation, restructuring and interest-rate review; each category lists a first-review and second-review working-day timeline. For the listed loan categories, the table generally shows 14 working days for first review and 7 working days for second review. | Optional supporting detail for Section 5 | If using, show the Annexure D category table and say the stated timeline depends on the complaint category. Do not generalise the loan-category timeline to all complaints. |
+
+### Practical complaint route for the viewer
+
+1. **Complain to the institution first.** Use the bank's published complaint channel. Keep a copy of what you submitted and any supporting evidence.
+2. **Keep the tracking number.** The Regulations require acknowledgement within 24 hours and a unique identification number.
+3. **Check the expected resolution time.** The acknowledgement should identify the expected timeline and escalation options. The applicable first- and second-review timelines are in Annexure D and vary by complaint category.
+4. **If dissatisfied with the first-level decision, request a second-level review in writing.** Clause 6.3.13 gives a 30-day period after receiving the Summary Resolution Communication.
+5. **Escalate to the CBN only when eligible.** Clause 6.4.1 sets conditions, including exhaustion of the institution's internal process, failure to acknowledge within three days, or escalation within 90 days of receiving an institutional decision, together with the other listed restrictions.
+
+### Critical interpretation safeguards
+
+1. **The bank is the first complaint destination.** Clause 6.1 says complaints shall first be lodged with the institution. Do not encourage a routine direct-to-CBN first step as though it replaces the bank's internal process.
+2. **Acknowledgement is not resolution.** The 24-hour rule concerns acknowledgement and provision of a tracking number; it is not a promise that every complaint must be resolved within 24 hours.
+3. **Resolution time depends on complaint category.** Annexure D lists different timelines. The listed loan complaint categories generally show 14 working days for first review and 7 working days for second review. Do not turn this into a universal timeline for every financial complaint.
+4. **The second-level review period is 30 days after the SRC.** This is a written request for a second-level review, not a general 30-day guarantee that the bank must resolve every complaint.
+5. **CBN escalation is conditional.** Clause 6.4.1 includes eligibility conditions and exclusions. Preserve “where applicable” or “where eligible” in narration. Do not say customers can always bypass the institution's internal dispute-resolution process.
+6. **Do not confuse complaint processes.** The Credit Reporting Act's separate dispute process for credit-report inaccuracies has its own deadlines. Do not mix those deadlines with the CBN Consumer Protection Regulations' general complaint-handling process.
+7. **Do not overstate Annexure D.** The listed 14/7 working-day periods are tied to the listed loan complaint categories and their first/second review. If the exact complaint type is unclear, do not assign a timeline.
+8. **Currency check remains open.** The 2019 Regulations are the source inspected. Verify any later final regulations, amendments, CBN circulars or binding instructions before publication.
+
+### Capture production checklist
+
+- [ ] Save the official CBN PDF in the source archive with retrieval date and URL.
+- [ ] Capture printed page 20, clauses 6.1–6.2, showing institution-first lodging and acknowledgement/tracking number.
+- [ ] Capture printed page 21, clauses 6.3.2–6.3.6, showing acknowledgement contents and category-based resolution times.
+- [ ] Capture printed pages 21–22, clauses 6.3.11–6.3.14, showing summary resolution communication and second-level review.
+- [ ] Capture printed page 22, clause 6.4.1, showing CBN escalation eligibility.
+- [ ] Capture Annexure D's loan complaint rows only if the narration or graphic uses the 14/7 working-day timelines.
+- [ ] Keep acknowledgement, first-level resolution, second-level review and CBN escalation as separate steps.
+- [ ] Recheck the current regulatory status immediately before publication.
+
 ## Source register
 
 1. CBN, *Consumer Protection Regulations* (2019): https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
