@@ -1,0 +1,131 @@
+# Episode 02 — End-to-End Narration Audit
+
+**Date:** 31 December 2026  
+**Scope:** Accepted opening, Sections 1–8 and closing in `episode-02-narration-working-v0.3.md`.  
+**Disposition:** Teaching sequence accepted; narration requires targeted factual and clarity revisions before it can be treated as final recording copy. No production approval.
+
+## Overall assessment
+
+The episode has a coherent borrower journey: understand the price of the loan; understand missed payments; learn about GSI and credit reporting; understand lawful recovery; examine collateral and guarantees; study the Shidiak case; then apply a pre-signing checklist.
+
+The narration is generally accessible and the examples are useful. The audit did not identify a need to rebuild the structure. It did identify several points where the wording should be more precise so viewers do not mistake a simplified explanation for the full legal position.
+
+## Findings and required corrections
+
+### 1. Loan amount, fees, total repayment and APR — retain with clear assumptions
+
+The hypothetical arithmetic is internally consistent if the assumptions are stated:
+- Approved/principal amount: ₦500,000.
+- Upfront fee deducted before disbursement: ₦10,000.
+- Net amount received: ₦490,000.
+- Total interest over the agreed schedule: ₦75,000.
+- Scheduled repayments: ₦575,000.
+- Difference between net cash received and scheduled repayments: ₦85,000.
+
+Keep this explicitly hypothetical. Do not imply that all loans deduct fees upfront or use this repayment pattern. Do not calculate an APR without the relevant tenor and payment structure.
+
+The CBN 2019 Regulations require APR disclosure and specify formulas: one formula for term loans of one year and above, and another for overdrafts and other short-term loans below one year. APR is a comparison measure of annualised credit cost; it is not the naira amount paid and does not replace the repayment schedule. The narration's conceptual explanation is acceptable, but should say that APR is calculated using the applicable CBN method.  
+Primary source: [CBN Consumer Protection Regulations 2019 — APR requirements and formula](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf#page=11).
+
+**KFS clarification:** The CBN KFS template expressly says it is not an offer of credit or a contract. It is a summary/comparison document. Retain the explanation that viewers must read both KFS and the actual agreement; make explicit that the KFS does not replace the agreement.
+
+### 2. Default and default charges — precise distinction needed
+
+The current narration accurately states the CBN timing for deposit money banks: notify within three days from the first day of default that a default charge will apply after seven days from the date the obligation becomes due; show the default charge separately from interest.
+
+Improve the explanation by distinguishing:
+- the instalment's due date;
+- the payment becoming overdue;
+- the contractual definition/classification of default; and
+- the regulatory notice/timing for a default charge.
+
+Do not suggest every recovery consequence must wait seven days. The seven-day wording relates to the default-charge disclosure rule, not a universal moratorium on every contractual or lawful recovery step.
+
+The CBN Regulations also require institutions to have a policy for consumers in financial difficulty and to engage customers when early repayment difficulty is detected to discuss alternative options. The script's advice to contact the lender early is good; it can be strengthened by noting that the Regulations expect institutions to have such policies and engagement.  
+Primary source: [CBN Regulations — responsible lending and default-charge disclosure](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf#page=14).
+
+### 3. GSI — sound core explanation, add scope and distinguish retry frequency from recovery limits
+
+The CBN GSI Guidelines are expressly for individuals. The narration should not imply that this exact framework automatically governs every corporate borrower or every type of credit product.
+
+Keep the core points: written/digital mandate; borrower understanding; BVN-linked qualifying accounts; participating financial institutions; last-resort mechanism; recovery limited to outstanding principal and accrued interest; penal charges excluded. The listed qualifying account types include joint accounts.
+
+The January 19, 2022 CBN circular changed the frequency of GSI recovery attempts to continuous and unrestricted throughout the life of the loan and/or until full repayment. If mentioned, explain that this concerns the frequency of attempts; it does not remove the mandate, account-eligibility, loan-qualification or amount limits.
+
+**Important correction — GSI versus set-off:** The current narration risks implying that contractual set-off is only a same-bank deduction and GSI is the cross-bank mechanism. That is too simple. The CBN's August 2019 circular prescribed broad repayment/set-off wording in bank credit documents that contemplates set-off against deposits and other financial assets held across the banking industry. The 2020 GSI Guidelines provide a defined operational process with specific mandate and eligibility requirements. These mechanisms should not be presented as a clean same-bank/other-bank split.
+
+Recommended plain-language treatment: a loan agreement may contain repayment or set-off wording as well as a GSI mandate. GSI is a distinct CBN operational mechanism; the 2019 circular's contractual wording can also be broad. The borrower must read the exact clause and mandate rather than assume that only one route can reach funds outside the lending bank.
+
+Primary sources:
+- [CBN GSI Guidelines 2020](https://www.cbn.gov.ng/Out/2020/CCD/CBN%20-%20Operational%20Guidelines%20on%20Global%20Standing%20Instructions%20GSI%20-%20Individuals.pdf)
+- [CBN GSI amendment circular, 19 January 2022](https://www.cbn.gov.ng/Out/2022/FPRD/Circular%20on%20Global%20Standing%20Instruction%20%28GSI%29%20for%20Individuals.pdf)
+- [CBN credit-facility clause circular, 26 August 2019](https://www.cbn.gov.ng/out/2019/bsd/circular%20on%20new%20clause%20for%20credit%20facilities.pdf)
+
+### 4. Credit reporting — broadly sound; add practical rights only if it improves pacing
+
+The distinction between CBN's CRMS and licensed private credit bureaus is useful. The Credit Reporting Act 2017 provides for CRMS to retain its regulatory/prudential functions and for credit bureaus to request information from CRMS and include it in reports. Avoid describing CRMS as simply another private bureau.
+
+The narration correctly avoids suggesting a universal score or automatic rejection. It may be strengthened with one practical right: a data subject is entitled to request one free credit report from a credit bureau each year and can contest inaccurate information under the Act. Do not overcomplicate this section with the full retention schedule unless there is a clear teaching reason.
+
+Primary sources:
+- [Credit Reporting Act 2017](https://placng.org/i/wp-content/uploads/2019/12/Credit-Reporting-Act-2017.pdf)
+- [CBN CRMS overview](https://www.cbn.gov.ng/supervision/crms.html)
+
+### 5. Debt recovery and criminal process — cite the exact statutory protection
+
+The debt-collection explanation is supported by CBN Regulations 5.5. The current script should make the exceptions to third-party contact more explicit: institutions may contact friends, employers, relatives or neighbours only for limited information such as employment status, telephone number or address, unless the person is a guarantor or has consented. They may not require those people to pay unless the person is a guarantor. The 9 p.m.–8 a.m. restriction concerns telephone or personal contact for debt recovery and is subject to prior customer consent.
+
+For the arrest point, add the direct statutory anchor: section 32(2) of the Nigeria Police Act 2020 states that a person shall not be arrested merely on a civil wrong or breach of contract. Keep the qualification that separate alleged criminal conduct, such as fraud, may create a distinct issue. Avoid saying that a lender can never report suspected fraud or that all disputes involving loans are necessarily civil.
+
+Primary sources:
+- [CBN Consumer Protection Regulations 2019, clause 5.5](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf#page=18)
+- [Nigeria Police Act 2020, section 32](https://sabilaw.org/wp-content/uploads/2020/11/Police-Act-2020-1.pdf#page=23)
+
+### 6. Collateral — example needs net-proceeds wording and safeguards
+
+The ₦1.8 million/₦1.5 million example is valid as a simplified illustration, but say that ₦1.5 million is the **net sale proceeds applied to the secured obligation**, after relevant sale costs and prior-ranking claims, or explicitly state that the example ignores such costs/claims. Then the ₦300,000 shortfall follows.
+
+The Secured Transactions in Movable Assets Act 2017 provides a framework for movable assets, not land/buildings. For movable collateral, the Act addresses default notice, repossession, sale notice, commercially reasonable disposal, account statements, distribution of proceeds and the borrower's continuing liability for outstanding financial liabilities. Repossession without court process is conditional on the grantor having consented in the security agreement to relinquishing possession without a court order. Do not imply automatic seizure after a missed instalment.
+
+The CBN 2019 Regulations separately provide a private-sale option within the stated 30-day period before foreclosure, unless waived. If this is included in the checklist, distinguish it from the Act's own statutory notice and disposal provisions; do not collapse the two frameworks into one universal rule.
+
+Primary sources:
+- [Secured Transactions in Movable Assets Act 2017](https://www.ncr.gov.ng/docs/Secured%20Transactions%20in%20Movable%20Assets%20Act.pdf)
+- [CBN Consumer Protection Regulations 2019, clause 5.5](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf#page=18)
+
+### 7. Guarantees and Shidiak — keep the case, refine the sequence and nuance
+
+The original Northern Nigeria Law Reports entry confirms the case, Jos High Court, Suit JD/88/1962, judgment of 25 July 1963, J.A. Smith S.P.J. The guarantee form covered a wider set of present/future banking obligations and capped principal at £3,500 plus interest and specified costs. Shidiak believed he was standing surety for an additional £800 for one month. The court found that the bank manager realised Shidiak believed he was signing for £800 only, yet did not explain that the bank-prepared document contained materially wider terms. The court held that Shidiak was not bound and rescinded his surety obligation.
+
+Two narrative precision points:
+- The manager's evidence was that the guarantee was signed before the additional £800 was advanced; avoid narrating the sequence as if the £800 loan had already been disbursed when Shidiak signed.
+- The court did not hold that a bank must volunteer every fact about a borrower's existing account. Its decisive reasoning concerned the manager's knowledge of Shidiak's understanding and failure to explain the materially different guarantee terms.
+
+The narration's central lesson is sound, but preserve these qualifications so the case is not presented as a general escape route from guarantees.
+
+Primary source: [Northern Nigeria Law Reports 1964, John Shidiak v Bank of West Africa Ltd, report pages 98–105](https://ir.nilds.gov.ng/bitstream/handle/123456789/832/144.pdf?isAllowed=y&sequence=1#page=194).
+
+### 8. Checklist and closing — practical additions
+
+Keep the seven-question checklist. Make these additions/clarifications:
+- KFS is a summary and comparison aid, not the contract or offer itself.
+- CBN Regulations provide a minimum two-day draft-contract review period unless waived in writing, and a three-working-day post-signing cooling-off period unless waived in writing. State both qualifications.
+- Check the early-liquidation/early-repayment terms; the Regulations contain a specific prohibition on early-liquidation fees for consumer and SME loans with variable interest rates. Do not imply the rule is universal across every loan type.
+- For guarantors, include the option to declare that independent advice is not needed, periodic loan-performance updates, and notification/letter of discharge after liquidation. The Regulations require a free discharge letter within five business days after liquidation.
+- Complaint escalation: complain to the institution first and keep the reference number; escalate to CBN when the applicable conditions are met.
+
+Primary source: [CBN Consumer Protection Regulations 2019](https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf).
+
+## Current instrument status
+
+The CBN's 2024 Revised Consumer Protection Regulations 2.0 document is explicitly an exposure draft. The CBN's own later materials located during this audit continue to refer to the 2019 Regulations. No final replacement instrument was identified in this targeted review. Before publication, conduct one last check of CBN circulars and regulations and state the source date clearly. Do not conflate the separate FCCPC 2026 exposure drafts with CBN's bank-specific regulations.
+
+Sources:
+- [CBN 2024 Revised Consumer Protection Regulations 2.0 — exposure draft](https://www.cbn.gov.ng/Out/2024/CCD/EXPOSURE%20DRAFT%20REVISED%20CONSUMER%20PROTECTION%20REGULATIONS%202.0.pdf)
+- [CBN November 2025 circular referring to the 2019 Regulations](https://www.cbn.gov.ng/Out/2025/CD/COMPLIANCE%20WITH%20REGULATORY%20PROVISIONS%20ON%20ADVERTISEMENT%20AND%20IMMEDIATE%20WITHDRAWAL%20OF%20NON-COMPLIANT%20ADVERTISEMENTS.pdf)
+
+## Editorial disposition and next step
+
+**No structural rewrite is required.** Apply the targeted corrections above to the working narration, preserving the accepted nine-stage teaching journey, simple English, realistic examples and section transitions.
+
+Do not begin shot-by-shot production planning until the corrected narration has been presented to the user section by section and accepted. After correction, perform a final read-aloud/continuity pass and verify all on-screen legal quotations and source captures. The current accepted draft remains a working draft until these corrections and the user's review are complete.
