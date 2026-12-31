@@ -120,3 +120,20 @@ The user approved all three proposed narration refinements in the source-to-narr
 Implementation: the narration file was updated and fetched again. All three approved phrases were verified in the saved file, and the three superseded phrases were confirmed absent.
 
 Remaining work: supplementary capture of the CBN Consumer Protection Regulations complaint-handling and escalation provisions; final pre-publication currency check. This approval does not constitute recording or production clearance.
+
+
+## Supplementary complaint-handling capture completed — 31 December 2026
+
+The supplementary evidence capture identified in the reconciliation has now been added to `episode-02-claim-source-matrix.md` as **Evidence capture sheet 8 — CBN Consumer Protection Regulations 2019: complaint handling and redress**.
+
+The official CBN-hosted 2019 Regulations PDF was inspected. The capture records clauses 6.1–6.4 and the relevant Annexure D loan-category timelines. It distinguishes:
+
+- lodging the complaint with the institution first;
+- acknowledgement and a unique tracking number within 24 hours;
+- expected resolution times that vary by complaint category;
+- a written second-level review request within 30 days after the Summary Resolution Communication; and
+- conditional CBN escalation under clause 6.4.1.
+
+**Narration assessment:** The existing Section 5 wording — make a formal complaint through the bank's channel, keep the reference number and response, and escalate to CBN where applicable — is supported by this capture. No additional timeline is required in the narration. If a visual displays the 24-hour acknowledgement or 14/7 working-day loan-category review periods, it must distinguish acknowledgement from resolution and identify the relevant complaint category.
+
+**Updated reconciliation status:** The three user-approved wording refinements have been implemented and verified in the narration file. The supplementary complaint-handling evidence task is complete. The source-to-narration comparison has no outstanding content-level gap identified in this pass. Final clearance remains conditional on the pre-publication currency check of applicable CBN instruments, legislation and case law, plus readable capture of the primary-source excerpts intended for screen.
