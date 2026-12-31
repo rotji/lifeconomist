@@ -111,20 +111,20 @@ At preparation, the matrix records the relevant passages as text-inspected. The 
 **Source:** *Secured Transactions in Movable Assets Act 2017*, Official Gazette copy hosted by the National Collateral Registry.  
 **PDF:** https://www.ncr.gov.ng/docs/Secured%20Transactions%20in%20Movable%20Assets%20Act.pdf  
 **Narration:** Section 6.  
-**Status:** Text and anchors mapped in evidence sheet 5. Production screenshots pending. Current-law and interpretation check pending.
+**Status:** Official Gazette PDF and CBN NCR overview opened; sections 1–6, 8–15 and 35–50 text-inspected. No persistent production images saved. Visual capture and later-amendment/current-law check pending.
 
 | Capture ID | PDF page / section | What the viewer must be able to read | Narration purpose / treatment |
 |---|---|---|---|
-| STA-01 | Section 35(1), PDF p. 51 | Good faith and reasonable commercial standards | Explain the standard governing exercise of rights/duties. |
-| STA-02 | Sections 39–40, PDF pp. 52–53 | Default notice and creditor's ability to take possession / render asset inoperative ten days after sending notice | Explain that notice and timing matter. |
-| STA-03 | Section 40(4), PDF p. 53 | Grantor consent in security agreement for non-judicial repossession without court order | Use the statutory term “grantor”; do not assume grantor and borrower are always the same person. |
-| STA-04 | Section 44(1)–(3), PDF pp. 53–54 | Permitted disposal method, good faith / commercial standards and reasonable price | Explain lawful disposal; avoid reducing the standard to a vague claim that the creditor can sell however it wishes. |
-| STA-05 | Section 45(1)–(2), PDF pp. 53–54 | Generally at least ten working days' notice before sale, with statutory exceptions and relevant notice recipients | Keep distinct from the ten-day repossession timing in section 40. |
-| STA-06 | Section 47, PDF p. 54 | Written statement/account within 15 working days after sale and required contents / recipients | Section 6: show amount realised, sale costs and balance due; recipient description must match the Act. |
-| STA-07 | Section 48, PDF pp. 54–55 | Application of proceeds, surplus and continuing liability for shortfall | Explain that sale may not extinguish the whole debt; any surplus is dealt with under statutory priorities. |
-| STA-08 | Section 49, PDF p. 55 | Redemption right before sale, subject to fulfilling secured obligations and reasonable expenses | Optional evidence asset. Not currently a narration claim; do not insert without user approval. |
+| STA-01 | Gazette A51, section 35 | Good faith and reasonable commercial standards | Explain the standard governing exercise of rights/duties. |
+| STA-02 | Gazette A52–A53, sections 39–40 | Default notice and creditor's ability to take possession / render asset inoperative 10 days after sending notice | Explain that notice and timing matter; Act says 10 days, not 10 working days. |
+| STA-03 | Gazette A53, section 40(4) | Grantor consent in security agreement for non-judicial repossession without court order | Use the statutory term “grantor”; do not assume grantor and borrower are always the same person. |
+| STA-04 | Gazette A53–A54, section 44 | Permitted disposal method and reasonable price available at time of sale | Explain lawful disposal; read with section 35's good-faith/reasonable-commercial-standards rule. |
+| STA-05 | Gazette A53–A54, section 45 | Generally at least 10 working days' notice before sale, with statutory exceptions and relevant notice recipients | Keep distinct from the 10 days after notice before repossession under section 40. |
+| STA-06 | Gazette A54, section 47 | Written statement/account within 15 working days after sale and required contents / recipients | Show amount realised, sale costs and balance due; recipient description must match the Act. |
+| STA-07 | Gazette A54, section 48 | Application of proceeds, surplus and continuing liability for shortfall | Explain that sale may not extinguish the whole debt; surplus is dealt with under statutory priorities. |
+| STA-08 | Gazette A54–A55, sections 49–50 | Redemption and reinstatement before sale, subject to statutory conditions | Optional evidence asset. Not currently a narration claim; do not insert without user approval. |\n| STA-09 | Gazette A42–A43, sections 3–6 and A43, sections 8–11 | Security agreement requirements; collateral description; perfection by registration | Show that the actual security agreement defines the collateral and registration perfects the security interest. |\n| STA-10 | Gazette A51–A52, section 38 | Borrower/grantor right to request agreement, collateral list and payoff information | Candidate for practical checklist; response within 10 working days, one response free every six months. |\n| STA-11 | Gazette A53, sections 40(5)–(7) and 41 | Police assistance limited to peaceable repossession on statutory documents; mediation panel | Avoid implying police determine the debt or authorise force. |
 
-**Visual safeguard:** Use a two-stage timeline with separate labels: “10 days after sending default notice” for the section 40 possession provision, and “generally at least 10 working days' notice before sale” under section 45. They are not one combined waiting period. Preserve statutory exceptions.
+**Visual safeguard:** Use a two-stage timeline with separate labels: “10 days after sending default notice” for the section 40 possession provision, and “generally at least 10 working days' notice before sale” under section 45. They are not one combined waiting period. Preserve statutory exceptions. Note that section 45 includes exceptions for perishable collateral, imminent value decline, disproportionate storage/care costs, inventory and farm products.
 
 ### F. Nigeria Police Act 2020
 
