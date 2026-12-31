@@ -948,3 +948,58 @@ The full instrument called the *National Credit Reporting System Regulation, 201
 No new PNG production assets were created in this checkpoint. The CBN Rule Book PDF is text-readable but marked confidential; no visual captures are assigned. The legal-database Act copies are text cross-checks, not authenticated visual evidence. The Gazette and authenticated National Assembly PDF remain outstanding. Current dated CBN licence register also remains outstanding.
 
 **Disposition:** The Act's text can now be cross-checked against several independent transcriptions and official references; legal visual evidence and the 2019 Regulation remain open. Continue only with claims supported by public primary sources. No recording/editing clearance.
+
+
+## Further alternative-source review — CBN bureau guideline and Regulation 2019 (31 December 2026)
+
+### CBN Guideline for Licensing, Operations and Regulation of Credit Bureaux
+
+The official CBN Rule Book Volume I search-indexed text contains a distinct instrument titled *Guideline for the Licensing, Operations and Regulation of Credit Bureaux and Credit Bureau Related Transactions in Nigeria*. It is a CBN guideline, separate from the *National Credit Reporting System Regulation, 2019* cited in later CBN fiscal policy documents.
+
+The Rule Book PDF is marked “Classified as Confidential”. Its clauses are searchable on the CBN public domain, but online availability does not establish permission to reproduce it. Do not use its detailed provisions in on-screen document captures or reproduce extended text without publication/legal clearance.
+
+The guideline text appears to cover bureau licensing, operations and bureau-related transactions. Search-indexed clauses also include the two-bureau procurement/reporting requirements and user/data-provider obligations. Keep those details out of the consumer narration until current applicability and publication status are resolved.
+
+Official CBN PDF:
+https://www.cbn.gov.ng/out/2020/fmd/cbn%20rule%20book%20volume%201.pdf
+
+### National Credit Reporting System Regulation 2019 — still not located
+
+Fresh searches again found CBN references to the Regulation in:
+- CBN Monetary, Credit, Foreign Trade and Exchange Policy Guidelines 2022/2023, section 3.3.8.2;
+- CBN Monetary, Credit, Foreign Trade and Exchange Policy Guidelines 2024/2025, section 3.3.8;
+- CBN 2020/2021 policy guidelines, as reported contemporaneously.
+
+These documents say private credit bureaux are guided by the Credit Reporting Act 2017 and the National Credit Reporting System Regulation 2019. They do not reproduce the Regulation. No full primary instrument was located. The 2024/2025 copy is marked “Classified as Confidential”. Its content is a regulatory reference, not a substitute for the missing instrument.
+
+Do not conflate:
+1. Credit Reporting Act 2017 (Act No. 2 of 2017);
+2. National Credit Reporting System Regulation 2019 (full text still missing);
+3. CBN Guideline for the Licensing, Operations and Regulation of Credit Bureaux (found in CBN Rule Book Vol I; confidentiality marking applies);
+4. CBN CRMS guidelines/circulars (separate system and regulatory stream).
+
+### Three bureau names — CBN corroboration
+
+CBN's Banking Supervision Annual Report 2019 names:
+- First Central Credit Bureau Ltd (formerly XDS Credit Bureau Ltd);
+- CRC Credit Bureau Ltd;
+- CR Services Credit Bureau Plc.
+
+CBN's Financial Stability Report June 2022 provides a table with those same three names and states the number of licensed bureaux remained three at end-June 2022. CBN's June 2024 report likewise lists the same names, and the December 2025 report says the number remained three at end-December 2025. This supports the identity of the three operators across multiple reporting periods, but is not a dated 2026 licence register. Avoid saying that a fresh 2026 licence check has been completed.
+
+Official reports:
+- 2019 Banking Supervision Annual Report: https://www.cbn.gov.ng/out/2021/bsd/banking%20supervision%20annual%20report%202019.pdf
+- June 2022 Financial Stability Report: https://www.cbn.gov.ng/Out/2022/FPRD/FSR%20JUNE%202022%20-%20%20COMPLETED.pdf
+- June 2024 Financial Stability Report: https://www.cbn.gov.ng/Out/2025/FPRD/JUNE%202024%20FSR%20-%20FINAL.pdf
+- December 2025 Financial Stability Report: https://www.cbn.gov.ng/Out/2026/FPRD/FSR%20DECEMBER%202025%20EDITION%20-%20FINAL%201.07.2026.pdf
+
+### Editorial disposition
+
+- The episode can explain that private credit bureaux are separately licensed from the CBN's CRMS, and that lenders use credit reports as one input into their own credit assessment. The public 2017 CRMS guideline, Credit Reporting Act text pending Gazette comparison, and CBN public FAQ support this broad explanation.
+- It can explain borrower rights using the Credit Reporting Act text only after the enacted wording and section references receive legal review. The PLACNG uploaded scan remains a Bill copy; the Gazette and National Assembly original PDF are still not retrieved.
+- Do not include the two-bureau requirement in the consumer script. It is an institutional rule found in CBN guideline/policy sources with unresolved currentness and confidentiality issues.
+- Do not quote the ₦1 million CRMS threshold on the old CBN webpage; it conflicts with the public 2017 CRMS guideline's no-upper-or-lower-limit wording.
+- Do not name the three bureaux as currently licensed “today” without a current dated CBN register; they can be described as the three operators identified in CBN reports through the end-2025 review period if names are necessary.
+- The 2019 Regulation remains a research gap. Do not invent its provisions or cite unverified section numbers.
+
+**Capture status:** no new PNGs created. This checkpoint is source research and editorial triage only. No recording/editing clearance.
