@@ -258,3 +258,23 @@ Before recording/production clearance:
 
 **Adjacent protections:** Sections 35 and 36 contain additional suspect protections, including notice of reasons/rights and the prohibition on arresting a person in place of a suspect. These are not automatically part of the approved narration; use only if the user approves expanding the section.
 
+
+
+
+### G. John Shidiak v Bank of West Africa Ltd — access checkpoint and verification hold
+
+**Case:** *John Shidiak v Bank of West Africa Ltd*, (1964) N.N.L.R. 96; Jos High Court, Suit JD/88/1962; judgment dated 25 July 1963.  
+**Previously mapped scan:** https://ir.nilds.gov.ng/bitstream/handle/123456789/832/144.pdf?isAllowed=y&sequence=1#page=194
+
+The case summary already mapped in the research record states that Shidiak believed he guaranteed an additional £800 advance, while the written guarantee was broader (principal cap £3,500 plus interest/costs); that he could read Arabic but not English; that the bank manager knew or realised his understanding was limited and did not explain the wider terms; and that the court rescinded his surety obligation in the circumstances without cancelling the borrower's underlying debt. The case is fact-specific. The report's case caption names Bank of West Africa Ltd, while the reproduced guarantee form refers to Bank of British West Africa Ltd; preserve that distinction.
+
+**Important status correction:** A fresh attempt to open and download the original NILDs PDF during this checkpoint failed. The facts above are carried forward from the existing mapped research record and were **not freshly re-verified against the original report in this checkpoint**. Do not treat the report pages, quotations, pagination or visual evidence as newly checked.
+
+| Capture ID | Source anchor | Current status | Required next action |
+|---|---|---|---|
+| SHI-01 | Report heading / case caption | Previously mapped; fresh source inspection pending | Re-open original report and verify caption, court, suit number, date and citation. |
+| SHI-02 | Report pp. 98–100, guarantee wording | Previously mapped; fresh source inspection pending | Verify actual guarantee wording and £3,500 principal cap plus interest/costs against scan. |
+| SHI-03 | Report pp. 100–103, evidence and manager's knowledge | Previously mapped; fresh source inspection pending | Verify language, understanding and manager's knowledge against original text. |
+| SHI-04 | Report pp. 103–105, reasoning and order | Previously mapped; fresh source inspection pending | Verify the precise order and confirm that only the surety obligation was rescinded. |
+
+**Release hold:** No case-page screenshots, quotations or page-specific visuals may be labelled verified until the original report is accessible and re-inspected. No persistent production images have been saved.
