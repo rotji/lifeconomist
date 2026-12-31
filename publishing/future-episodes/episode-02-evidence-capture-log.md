@@ -248,3 +248,52 @@ The PLAC-hosted Act PDF was opened and its extracted text inspected through sect
 - No persistent production image assets have been saved.
 
 **Batch status:** Act and CBN source text inspection complete; visual capture, official-copy comparison, and final current-status review pending.
+
+
+## Batch 5 — Secured Transactions in Movable Assets Act 2017
+
+**Inspection date:** 31 December 2026  
+**Primary source:** Federal Republic of Nigeria, *Official Gazette*, No. 58, Lagos, 31 May 2017, Act No. 3, *Secured Transactions in Movable Assets Act, 2017*, Gazette pages A37–A60.  
+**Official Gazette PDF hosted by the National Collateral Registry:** https://www.ncr.gov.ng/docs/Secured%20Transactions%20in%20Movable%20Assets%20Act.pdf  
+**CBN National Collateral Registry overview:** https://www.cbn.gov.ng/dfd/ncr.html
+
+The original Official Gazette PDF was opened and the statutory text for sections 1–6, 13–15, 35–50 and relevant registry provisions was inspected. The official Gazette publication details and section numbering were confirmed. No persistent production page images have been saved.
+
+| Capture ID | Gazette page / section | Inspection result | Production asset status | Key finding |
+|---|---|---|---|---|
+| STA-01 | Gazette A37–A41, Act title, commencement, sections 1–2 | Text inspected; official Gazette publication identity confirmed | Pending | Act No. 3, 2017; commenced 30 May 2017; applies to security interests in movable assets created by agreement. Section 2 excludes rights of set-off and interests in land (other than account receivables), among other specified exclusions. |
+| STA-02 | Gazette A42–A43, sections 3–6 | Text inspected | Pending | Security interest created by security agreement. Agreement must identify parties, describe secured obligation including maximum enforceable amount, adequately describe collateral and state tenor. Section 6 permits description by identifiable item/category or a statement covering all present and future assets. |
+| STA-03 | Gazette A43, sections 8–11; CBN NCR webpage | Text inspected; CBN webpage opened | Pending | Security interest is perfected by registration of a financing statement in the National Collateral Registry; mere possession does not perfect it. NCR is a central database for security interests in movable assets. CBN page says it can include farm produce, livestock, poultry, fish stocks and farm inputs. |
+| STA-04 | Gazette A51, section 35 | Text inspected | Pending | All rights and duties under the Act must be exercised/discharged in good faith and according to reasonable commercial standards. |
+| STA-05 | Gazette A52–A53, sections 39–40 | Text inspected | Pending | On default, creditor may use Act/security-agreement rights or appropriate judicial remedy. Notice of default and intention to repossess must be given to borrower and grantor. Section 40(3) says creditor may take possession or render collateral inoperative 10 days after sending notice. Section 40(4) permits repossession pursuant to judicial process, or without judicial process only if grantor consented in security agreement to relinquish possession without a court order. |
+| STA-06 | Gazette A53, section 40(5)–(7) and section 41 | Text inspected | Pending | In non-judicial repossession, creditor may request police assistance; police shall assist with peaceable repossession on presentation of relevant security agreement and duly certified confirmation statement. Creditor may require grantor to assemble collateral. Section 41 establishes mediation/dispute-resolution panel as first resource for civil disputes arising in implementation. |
+| STA-07 | Gazette A53–A54, sections 44–45 | Text inspected | Pending | Disposal may be by auction, public tender, private sale or other method provided in security agreement. Creditor must obtain a reasonable price available at time of sale. Generally at least 10 working days' notice before sale to borrower, grantor and specified prior registered creditors. Statutory exceptions include perishable collateral, substantial imminent value decline, disproportionately high storage/care cost, inventory and farm products. |
+| STA-08 | Gazette A54, section 47 | Text inspected | Pending | Within 15 working days after sale, creditor must give persons entitled to notice of sale a written statement showing amount realised, sale costs and balance due to grantor or creditor. |
+| STA-09 | Gazette A54, section 48 | Text inspected | Pending | Reasonable sale costs and agreed other reasonable expenses are applied first. Surplus goes to subordinate perfected creditors in priority order, then grantor. If entitlement disputed, surplus may be paid into court. Borrower remains liable for outstanding financial liabilities. |
+| STA-10 | Gazette A54–A55, sections 49–50 | Text inspected | Pending | Before sale, borrower/grantor/other creditor may redeem by fulfilling secured obligations and paying reasonable expenses. Borrower may reinstate before sale by paying sums owed, remedying other default and paying reasonable expenses; unless otherwise agreed, reinstatement is limited to twice per year. |
+| STA-11 | Gazette A51–A52, section 38 | Text inspected | Pending | Borrower or grantor may request summary of security agreement, amount and payment terms, itemised collateral list (unless all movable assets are covered), or payoff statement. Creditor must comply within 10 working days; one response free every six months. |
+
+### Critical interpretation and narration safeguards
+
+1. **Movable assets, not land:** This Act governs security interests in movable assets. It expressly excludes interests in land other than account receivables. Do not use a house or land as an example of collateral under this Act.
+2. **What collateral may mean:** The Act can cover identifiable movable assets such as equipment, vehicles, inventory, receivables and agricultural assets. The CBN NCR webpage specifically lists seeds, crops in the field, harvested produce, fish stocks, poultry, livestock and farm inputs. A security agreement can also describe a category or all present and future assets. Never imply every loan automatically captures all assets: the security agreement's actual description matters.
+3. **Registration and possession differ:** Section 8 says perfection occurs when the financing statement is registered in the Collateral Registry; mere possession does not perfect the security interest. Do not say that physical possession alone creates perfection.
+4. **Notice before repossession:** Section 40(1) requires notice of default and intention to repossess to both borrower and grantor. Section 40(3) says “10 days” after sending notice, not “10 working days”. Preserve the Act's exact unit.
+5. **Non-judicial repossession is conditional:** Section 40(4) permits repossession through judicial process, or without judicial process only if the grantor consented in the security agreement to relinquish possession without a court order. Do not say every secured lender can repossess without court involvement.
+6. **Police role is bounded by statutory wording:** Under section 40(5)–(6), creditor may request police assistance for non-judicial repossession, and police assistance is for peaceable repossession upon presentation of the security agreement and duly certified confirmation statement. Do not depict police as deciding the debt or authorising unlawful force.
+7. **Separate repossession and sale timelines:** Section 40(3) uses 10 days after sending default notice. Section 45 generally requires at least 10 working days' notice before sale, but it contains exceptions, including inventory and farm products. They are different rules and must be shown separately.
+8. **Sale standard:** Section 35 applies good faith and reasonable commercial standards to rights/duties under the Act. Section 44(3) separately requires a reasonable price available at the time of sale. Do not imply the Act guarantees a particular market price.
+9. **Post-sale accounting and shortfall:** Section 47 requires written sale accounting within 15 working days to persons entitled to notice of sale. Section 48 says borrower remains liable for outstanding financial liabilities. A sale does not necessarily extinguish the debt.
+10. **Surplus:** After reasonable sale costs and agreed other reasonable expenses, surplus is distributed first to subordinate perfected creditors in priority order, then the grantor. If entitlement is disputed, it may be paid into court. Do not say the bank automatically keeps all proceeds.
+11. **Pre-sale rights:** Sections 49–50 provide redemption and reinstatement rights before sale, subject to payment/expense requirements and the stated reinstatement limit. These are relevant legal protections but should not be added to narration without an explicit script change.
+12. **Information right:** Section 38 allows borrower/grantor to request specified agreement, collateral and indebtedness information; response within 10 working days and one response free every six months. Consider whether this helps the final borrower checklist.
+13. **Current-law check:** The official Gazette establishes the 2017 text. Before publication, verify any later amendments, applicable regulations and relevant judicial interpretation. The CBN NCR webpage is operational context, not a substitute for the Act.
+
+### Current secured-transactions batch status
+
+- Original Official Gazette PDF opened; publication identity and page/section structure confirmed.
+- Core statutory sections 1–6, 8–15, 35–50 text-inspected.
+- CBN National Collateral Registry webpage opened and text-inspected.
+- No persistent production image assets saved.
+- Visual capture, later-amendment/current-law check and legal review pending.
+- Batch status: **statutory text inspection complete; visual asset capture and final legal review pending**.
