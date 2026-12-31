@@ -238,3 +238,23 @@ Before recording/production clearance:
 6. Only then prepare the shot-by-shot production plan and approve recording.
 
 **Editorial principle:** The purpose of evidence on screen is not to decorate the narration with official-looking documents. It is to let viewers see the actual basis for important claims, while the narration explains those claims in clear language.
+
+
+
+### F. Nigeria Police Act 2020 — civil debt and arrest
+
+**Primary source:** *Nigeria Police Act 2020*, Official Gazette, Act No. 2, Gazette No. 148, Vol. 107, 21 September 2020. Gazette PDF: https://sabilaw.org/wp-content/uploads/2020/11/Police-Act-2020-1.pdf  
+**Consolidated current-text cross-check:** https://repo.podus.ai/laws/nigeria-police-act-2020-as-amended-by-nigeria-police-amendment-act-2024/  
+**Narration:** Section 5.  
+**Status:** Gazette page A46 (PDF viewer page 23), containing sections 31–32, was visually rendered and inspected in the research session. The consolidated text labelled as amended by the 2024 Amendment Act retains the same section 32(2) wording. The 2024 amendment Gazette itself and final current-law check remain outstanding. No persistent production screenshot saved.
+
+| Capture ID | Gazette page / exact anchor | What the viewer must be able to read | Narration purpose / treatment |
+|---|---|---|---|
+| POL-01 | Gazette identity and Act title | Gazette No. 148, Vol. 107, 21 September 2020; Nigeria Police Act 2020, Act No. 2 | Establish the primary source. |
+| POL-02 | Gazette A46, section 32(2), PDF viewer page 23 | Exact sentence: a person shall not be arrested merely on a civil wrong or breach of contract | Preserve and emphasise the qualifying word “merely”; keep nearby section 31–32 context. |
+| POL-03 | Gazette A46–A48, sections 31, 32, 35 and 38 | Police investigation duty, arrest generally, suspect rights and arrest on reasonable grounds of an offence | Use only to make clear that an independent alleged offence can still be investigated; do not imply debt-related criminal allegations are automatically barred. |
+
+**Interpretive safeguard:** Section 32(2) prevents arrest merely because of a civil wrong or breach of contract. It does not cancel the debt, prevent civil recovery proceedings, or provide immunity where facts independently disclose a suspected criminal offence. Do not state that every dispute involving a loan is necessarily civil; assess the alleged conduct and legal elements. Preserve the word “merely” in narration and on-screen quotation.
+
+**Adjacent protections:** Sections 35 and 36 contain additional suspect protections, including notice of reasons/rights and the prohibition on arresting a person in place of a suspect. These are not automatically part of the approved narration; use only if the user approves expanding the section.
+
