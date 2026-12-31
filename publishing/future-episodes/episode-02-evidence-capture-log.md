@@ -417,3 +417,33 @@ The browser screenshot tool rendered these pages for research inspection, but di
 - CBN-10: `turn409282view4`
 - CBN-11: `turn197226view3`
 - CBN-04 render failed: `turn569985view3`
+
+
+
+## PDF asset-generation attempt — outcome and corrected page mapping
+
+**Attempt date:** 31 December 2026  
+**Source:** Official CBN Consumer Protection Regulations 2019 PDF, 39 pages.
+
+### Alternate rendering/download attempt
+
+- Opened the official CBN-hosted PDF directly in the browser PDF reader. The document is accessible and text-extractable (39 pages).
+- Successfully rendered an additional PDF viewer page at zero-based index 13, which visibly carries printed page number 12. This confirms the viewer index and printed footer must be recorded separately.
+- Retried the previously failing page at viewer index 14 and 15; both screenshot calls returned an internal rendering/access error. The section 4.6 page remains unrendered.
+- Attempted direct PDF download into the working container using the official CBN URL. The runtime could not resolve the CBN host (DNS/network failure), so no local PDF was obtained.
+- No image file was created, saved, or verified in the working container.
+
+### Page-number reconciliation
+
+The CBN PDF contains front matter before the regulation's printed page numbering. For this document, the PDF viewer's zero-based page index is not the same as the printed page number. The research references and visible page footer must be used together.
+
+For section 4.6:
+- Printed page: **14** (confirmed by table of contents and extracted page text).
+- PDF viewer page: physical PDF page 16, zero-based index **15**.
+- Visual render: still failed.
+
+Earlier audit wording that described clause 4.6 as printed page 15 was incorrect. The correct printed page is 14. The latest batch table's page mapping is authoritative where it records both values.
+
+### Current disposition
+
+The official PDF is accessible for browser text inspection and some page renders, but direct download/render-to-file is blocked in this environment. Actual reusable production image capture therefore cannot proceed through the present route. To continue without falsely claiming asset creation, obtain the PDF as a user-uploaded conversation file or use a local browser/PDF application to export the selected pages. Once the PDF file is available in the working container, render pages to PNG, visually inspect each image, and populate the asset register. Until then, all current CBN screenshot references remain research-session previews only.
