@@ -904,3 +904,47 @@ The Nooktoria legal transcription is useful for locating provisions and includes
 - National Credit Reporting System Regulation 2019: not found as a primary instrument.
 - No new PNG production captures created.
 - No recording/editing clearance.
+
+
+## Alternative legal-source route — Act text and CBN bureau guideline (31 December 2026)
+
+### Credit Reporting Act 2017 — independent text and provenance
+
+The National Assembly catalogue record remains verified as document 9420, but its download endpoint did not open. A public legal-data mirror reproduces text attributed to National Assembly document 9420 and labels it “as enacted, not consolidated”; however, the mirror itself records status as unknown. This is a useful textual cross-check, not an authenticated Gazette scan:
+https://github.com/Datacraft-Law/lawcodex-ng/blob/master/acts/2017/credit-reporting-act-2017.md
+
+Two independent legal databases also publish a full text identifying the Act as assented to and commenced on 30 May 2017:
+- https://www.judy.legal/legislation/akn/ng/act/2017/cra-2017
+- https://nigerialawcheck.com/laws/credit-reporting-act-2017/text.html
+
+The PLACNG page confirms it hosts a downloadable document titled Credit Reporting Act 2017, but its PDF is expressly headed “A Bill” and carries the Clerk's 26 May 2017 certification of the Bill passed by both Houses. It is not the enacted Gazette copy:
+https://placng.org/i/documents/credit-reporting-act-2017/
+
+**Conclusion:** the Act's identity, Act number and 30 May 2017 commencement are consistently corroborated across the National Assembly catalogue, legal databases and CBN references. The actual Gazette scan remains uninspected. We can use these sources to guide research, but final legal quotation and visual source capture should use the Gazette or an authenticated as-enacted National Assembly copy.
+
+### Gazette archive alternate route
+
+AgriFin Atlas's Nigeria legal-source index independently identifies the same Gazette citation: Act No. 2 of 2017, Official Gazette Extraordinary No. 57, Vol. 104, 30 May 2017, and links the archive scan:
+https://agrifinatlas.com/nigeria/policy/
+This is a secondary index, not the Gazette publisher. It corroborates the citation but does not resolve the failed PDF retrieval.
+
+### Credit bureau guideline — CBN primary text located
+
+The CBN Rule Book Volume I contains the *Guideline for the Licensing, Operations and Regulation of Credit Bureaux and Credit Bureau Related Transactions in Nigeria*. It is a CBN-issued guideline under section 57 of the CBN Act, applies to CBN-licensed bureaux and related transactions, and defines the operational requirements for privately owned credit bureaux. Official PDF:
+https://www.cbn.gov.ng/out/2020/fmd/cbn%20rule%20book%20volume%201.pdf
+
+The searchable official PDF text confirms, among other things:
+- clause 5.3.1: data providers must notify customers/potential customers of the duty to seek credit reports and report credit information;
+- clause 5.3.2: users generally obtain data-subject consent before requesting a bureau report, subject to law-enforcement, regulatory and court-order exceptions;
+- clauses 5.4.1–5.4.5: banks/OFIs must maintain agreements with at least two licensed bureaux, obtain reports from at least two for new credit and specified review events, and upload/update data at least monthly.
+The Rule Book is marked “Classified as Confidential”. Although the text is discoverable on CBN's public domain, do not reproduce or display substantial content; publication status and current applicability must be cleared. The two-bureau requirement remains excluded from consumer narration.
+
+### Important terminology correction
+
+The full instrument called the *National Credit Reporting System Regulation, 2019* has still not been located. CBN fiscal guidelines refer to it as part of the private bureau framework. The CBN Rule Book contains a separate CBN **Guideline for the Licensing, Operations and Regulation of Credit Bureaux and Credit Bureau Related Transactions in Nigeria**. Do not assume these are the same instrument. Keep their titles and legal status distinct until the 2019 instrument itself is obtained.
+
+### Evidence and capture status
+
+No new PNG production assets were created in this checkpoint. The CBN Rule Book PDF is text-readable but marked confidential; no visual captures are assigned. The legal-database Act copies are text cross-checks, not authenticated visual evidence. The Gazette and authenticated National Assembly PDF remain outstanding. Current dated CBN licence register also remains outstanding.
+
+**Disposition:** The Act's text can now be cross-checked against several independent transcriptions and official references; legal visual evidence and the 2019 Regulation remain open. Continue only with claims supported by public primary sources. No recording/editing clearance.
