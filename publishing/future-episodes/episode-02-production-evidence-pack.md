@@ -44,7 +44,7 @@ At preparation, the matrix records the relevant passages as text-inspected. The 
 | CBN-01 | Cover; clause 2 (scope) | Issuer, instrument title, year and scope | Establish source identity once. Do not repeatedly use the cover as proof of every claim. |
 | CBN-02 | Clause 4.3.4; Annexure A, KFS template | KFS fields and the statement that it is not an offer of credit or contract | Section 1: show what the KFS is and is not. Capture the relevant template fields at readable size. |
 | CBN-03 | Clause 4.4.3(d); Annexures B and C | Separate APR calculation methods for term loans of one year and above and overdrafts/short-term loans below one year; relevant charges included | Section 1: show the two categories side by side. Do not calculate an APR for the hypothetical loan without full repayment data. |
-| CBN-04 | Clause 4.6(a)–(c) | DMB notice rule and separate disclosure of default charges; preserve the different rule for other institution categories | Section 2: highlight that the three-day notice / seven-day charge timing is specifically for deposit money banks. |
+| CBN-04 | Printed page 15, clause 4.6(a)–(c) | DMB notice rule and separate disclosure of default charges; preserve the different rule for other institution categories | Section 2: highlight that the three-day notice / seven-day charge timing is specifically for deposit money banks. |
 | CBN-05 | Clauses 5.2.4–5.2.5 | Financial-difficulty policy and engagement with customers when early repayment difficulty is identified | Section 2: show the obligation to engage; do not imply automatic debt cancellation or mandatory restructuring. |
 | CBN-06 | Clauses 5.2.7–5.2.9 | Guarantor understanding and maximum amount, advice declaration, periodic updates, discharge letter and guarantor notification | Section 6: show only the relevant guarantor protection during the explanation. |
 | CBN-07 | Clauses 5.5.1, 5.5.3–5.5.7 | Fair collection, prior notice, private-sale option, third-party contact restrictions, contact hours and agent accountability | Sections 5 and 6: use separate crops for debt collection and the private-sale provision. Do not merge the CBN 30-day private-sale option with the Movable Assets Act's sale notice. |
@@ -58,17 +58,17 @@ At preparation, the matrix records the relevant passages as text-inspected. The 
 **2022 source:** CBN, *Circular on Global Standing Instruction (GSI) for Individuals* (19 January 2022).  
 **Official PDF:** https://www.cbn.gov.ng/Out/2022/FPRD/Circular%20on%20Global%20Standing%20Instruction%20%28GSI%29%20for%20Individuals.pdf  
 **Narration:** Section 3.  
-**Status:** 2020 text mapped; 2022 circular's exact operative sentence requires visual inspection. Production screenshots pending. Currency check pending.
+**Status:** Original 2020 circular, definitions, introduction/eligible-account page, borrower/creditor responsibilities and the 2022 amendment have been visually inspected in the research session. NIBSS/CBN role page still needs a successful visual render. No persistent production image assets have been saved. Both PDFs display “Classified as Confidential”; editorial/legal review is required before public reproduction. Currency check pending.
 
 | Capture ID | PDF page / exact anchor | What the viewer must be able to read | Narration purpose / treatment |
 |---|---|---|---|
-| GSI-01 | 2020 Guidelines, PDF pp. 3–4: definitions | GSI, BVN, mandate and qualifying account definitions | Explain that BVN identification is not itself the borrower's mandate. |
-| GSI-02 | 2020 Guidelines, PDF p. 5: introduction / section 2.0 | Last-resort status; amount recoverable (past-due principal and accrued interest); penal charges excluded; eligible account types and joint-account qualification | Section 3: show amount and account limitations together. |
-| GSI-03 | 2020 Guidelines, PDF p. 6: borrower duties / mandate execution | Written or digital mandate and borrower's responsibility to understand it | Section 3: show mandate requirement. |
-| GSI-04 | 2022 circular, full one-page document | Issuer, date, subject and exact operative amendment on attempt frequency | Section 3: capture the original circular as a full page and a readable crop. **Visual inspection is specifically outstanding.** |
-| GSI-05 | 2022 circular, operative paragraph | Continuous and unrestricted frequency of attempts during loan life until repayment, while preserving other guideline requirements | Explain that the amendment changes frequency only; it does not remove mandate, account eligibility or amount restrictions. |
+| GSI-01 | 2020 circular, first PDF page | Issuer, reference FPRD/DIR/GEN/CIR/07/056, date 13 July 2020, effective date 1 August 2020 and objectives | Establish source identity and effective date. Preserve the “Classified as Confidential” footer. |
+| GSI-02 | 2020 Guidelines, printed page 3: definitions | GSI mandate, trigger amount, qualifying accounts and participating financial institutions | Explain that BVN identification is not itself the borrower's mandate. |
+| GSI-03 | 2020 Guidelines, printed page 4, sections 1.0–2.0 | Last-resort status; principal plus accrued interest only; penal charges excluded; eligible account types and joint-account qualification | Section 3: show amount and account limitations together. Preserve the confidentiality footer. |
+| GSI-04 | 2020 Guidelines, printed page 5, sections 3.2.1–3.2.3 | Borrower mandate duties; creditor-bank education, validation, retention and trigger-amount limits | Section 3: show that the mandate is separately executed and that the bank has responsibilities. Preserve the confidentiality footer. |
+| GSI-05 | 2022 circular, 19 January 2022, full one-page document | Issuer, date, subject and exact operative amendment on attempt frequency | Explain that the amendment changes frequency only; it does not remove mandate, account eligibility or amount restrictions. Preserve the confidentiality footer. |
 
-**Special handling:** The 2020 Guidelines PDF displays the marking “Classified as Confidential”. Preserve that marking in any capture. Use only limited, contextual excerpts and obtain an editorial/legal review of intended publication treatment before reproducing extensive portions. Do not imply that public web accessibility removes the marking.
+**Special handling:** Both the 2020 Guidelines and the January 2022 circular display the marking “Classified as Confidential”. Preserve that marking in any capture. Public accessibility on the CBN website does not itself establish permission to reproduce the documents extensively in a public video. Obtain editorial/legal review before public reproduction. Until cleared, use the documents to ground narration and create original, clearly labelled explanatory graphics rather than assuming source-page screenshots are cleared for publication.
 
 ### C. CBN August 2019 set-off circular
 
@@ -210,7 +210,9 @@ Do not place sensitive personal or account information on screen. If a real agre
 The items below are deliberately unchecked. A mapped source or inspected text is not the same as a saved, production-ready image.
 
 - [ ] Save and visually inspect CBN-01 to CBN-09.
-- [ ] Save and visually inspect GSI-01 to GSI-05, especially the original 2022 circular.
+- [ ] Confirm the GSI NIBSS/CBN role page visually; page-image rendering failed during the first inspection pass.
+- [ ] Resolve editorial/legal treatment of the confidentiality markings on both GSI documents before public reproduction.
+- [ ] Save and visually inspect any approved GSI evidence assets; none are currently verified as saved.
 - [ ] Save and visually inspect SETOFF-01 to SETOFF-03.
 - [ ] Save and visually inspect CRA-01 to CRA-05 and CRMS-01 to CRMS-02.
 - [ ] Save and visually inspect STA-01 to STA-08; confirm section/page references against the PDF.
