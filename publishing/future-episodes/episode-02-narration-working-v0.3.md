@@ -842,7 +842,7 @@ The CBN's 2019 Consumer Protection Regulations contain provisions concerning the
 
 For the applicable draft-review provision, the regulations provide a minimum two-day review period unless it is waived in writing.
 
-They also provide a three-working-day cooling-off period after signing, subject to the applicable conditions and any permitted waiver.
+They also provide a three-working-day cooling-off period after signing a credit contract, within which the consumer may cancel without penalty or charges, subject to the regulation's terms and any permitted waiver.
 
 Understand how those provisions apply to your particular loan, and do not assume that every facility or circumstance is treated identically.
 
