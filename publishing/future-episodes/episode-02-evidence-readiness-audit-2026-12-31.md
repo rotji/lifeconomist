@@ -190,3 +190,14 @@ Further searches did not locate the actual National Credit Reporting System Regu
 A secondary legal transcription contains at least one apparent internal cross-reference inconsistency (its definition of “permissible purpose” points to a different section from the detailed list). This reinforces that section references and exact wording must be checked against the Gazette before narration.
 
 **Status:** Official National Assembly catalogue listing verified; underlying Act PDF and Gazette pages not retrieved; 2019 Regulation still missing. No capture or legal-clearance status changed. Recording/editing remain on hold.
+
+
+## Alternative legal-source route — disposition (31 December 2026)
+
+The Act's identity and text have been independently cross-checked against the National Assembly catalogue record (document 9420), legal-database transcriptions identifying Act No. 2 of 2017 and commencement on 30 May 2017, and CBN references to the Act. The public legal-data mirror of the National Assembly document is marked “status unknown” and “as enacted, not consolidated”; it is not an authenticated Gazette image. The PLACNG scan is a Bill, not the enacted Gazette. The Gazette archive PDF remains inaccessible. Therefore the enacted Act is sufficiently corroborated for research planning, but Gazette-level visual/legal verification is still open.
+
+The CBN Rule Book Volume I contains a distinct CBN guideline titled *Guideline for the Licensing, Operations and Regulation of Credit Bureaux and Credit Bureau Related Transactions in Nigeria*. It includes the two-bureau report requirement and data-provider/user duties, but the volume is marked “Classified as Confidential”. Do not reproduce or present it as publication-cleared. It is also not the same instrument as the *National Credit Reporting System Regulation, 2019*, whose full text remains missing.
+
+The evidence route should now be selective: do not keep repeating failed downloads. Use claims supported by publicly accessible primary sources (Credit Reporting Act text only after appropriate legal review; public CBN CRMS guidelines; public CBN financial stability reports; public CBN consumer-protection regulation). Exclude claims that depend on the unavailable 2019 Regulation or confidentially marked Rule Book. If the Gazette scan or 2019 Regulation becomes available from an authoritative library, compare and capture it then.
+
+**No new visual captures or publication clearance.** The evidence readiness audit remains open. Recording/editing remain on hold pending final claim-to-source disposition and source-use review.
