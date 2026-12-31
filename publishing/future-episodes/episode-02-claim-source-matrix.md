@@ -333,6 +333,51 @@ Immediately explain in plain language: the law sets out separate steps for repos
 - [ ] Do not use the Act's movable-asset procedure to illustrate mortgages over land/buildings.
 - [ ] Recheck current legal status immediately before publication.
 
+## Evidence capture sheet 6 — Nigeria Police Act 2020, section 32(2)
+
+**Primary source A:** *Nigeria Police Act, 2020*, Act No. 2 of 2020. Copy hosted by the Police Affairs Ministry: https://policeaffairs.gov.ng/wp-content/uploads/2024/06/Police-Act-2020.pdf
+
+**Primary source B:** *Nigeria Police Act, 2020*, Act No. 2 of 2020, copy hosted by Sabi Law: https://sabilaw.org/wp-content/uploads/2020/11/Police-Act-2020-1.pdf
+
+**Supplementary current-text check:** Nigeria Police Act 2020 (as amended in 2024), searchable consolidated text: https://repo.podus.ai/laws/nigeria-police-act-2020-as-amended-by-nigeria-police-amendment-act-2024/
+
+**Inspection status:** Section 32(2) was checked against the Police Affairs Ministry-hosted Act PDF and the separately hosted Act copy on 31 December 2026. The wording is: “A person shall not be arrested merely on a civil wrong or breach of contract.” A consolidated text labelled as amended in 2024 also displays the same wording. The current text and any later amendment should be rechecked against the authoritative Gazette before publication; the consolidated web text is supplementary, not a substitute for the enacted amendment instrument.
+
+### Capture list
+
+| Capture ID | PDF page / printed page | Exact provision or visible evidence | Episode use | Screen treatment |
+|---|---:|---|---|---|
+| POL-01 | Police Affairs PDF page 1 / Act cover | Title “Nigeria Police Act, 2020” | Establish the source in Section 5 | Show cover briefly, with a source label “Nigeria Police Act 2020”. |
+| POL-02 | Police Affairs PDF page 18 / printed Gazette page A46, section 32(1)–(3) | Section heading “Arrest generally”; subsection (2) states that a person shall not be arrested merely on a civil wrong or breach of contract; subsections (1) and (3) provide surrounding context | Core legal support for the Section 5 explanation | Capture the full section, not subsection (2) in isolation. Highlight subsection (2) while leaving subsections (1) and (3) readable. |
+| POL-03 | Police Affairs PDF page 18 / printed Gazette page A46, section 31 | Police must investigate an alleged offence in accordance with due process and report findings to the relevant Attorney-General for legal advice | Context only; supports the distinction between a civil debt and a separately alleged offence | Keep as backup. Do not imply every allegation automatically results in arrest or prosecution. |
+| POL-04 | Police Affairs PDF page 19 / printed Gazette page A47, section 36 | “A person shall not be arrested in place of a suspect.” | Additional safeguard, not currently in narration | Do not add to narration unless the episode expands to relatives/third parties being threatened or arrested. |
+| POL-05 | Police Affairs PDF page 18–19 / printed Gazette pages A46–A47, sections 35 and 37 | Rights on arrest, including notification of reason, access to legal practitioner and humane treatment | Wider legal context only | Not needed for the debt-recovery point. Avoid turning this passage into a general police-rights segment. |
+
+### Correct interpretation for the documentary
+
+Section 32(2) says a person shall not be arrested **merely** on a civil wrong or breach of contract. A failure to repay a loan, by itself, is a civil contractual matter; the lender's ordinary remedies are contractual and civil recovery routes.
+
+The word **“merely”** matters. It does not grant immunity from investigation or arrest where there are reasonable grounds to suspect a separate criminal offence under applicable law. For example, an independently alleged offence connected with a transaction must be assessed on its own facts and legal elements. The episode should therefore say that a person cannot lawfully be arrested simply because a loan instalment was missed or a debt remains unpaid; it should not say that no loan-related conduct can ever involve a criminal investigation.
+
+### Critical interpretation safeguards
+
+1. **Do not overstate the protection.** Say “not merely for a civil wrong or breach of contract” or “not simply because a debt remains unpaid”. Do not say “the police can never arrest anyone over anything connected with a loan”.
+2. **Do not conflate civil default with fraud.** A lender's allegation is not proof of a criminal offence. Equally, the civil-debt rule does not prevent a proper investigation of a distinct alleged offence supported by facts and applicable law.
+3. **Do not present police as debt collectors.** The narration should distinguish the lender's civil recovery process from the police's investigation of alleged offences.
+4. **Section 32(2) is the precise provision.** Use section 32(2), not the old Police Act's numbering or a generic reference to “the Police Act”.
+5. **Amendment check.** A consolidated version labelled “as amended in 2024” retains the same section 32(2) wording. Before publication, verify the amendment instrument and Gazette text to confirm no subsequent change or relevant interpretation.
+6. **Avoid unsupported remedy claims.** Section 32(2) states the arrest prohibition; it does not itself set out every civil remedy, damages claim or disciplinary consequence for breach. Do not promise a specific remedy based solely on this subsection.
+
+### Capture production checklist
+
+- [ ] Save the Police Affairs Ministry-hosted Act PDF and the second copy in the source archive with retrieval date and URLs.
+- [ ] Capture the cover and the full section 32 on printed Gazette page A46.
+- [ ] Highlight subsection 32(2), retaining surrounding subsections for context.
+- [ ] Keep “merely” visually emphasised because it is essential to the legal meaning.
+- [ ] Use an original simple contrast graphic: “unpaid debt / breach of contract” versus “separate alleged criminal offence”, with a plain-language explanation immediately after.
+- [ ] Do not portray police as a routine debt-recovery channel.
+- [ ] Verify the 2024 amendment instrument and current Gazette text immediately before publication.
+
 ## Source register
 
 1. CBN, *Consumer Protection Regulations* (2019): https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf
