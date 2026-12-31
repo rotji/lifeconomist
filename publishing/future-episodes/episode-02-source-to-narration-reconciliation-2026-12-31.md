@@ -107,3 +107,16 @@ These are evidence assets, not yet a shot-by-shot plan. Any diagram showing a fi
 The source-to-narration comparison found no need to restructure the episode or reopen already accepted teaching sections. The main evidence base is in place. Three narrow wording refinements will improve legal precision, and one supplementary complaint-handling capture is needed to support the practical complaint guidance in Section 5.
 
 **Current status: conditional source alignment; awaiting user review of the three refinements and completion of the supplementary complaint capture. Not yet cleared for recording or production.**
+
+
+## User approval and implementation record — 31 December 2026
+
+The user approved all three proposed narration refinements in the source-to-narration reconciliation.
+
+- Section 3: GSI amount wording changed to “past-due principal and accrued interest”; penal charges remain expressly excluded.
+- Section 6: the non-judicial repossession consent sentence now identifies the “grantor”, matching section 40(4)(b) of the Secured Transactions in Movable Assets Act 2017.
+- Section 6: the sale-account recipient sentence now refers to “persons entitled to receive the notice of sale”, matching section 47 of the Act.
+
+Implementation: the narration file was updated and fetched again. All three approved phrases were verified in the saved file, and the three superseded phrases were confirmed absent.
+
+Remaining work: supplementary capture of the CBN Consumer Protection Regulations complaint-handling and escalation provisions; final pre-publication currency check. This approval does not constitute recording or production clearance.
