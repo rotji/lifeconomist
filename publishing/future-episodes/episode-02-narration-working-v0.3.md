@@ -385,7 +385,7 @@ You also have the right to challenge information in your report that you believe
 
 The Act sets a 15-working-day period from receiving the report for making that challenge.
 
-And if a credit application is declined because of information in your credit report, the Act gives you the right to be informed of the reason and to receive a copy of the report at no extra cost, within the period stated in the Act.
+And if a credit application is declined because of information in your credit report, the Act gives you the right to be informed of the reason and to receive a copy of the report at no extra cost, within 15 working days.
 
 So, what should you take away from this?
 
@@ -553,9 +553,9 @@ The required notice, the agreement and the applicable enforcement rules matter.
 
 There are also requirements before the asset is sold.
 
-Generally, the Act requires the creditor to give at least ten working days' notice before disposing of the collateral, subject to the exceptions provided by the law.
+Generally, the Act requires the creditor to give at least ten working days' notice before selling the collateral, subject to the exceptions provided by the law.
 
-The disposal must also be commercially reasonable. In simple terms, the creditor must follow a reasonable process for selling the asset and obtaining a reasonable price.
+The creditor must act in good faith and according to reasonable commercial standards, and must obtain a reasonable price for the asset. In simple terms, the sale must follow a fair and commercially reasonable process, rather than an arbitrary one.
 
 Now, suppose the security is lawfully enforced and the vehicle is sold.
 
@@ -577,7 +577,9 @@ And what if the vehicle produces more than the amount owed?
 
 Any surplus must be dealt with according to the applicable legal requirements.
 
-The borrower is also entitled to an account showing how the sale proceeds were applied.
+The creditor must provide the borrower with a written account within fifteen working days after the sale. That account must show the amount realised, the costs of the sale and the balance due.
+
+This gives the borrower a way to check how the sale proceeds were applied.
 
 There is another distinction worth making.
 
