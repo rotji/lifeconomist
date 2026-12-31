@@ -1,0 +1,238 @@
+# Episode 2 — Production Evidence Pack
+
+**Working title:** Before You Sign That Bank Loan, What Are You Agreeing To?  
+**Prepared:** 31 December 2026  
+**Repository:** `rotji/lifeconomist`  
+**Purpose:** Turn the approved narration and claim-to-source matrix into a practical, traceable capture list for the documentary editor.  
+**Status:** Evidence locations and passages are mapped. This document is a capture specification, **not proof that screenshot/image assets have already been captured**, not final legal-currentness clearance, and not approval to record or publish.
+
+## 1. How to use this pack
+
+For each source item:
+
+1. Open the original source from the URL in the source register.
+2. Confirm the title, issuing body, date, page and clause/section in the actual document.
+3. Capture the complete page first, then a readable crop of the operative passage where needed.
+4. Keep enough surrounding text visible to preserve context. Do not crop away exceptions, definitions or qualifications that change the meaning.
+5. Save the original file and the captured image in the project's evidence-assets folder. Record retrieval date, source URL, page, capture filename and any redactions in the asset register.
+6. Compare the captured passage against the final narration immediately before editing.
+
+**Page convention:** Page references below are the PDF viewer's 1-based page numbers unless explicitly described as printed page numbers. PDF page numbering and printed page numbering can differ. Confirm both on the source itself before placing an excerpt on screen.
+
+**Evidence standard:** A cover establishes the identity of a source; it does not prove a particular claim. For each substantive claim, show the actual operative passage or a carefully labelled original explanatory graphic grounded in that passage.
+
+## 2. Capture status key
+
+- **Mapped:** The relevant source and passage are identified in the claim-to-source matrix.
+- **Text inspected:** The source text has been checked, but this does not mean a production-ready screenshot has been saved.
+- **Visual capture pending:** The original page still needs to be opened and captured at readable resolution.
+- **Currency check pending:** Check for later final regulations, amendments, circulars, binding directions or relevant judgments immediately before publication.
+
+At preparation, the matrix records the relevant passages as text-inspected. The production checklist below remains unchecked until actual image assets are saved and visually reviewed.
+
+## 3. Source capture schedule
+
+### A. CBN Consumer Protection Regulations 2019
+
+**Source:** Central Bank of Nigeria, *Consumer Protection Regulations* (2019).  
+**Official PDF:** https://www.cbn.gov.ng/out/2019/ccd/cbn%20consumer%20protection%20regulations.pdf  
+**Narration:** Sections 1, 2, 5, 6 and 8.  
+**Status:** Relevant text and anchors mapped in evidence sheets 1 and 8. Production screenshots pending. Final currency check pending.
+
+| Capture ID | PDF page / exact anchor | What the viewer must be able to read | Narration purpose / treatment |
+|---|---|---|---|
+| CBN-01 | Cover; clause 2 (scope) | Issuer, instrument title, year and scope | Establish source identity once. Do not repeatedly use the cover as proof of every claim. |
+| CBN-02 | Clause 4.3.4; Annexure A, KFS template | KFS fields and the statement that it is not an offer of credit or contract | Section 1: show what the KFS is and is not. Capture the relevant template fields at readable size. |
+| CBN-03 | Clause 4.4.3(d); Annexures B and C | Separate APR calculation methods for term loans of one year and above and overdrafts/short-term loans below one year; relevant charges included | Section 1: show the two categories side by side. Do not calculate an APR for the hypothetical loan without full repayment data. |
+| CBN-04 | Clause 4.6(a)–(c) | DMB notice rule and separate disclosure of default charges; preserve the different rule for other institution categories | Section 2: highlight that the three-day notice / seven-day charge timing is specifically for deposit money banks. |
+| CBN-05 | Clauses 5.2.4–5.2.5 | Financial-difficulty policy and engagement with customers when early repayment difficulty is identified | Section 2: show the obligation to engage; do not imply automatic debt cancellation or mandatory restructuring. |
+| CBN-06 | Clauses 5.2.7–5.2.9 | Guarantor understanding and maximum amount, advice declaration, periodic updates, discharge letter and guarantor notification | Section 6: show only the relevant guarantor protection during the explanation. |
+| CBN-07 | Clauses 5.5.1, 5.5.3–5.5.7 | Fair collection, prior notice, private-sale option, third-party contact restrictions, contact hours and agent accountability | Sections 5 and 6: use separate crops for debt collection and the private-sale provision. Do not merge the CBN 30-day private-sale option with the Movable Assets Act's sale notice. |
+| CBN-08 | Clauses 4.3.5–4.3.6 | Two-day draft review unless waived in writing; three-working-day cooling-off after signing and cancellation without penalty/charges, subject to written waiver | Section 8: present as two distinct protections, before and after signing. Preserve conditions and waiver wording. |
+| CBN-09 | Clauses 6.1–6.4; Annexure D only if used | Institution-first complaint route, acknowledgement/tracking, category-dependent review periods, second-level review and conditional CBN escalation | Section 5: the current narration needs only the institution-first and eligible-escalation point. Do not display 24-hour acknowledgement as a resolution deadline. Do not show Annexure D timelines unless the relevant complaint category is named. |
+
+### B. CBN Global Standing Instruction Guidelines 2020 and January 2022 amendment
+
+**2020 source:** CBN, *Operational Guidelines on Global Standing Instructions (GSI) — Individuals* (July 2020).  
+**Official PDF:** https://www.cbn.gov.ng/Out/2020/CCD/CBN%20-%20Operational%20Guidelines%20on%20Global%20Standing%20Instructions%20GSI%20-%20Individuals.pdf  
+**2022 source:** CBN, *Circular on Global Standing Instruction (GSI) for Individuals* (19 January 2022).  
+**Official PDF:** https://www.cbn.gov.ng/Out/2022/FPRD/Circular%20on%20Global%20Standing%20Instruction%20%28GSI%29%20for%20Individuals.pdf  
+**Narration:** Section 3.  
+**Status:** 2020 text mapped; 2022 circular's exact operative sentence requires visual inspection. Production screenshots pending. Currency check pending.
+
+| Capture ID | PDF page / exact anchor | What the viewer must be able to read | Narration purpose / treatment |
+|---|---|---|---|
+| GSI-01 | 2020 Guidelines, PDF pp. 3–4: definitions | GSI, BVN, mandate and qualifying account definitions | Explain that BVN identification is not itself the borrower's mandate. |
+| GSI-02 | 2020 Guidelines, PDF p. 5: introduction / section 2.0 | Last-resort status; amount recoverable (past-due principal and accrued interest); penal charges excluded; eligible account types and joint-account qualification | Section 3: show amount and account limitations together. |
+| GSI-03 | 2020 Guidelines, PDF p. 6: borrower duties / mandate execution | Written or digital mandate and borrower's responsibility to understand it | Section 3: show mandate requirement. |
+| GSI-04 | 2022 circular, full one-page document | Issuer, date, subject and exact operative amendment on attempt frequency | Section 3: capture the original circular as a full page and a readable crop. **Visual inspection is specifically outstanding.** |
+| GSI-05 | 2022 circular, operative paragraph | Continuous and unrestricted frequency of attempts during loan life until repayment, while preserving other guideline requirements | Explain that the amendment changes frequency only; it does not remove mandate, account eligibility or amount restrictions. |
+
+**Special handling:** The 2020 Guidelines PDF displays the marking “Classified as Confidential”. Preserve that marking in any capture. Use only limited, contextual excerpts and obtain an editorial/legal review of intended publication treatment before reproducing extensive portions. Do not imply that public web accessibility removes the marking.
+
+### C. CBN August 2019 set-off circular
+
+**Source:** CBN Banking Supervision Department, circular BSD/DIR/GEN/LAB/12/054, *New Offer Letter Clause for Credit Facilities* (26 August 2019).  
+**Official PDF:** https://www.cbn.gov.ng/out/2019/bsd/circular%20on%20new%20clause%20for%20credit%20facilities.pdf  
+**Narration:** Section 3.  
+**Status:** Text and anchors mapped in evidence sheet 3. Production screenshots pending. Currency/legal-effect check pending.
+
+| Capture ID | PDF page / paragraph | What the viewer must be able to read | Narration purpose / treatment |
+|---|---|---|---|
+| SETOFF-01 | PDF p. 1, heading and date | Issuer, circular reference, title and 26 August 2019 date | Identify the source. |
+| SETOFF-02 | PDF p. 2, prescribed undertaking | The undertaking requiring the obligor's agreement and describing reporting / request for CBN action | Show the operative clause, retaining the language about the originating bank requesting CBN action. |
+| SETOFF-03 | PDF p. 3, paragraph 4 | Upon default, originating bank requests CBN to invoke the relevant regulatory powers | Support the sequence: default → originating bank request → CBN regulatory direction to institutions within its purview. |
+
+**Visual safeguard:** Keep this mechanism visually separate from GSI. Do not depict the lending bank as directly logging into or freely withdrawing from every other bank account. Do not imply that every account or asset is automatically swept.
+
+### D. Credit Reporting Act 2017 and CBN CRMS / Credit Bureau materials
+
+**Act:** *Credit Reporting Act 2017*. Publicly accessible copy hosted by PLAC: https://placng.org/i/wp-content/uploads/2019/12/Credit-Reporting-Act-2017.pdf  
+**CBN CRMS overview:** https://www.cbn.gov.ng/supervision/crms.html  
+**CBN Rule Book Volume 1 (2020):** https://www.cbn.gov.ng/out/2020/fmd/cbn%20rule%20book%20volume%201.pdf  
+**CBN Rule Book Volume 2 (2020):** https://www.cbn.gov.ng/out/2020/fmd/cbn%20rule%20book%20volume%202.pdf  
+**Narration:** Section 4.  
+**Status:** Text and anchors mapped in evidence sheet 4. Production screenshots pending. Current operational/legal status check pending.
+
+| Capture ID | PDF page / exact anchor | What the viewer must be able to read | Narration purpose / treatment |
+|---|---|---|---|
+| CRA-01 | Act, title page and explanatory memorandum | Act title, year and purpose | Identify statutory source. |
+| CRA-02 | Act, sections 3–4 | Credit bureau functions; CRMS regulatory/prudential role; bureau access to relevant CRMS information | Explain that CRMS and private bureaus are connected but not the same system. |
+| CRA-03 | Act, section 7 | Permissible purposes, especially credit application assessment and monitoring | Explain why lenders may access credit reports. |
+| CRA-04 | Act, section 9(6)(a)–(c) | One free report per year; 15-working-day period to challenge inaccurate data; reason and free report within 15 working days after a qualifying declined application | Section 4: show the three rights as separate items, not one blended deadline. |
+| CRA-05 | Act, sections 12–13 | Credit information user duties and dispute investigation / communication process | Use only if explaining the separate credit-report dispute process. Do not mix its 10-working-day period with CBN general complaint-handling deadlines. |
+| CRMS-01 | CBN CRMS webpage, Background and Objectives | Purpose and regulatory/prudential function of CRMS | Supporting context; cite the live page and access date in final credits. |
+| CRMS-02 | Rule Book Volume 1, Credit Bureau Guidelines, sections 10.1–10.3 | CRMS public-registry/regulatory function and relationship with licensed bureaus | Preferred supporting capture for the two-system explanation. |
+
+**Visual safeguard:** Use a two-part diagram only if immediately followed by a plain-language explanation: CBN's CRMS performs regulatory/prudential functions; private licensed bureaus provide credit reports to authorised users and may incorporate relevant CRMS information. Do not portray CRMS as just another private bureau.
+
+### E. Secured Transactions in Movable Assets Act 2017
+
+**Source:** *Secured Transactions in Movable Assets Act 2017*, Official Gazette copy hosted by the National Collateral Registry.  
+**PDF:** https://www.ncr.gov.ng/docs/Secured%20Transactions%20in%20Movable%20Assets%20Act.pdf  
+**Narration:** Section 6.  
+**Status:** Text and anchors mapped in evidence sheet 5. Production screenshots pending. Current-law and interpretation check pending.
+
+| Capture ID | PDF page / section | What the viewer must be able to read | Narration purpose / treatment |
+|---|---|---|---|
+| STA-01 | Section 35(1), PDF p. 51 | Good faith and reasonable commercial standards | Explain the standard governing exercise of rights/duties. |
+| STA-02 | Sections 39–40, PDF pp. 52–53 | Default notice and creditor's ability to take possession / render asset inoperative ten days after sending notice | Explain that notice and timing matter. |
+| STA-03 | Section 40(4), PDF p. 53 | Grantor consent in security agreement for non-judicial repossession without court order | Use the statutory term “grantor”; do not assume grantor and borrower are always the same person. |
+| STA-04 | Section 44(1)–(3), PDF pp. 53–54 | Permitted disposal method, good faith / commercial standards and reasonable price | Explain lawful disposal; avoid reducing the standard to a vague claim that the creditor can sell however it wishes. |
+| STA-05 | Section 45(1)–(2), PDF pp. 53–54 | Generally at least ten working days' notice before sale, with statutory exceptions and relevant notice recipients | Keep distinct from the ten-day repossession timing in section 40. |
+| STA-06 | Section 47, PDF p. 54 | Written statement/account within 15 working days after sale and required contents / recipients | Section 6: show amount realised, sale costs and balance due; recipient description must match the Act. |
+| STA-07 | Section 48, PDF pp. 54–55 | Application of proceeds, surplus and continuing liability for shortfall | Explain that sale may not extinguish the whole debt; any surplus is dealt with under statutory priorities. |
+| STA-08 | Section 49, PDF p. 55 | Redemption right before sale, subject to fulfilling secured obligations and reasonable expenses | Optional evidence asset. Not currently a narration claim; do not insert without user approval. |
+
+**Visual safeguard:** Use a two-stage timeline with separate labels: “10 days after sending default notice” for the section 40 possession provision, and “generally at least 10 working days' notice before sale” under section 45. They are not one combined waiting period. Preserve statutory exceptions.
+
+### F. Nigeria Police Act 2020
+
+**Source:** *Nigeria Police Act 2020*, section 32(2). PDF copy: https://sabilaw.org/wp-content/uploads/2020/11/Police-Act-2020-1.pdf  
+**Narration:** Section 5.  
+**Status:** Text and anchor mapped in evidence sheet 6. Production screenshot pending. Gazette/amendment and current-status check pending.
+
+| Capture ID | PDF page / section | What the viewer must be able to read | Narration purpose / treatment |
+|---|---|---|---|
+| POL-01 | Act title page | Full Act title and year | Identify source. |
+| POL-02 | Section 32(2), PDF p. 22, with surrounding section context | Exact rule that a person shall not be arrested merely on a civil wrong or breach of contract | Show the exact statutory sentence; keep the word “merely” visible. |
+| POL-03 | Section 31 and nearby provisions, only if needed | Context concerning arrest/investigation powers | Use only to avoid implying that a separate alleged criminal offence cannot be investigated. |
+
+**Visual safeguard:** Do not portray the Act as immunity from investigation for fraud or another independently alleged offence. The narration's distinction between ordinary debt and separate criminal allegations must remain.
+
+### G. John Shidiak v Bank of West Africa Ltd
+
+**Source:** *John Shidiak v Bank of West Africa Ltd*, 1964 N.N.L.R. 96; Jos High Court, Suit JD/88/1962; judgment 25 July 1963.  
+**Scanned report:** https://ir.nilds.gov.ng/bitstream/handle/123456789/832/144.pdf?isAllowed=y&sequence=1#page=194  
+**Narration:** Section 7.  
+**Status:** Report and relevant text mapped in evidence sheet 7. Page images still need to be captured and checked against the scan.
+
+| Capture ID | Report page / anchor | What the viewer must be able to read | Narration purpose / treatment |
+|---|---|---|---|
+| SHI-01 | Report heading / case caption | Parties, court, suit number and report citation | Establish the identity of the historical case. |
+| SHI-02 | Report pp. 98–100 | Guarantee document and relevant wording, including the broader £3,500 principal cap plus interest/costs | Show the document's actual scope. Do not crop away context or imply the £800 understanding was the written limit. |
+| SHI-03 | Report pp. 100–103 | Evidence about Shidiak's understanding, ability to read the document's language and the manager's knowledge | Explain the facts that mattered to the judge. |
+| SHI-04 | Report pp. 103–105 | Court's reasoning and order rescinding the surety obligation in the circumstances | Explain the narrow outcome. Do not say the borrower's principal debt was cancelled. |
+
+**Visual safeguard:** Label this as a historical, fact-specific court decision. Do not present it as a universal rule that any misunderstood guarantee is invalid. Keep the difference between Shidiak's £800 understanding and the wider written guarantee visible.
+
+## 4. Evidence assets and file-naming convention
+
+Create an evidence folder in the repository or project asset store, for example:
+
+`publishing/future-episodes/episode-02/evidence/`
+
+Use stable filenames:
+
+`E02_[SOURCE]_[CAPTURE-ID]_p[PDF-PAGE]_[short-description].png`
+
+Examples:
+
+- `E02_CBN_CBN-02_p29_KFS-not-contract.png`
+- `E02_GSI_GSI-04_p1_2022-amendment.png`
+- `E02_STA_STA-06_p54_sale-account.png`
+- `E02_SHI_SHI-04_report-p105_court-order.png`
+
+For each captured asset, record:
+
+| Field | Required entry |
+|---|---|
+| Capture ID | Match this pack exactly |
+| Source title / issuer | Full document title and issuing body |
+| Date / version | Date shown on the source |
+| URL | Exact source URL |
+| PDF page | 1-based viewer page |
+| Printed page / clause | If different, record both |
+| Capture filename | Exact saved filename |
+| Retrieval date | Date source was accessed |
+| Visual review | Pass / needs recapture |
+| Redaction | What was obscured and why; otherwise “none” |
+| Narration claim | Section and sentence supported |
+| Editor note | Crop, highlight and context instructions |
+
+Do not place sensitive personal or account information on screen. If a real agreement, report, account screen or court exhibit contains personal data, use a lawful public/redacted copy or create an original illustrative mock-up clearly labelled as illustrative. Never fabricate a document and present it as an authentic bank or government record.
+
+## 5. Visual proof rules
+
+- Show the operative clause, not only a logo, cover or generic stock image.
+- Keep source name, issuing body, date and clause/section legible.
+- Preserve exceptions and qualifying words such as “may”, “merely”, “generally”, “subject to” and “unless waived”.
+- When highlighting one sentence, leave enough surrounding text to identify what it qualifies.
+- Do not silently combine different legal instruments into one synthetic document.
+- Do not use a screenshot of a search result or a secondary summary as proof where the primary document is available.
+- Use original diagrams for mechanisms, but label them “illustrative explanation” and ground each stage in the corresponding source.
+- Every arrow or process diagram must be followed by a plain-language explanation of who does what, under which authority, and why it matters to the borrower.
+- Do not use a real bank's logo or fabricated offer letter in the hypothetical ₦500,000 example. Use a neutral, clearly illustrative layout.
+- Keep historical case evidence visually separate from current law.
+
+## 6. Capture completion checklist
+
+The items below are deliberately unchecked. A mapped source or inspected text is not the same as a saved, production-ready image.
+
+- [ ] Save and visually inspect CBN-01 to CBN-09.
+- [ ] Save and visually inspect GSI-01 to GSI-05, especially the original 2022 circular.
+- [ ] Save and visually inspect SETOFF-01 to SETOFF-03.
+- [ ] Save and visually inspect CRA-01 to CRA-05 and CRMS-01 to CRMS-02.
+- [ ] Save and visually inspect STA-01 to STA-08; confirm section/page references against the PDF.
+- [ ] Save and visually inspect POL-01 to POL-03; verify current Gazette/amendment status.
+- [ ] Save and visually inspect SHI-01 to SHI-04 against the original scanned report.
+- [ ] Complete the asset register with exact filenames and retrieval dates.
+- [ ] Review every image at intended on-screen size; recapture anything that is not legible.
+- [ ] Verify every screenshot matches the final approved narration sentence it is intended to support.
+- [ ] Recheck all relevant legal/regulatory instruments and case law immediately before publication.
+- [ ] Obtain appropriate review of the 2020 GSI PDF's “Classified as Confidential” marking and intended excerpt use.
+
+## 7. Release gate
+
+The evidence pack is ready for **asset capture**, not for recording or publication.
+
+Before recording/production clearance:
+
+1. Complete the visual captures and asset register.
+2. Inspect the 2022 GSI amendment circular visually.
+3. Verify the current status of CBN regulations, GSI instruments, the 2019 set-off circular, Credit Reporting Act/credit bureau framework, Movable Assets Act, Police Act and relevant amendments, and the Shidiak report.
+4. Reconcile the captured passages against the final recording copy.
+5. Resolve any source that is unavailable, illegible, marked confidential, superseded or otherwise unsuitable for public display.
+6. Only then prepare the shot-by-shot production plan and approve recording.
+
+**Editorial principle:** The purpose of evidence on screen is not to decorate the narration with official-looking documents. It is to let viewers see the actual basis for important claims, while the narration explains those claims in clear language.
