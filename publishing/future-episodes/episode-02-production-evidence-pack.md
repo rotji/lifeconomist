@@ -75,13 +75,13 @@ At preparation, the matrix records the relevant passages as text-inspected. The 
 **Source:** CBN Banking Supervision Department, circular BSD/DIR/GEN/LAB/12/054, *New Offer Letter Clause for Credit Facilities* (26 August 2019).  
 **Official PDF:** https://www.cbn.gov.ng/out/2019/bsd/circular%20on%20new%20clause%20for%20credit%20facilities.pdf  
 **Narration:** Section 3.  
-**Status:** Text and anchors mapped in evidence sheet 3. Production screenshots pending. Currency/legal-effect check pending.
+**Status:** Original 3-page PDF opened and text inspected. Page-image rendering failed in this session; production screenshots pending. CBN 2022/2023 Monetary, Credit, Foreign Trade and Exchange Guidelines section 3.3.8.4 provide later corroboration that banks were mandated to adhere to the 26 August 2019 circular. Final current-status/legal-effect check pending.
 
 | Capture ID | PDF page / paragraph | What the viewer must be able to read | Narration purpose / treatment |
 |---|---|---|---|
-| SETOFF-01 | PDF p. 1, heading and date | Issuer, circular reference, title and 26 August 2019 date | Identify the source. |
-| SETOFF-02 | PDF p. 2, prescribed undertaking | The undertaking requiring the obligor's agreement and describing reporting / request for CBN action | Show the operative clause, retaining the language about the originating bank requesting CBN action. |
-| SETOFF-03 | PDF p. 3, paragraph 4 | Upon default, originating bank requests CBN to invoke the relevant regulatory powers | Support the sequence: default → originating bank request → CBN regulatory direction to institutions within its purview. |
+| SETOFF-01 | PDF p. 1, heading and date | CBN Banking Supervision Department, circular BSD/DIR/GEN/LAB/12/054, title and 26 August 2019 date | Identify the source. |
+| SETOFF-02 | PDF p. 2, paragraph 1 and prescribed undertaking | Signed undertaking required in offer letters/loan agreements; reporting of delinquent loan; request for CBN action; set-off covenant and confidentiality-waiver wording | Show the operative clause, retaining the language about the originating bank requesting CBN action. |
+| SETOFF-03 | PDF pp. 2–3, paragraphs 2–4 | Identification requirements for individuals, corporate obligors and personal guarantors; default process and originating bank's request to CBN | Support the sequence: default → originating bank request → CBN regulatory direction to institutions within its purview. Do not depict direct lender access to other banks' systems. |
 
 **Visual safeguard:** Keep this mechanism visually separate from GSI. Do not depict the lending bank as directly logging into or freely withdrawing from every other bank account. Do not imply that every account or asset is automatically swept.
 
