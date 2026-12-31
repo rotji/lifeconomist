@@ -149,13 +149,29 @@ A fresh source check was completed against official CBN materials and the primar
 10. **Police Act:** Section 32(2) of the Nigeria Police Act 2020 states that a person shall not be arrested merely on a civil wrong or breach of contract. The narration appropriately preserves the possibility of separate criminal conduct.
 11. **Shidiak:** The Northern Nigeria Law Reports entry confirms the Jos High Court case, suit JD/88/1962, judgment dated 25 July 1963. It confirms the guarantee's broad terms, Shidiak's belief that he guaranteed £800, the manager's knowledge of that belief, and the court's finding of implied misrepresentation. The narration's narrow, fact-specific treatment is appropriate.
 
-### Targeted corrections still required before the narration is fully source-cleared
+### Final source revalidation — 31 December 2026
 
-- **Section 6 — repossession timing:** Add that under section 40(3) of the Secured Transactions in Movable Assets Act, the creditor may take possession or render the collateral inoperative 10 days after sending the default/intention-to-repossess notice. Keep the separate condition for repossession without judicial process: consent in the security agreement to relinquishing possession without a court order.
-- **Section 6 — discharge letter:** The current wording says the institution must issue a discharge letter to the guarantor. Clause 5.2.9 more precisely requires the letter of discharge to the customer within five business days after liquidation and says the guarantor must also be notified where the loan is guaranteed. Correct this wording.
-- **Section 8 — cooling-off period:** State the full provision as three working days after signing, with cancellation without penalty or charges, subject to the consumer's ability to waive the option in writing. The current phrase "subject to applicable conditions and any permitted waiver" is broadly safe but less precise than the source.
-- **Section 8 — variable-rate early-liquidation fees:** If the checklist discusses early repayment fees, retain the qualification that clause 3.2.10 prohibits such fees for consumer and SME loans with variable interest rates. Do not imply the prohibition applies to every loan type.
-- **Section 6 — private-sale and collateral provisions:** Retain the distinction between the CBN's private-sale option within 30 days before foreclosure and the Act's separate statutory notices and disposal rules.
+The targeted corrections identified by the audit have now been presented to the user, approved, and incorporated into the working narration:
+
+- **Section 6 — movable collateral:** The narration now states the section 40 notice and 10-day timing, and separately explains that non-judicial repossession requires the grantor's consent in the security agreement to relinquish possession without a court order.
+- **Section 6 — disposal and accounting:** The narration preserves the Act's generally applicable 10-working-day pre-disposal notice, commercially reasonable disposal, statement of account, possible borrower shortfall liability and treatment of surplus, subject to statutory exceptions.
+- **Section 6 — CBN private-sale option:** The CBN Consumer Protection Regulations' private-sale option within the 30-day period before foreclosure is expressly distinguished from the Movable Assets Act's separate notice, repossession and disposal framework.
+- **Section 6 — guarantor discharge:** The narration now says the institution must issue the free discharge letter to the customer within five business days after liquidation and notify the guarantor where the loan is guaranteed.
+- **Section 8 — draft review and cooling-off:** The narration distinguishes clause 4.3.5's minimum two-day draft-review period, unless waived in writing, from clause 4.3.6's three-working-day post-signing cooling-off period, during which the consumer may cancel without penalty or charges, subject to the regulation and any permitted written waiver.
+- **Early-liquidation fees:** The final checklist does not make a blanket claim about early repayment fees. If this subject is added later, preserve clause 3.2.10's limited prohibition for consumer and SME loans with variable interest rates.
+
+### Revalidated source conclusions
+
+- The CBN Consumer Protection Regulations 2019 remain the binding baseline identified in this review. The 2024 Revised Consumer Protection Regulations 2.0 document located is an exposure draft, not a final replacement. CBN material available in 2026 continued to refer to the 2019 Regulations. Recheck for any later final instrument immediately before publication.
+- The GSI explanation reflects the 2020 Guidelines and 19 January 2022 amendment: last-resort recovery for qualifying individual loans, subject to mandate, eligible-account and amount limits; principal and accrued interest only, excluding penal charges; recovery-attempt frequency may be continuous/unrestricted during the loan life, subject to the remaining rules.
+- The narration distinguishes the GSI operational mechanism from the broader set-off undertaking and regulatory process addressed by the CBN's 26 August 2019 circular.
+- The Credit Reporting Act 2017 supports the annual free credit report, report-dispute and declined-application information rights described in the narration. CRMS is kept distinct from private credit bureaus.
+- The Police Act 2020 section 32(2) supports the distinction that a person should not be arrested merely for a civil wrong or breach of contract. The narration must not imply that independently criminal conduct is immune from investigation.
+- The Jos decision in *John Shidiak v Bank of West Africa Ltd* is presented as fact-specific. The legal lesson remains limited to the manager's knowledge of Shidiak's misunderstanding and failure to explain the materially wider written guarantee.
+
+### Clearance status
+
+The identified precision corrections have been incorporated into Sections 6 and 8 and explicitly approved by the user on 31 December 2026. The working narration is ready for a final claim-to-source presentation and editorial clearance review. It is not yet approved for recording or production. Recheck source currency and exact legal wording immediately before publication, and do not present the episode as legal advice or as an exhaustive statement of every lender/product-specific rule.
 
 ### Clearance status
 
