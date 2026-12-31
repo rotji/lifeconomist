@@ -166,3 +166,16 @@ The uploaded PLACNG scan remains labelled as a Bill, certified as a true copy of
 The Act's section 12 requirement for a credit report from at least one bureau before granting credit is distinct from the CBN's operational two-bureau requirement found in older policy guidance and confidentially marked Rule Book material. A current public 2025/2026 or 2026/2027 source confirming the two-bureau rule was not found. Keep that institutional requirement out of narration for now.
 
 **Next evidence actions:** obtain the 2019 Regulation and enacted Gazette Act; seek a current CBN licence list; resolve the two-bureau requirement from public current material; then capture selected pages and visually inspect. No new visual captures were created in this checkpoint. No recording/editing clearance.
+
+
+## Gazette retrieval lead and Regulation search update (31 December 2026)
+
+A Gazette archive search result identifies the Credit Reporting Act as Act No. 2 of 2017, Official Gazette Extraordinary No. 57, Vol. 104, dated 30 May 2017, and supplies a scan URL. The PDF could not be opened or downloaded during this checkpoint, so no Gazette image comparison or visual verification is claimed. A legal research transcription corroborates the Act number and commencement date but expressly directs readers to consult the original Gazette. The earlier PLACNG scan remains a Bill copy and cannot serve as Gazette proof.
+
+The National Assembly document endpoint (document 9420) was also identified as a possible as-enacted text lead, but its repository mirror marks status “unknown” and “not consolidated”; provenance and source file inspection remain necessary.
+
+Further targeted searches did not locate the full National Credit Reporting System Regulation 2019. CBN policy publications refer to it as part of the private credit-bureau framework but do not reproduce its clauses. Its actual text, issuing authority, commencement/publication details and amendment history remain open.
+
+The Act transcription adds a useful precise point: section 3(3)(a) says a bureau must not offer an opinion on a data subject's creditworthiness when issuing a report. This supports explaining that the bureau reports information; the lender makes its own lending decision. Final legal reliance remains subject to Gazette comparison.
+
+**Next actions:** retrieve and inspect the Gazette scan or official National Assembly original; obtain the 2019 Regulation from CBN or an authoritative legal library; obtain a current CBN licence register; then capture/visually inspect selected pages and reconcile the narration. No new image captures or legal clearance were completed. Recording/editing remain on hold.
