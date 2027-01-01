@@ -504,3 +504,67 @@ The word **“merely”** matters. It does not grant immunity from investigation
 - Keep all hypotheticals labelled as illustrative; do not invent bank product terms, fees, APRs, court outcomes or current regulatory status.
 - Narration, legal evidence, and production visuals must remain aligned. Every arrow/system diagram must be followed by a plain-language explanation of the mechanism.
 - Only after the claim matrix and any approved refinements are complete should the episode move to detailed shot-by-shot production planning.
+
+
+## Claim disposition and production-readiness classification — 1 January 2027
+
+This section separates **claim support** from **production evidence readiness**. A Green claim in the table above means the proposition has a credible source anchor; it does not mean the source image has been captured, the law's current status has been cleared, or permission to reproduce the source has been established.
+
+### A. Supported by identified public primary sources
+
+These claims have an identified public primary source and can remain in the educational explanation, subject to final currentness review and matching source visuals:
+
+- **Opening and loan-cost explanation:** O-01; S1-01 to S1-03. CBN Consumer Protection Regulations 2019, clauses 2, 4.3–4.5 and KFS/APR annexures. The ₦500,000 illustration remains explicitly hypothetical; the numerical assumptions are not represented as a real bank product.
+- **Default and financial difficulty:** S2-01 to S2-02. CBN Regulations clauses 4.6 and 5.2.4–5.2.5. Preserve the distinction between DMB and non-DMB rules and do not imply a general recovery moratorium.
+- **GSI and contractual set-off:** S3-01 to S3-04. CBN GSI Guidelines 2020, 19 January 2022 amendment and 26 August 2019 set-off circular. Keep GSI and the separate set-off undertaking as different mechanisms. The 2022 GSI amendment still needs its own production capture and visual inspection; the set-off circular's page-image capture remains outstanding.
+- **Fair collection and complaints:** S5-01 to S5-04. CBN Regulations clauses 5.5 and 6.1–6.4 and Annexure D. Keep acknowledgement, resolution, second-level review and CBN escalation distinct; do not turn acknowledgement into a promise of resolution.
+- **Movable collateral:** S6-01 to S6-05. Secured Transactions in Movable Assets Act 2017, sections 35, 39–40 and 44–50, plus the separate CBN private-sale option. Preserve the distinction between the 10-day repossession notice and the 10-working-day sale notice.
+- **Pre-contract review and cooling-off:** S8-01. CBN Regulations clauses 4.3.5–4.3.6. Preserve the written-waiver qualifications.
+
+### B. Supported, but narration/source qualification is required
+
+- **S4-01 to S4-03 — credit history, CRMS, bureaux and scores:** use only the broad explanation that lenders may use credit information as one input in their own assessment; CRMS and private bureaux are distinct systems; a report is not the same thing as a score. Do not imply a universal scoring model, automatic rejection, or that a bureau makes the lending decision. The public 2017 CRMS guideline and CBN public CRMS material support the system distinction. Do not use the legacy ₦1 million webpage threshold; it conflicts with the 2017 guideline's no-upper-or-lower-limit wording.
+- **S4-04 — individual credit-report rights:** the current working source is an accessible Act transcription plus the PLACNG scan, which is a Bill copy, not the enacted Gazette. The Act's identity and text are corroborated by the National Assembly catalogue and independent legal databases, but the Gazette image has not been inspected. Retain the 15-working-day statements in research, but do not give final legal sign-off or record them as publication-cleared until the enacted text is authenticated and section references are checked.
+- **S5-05 — civil debt and arrest:** retain the exact word “merely” from Police Act 2020 section 32(2). The captured scan carries a third-party watermark, and the official 2024 amendment Gazette/current-law check remains open. Do not generalise this provision to independently criminal conduct.
+- **S6-06 — guarantees:** CBN Regulations 2019 clauses 5.2.7–5.2.9 support the specific disclosure, updates and discharge points. Verify regulatory currency before publication; do not broaden the provision into a guarantee of debt cancellation or automatic release in every circumstance.
+- **CBN 2019 Regulations generally:** the nine selected page captures are visually reviewed, but the 2019 instrument's currentness must be rechecked immediately before publication. The 2024 revised regulations located during research were an exposure draft, not a final replacement.
+
+### C. Awaiting authoritative verification or production evidence
+
+These are not cleared for final recording/visual use yet:
+
+- **S3-03:** save and visually inspect the original 19 January 2022 GSI amendment circular.
+- **S3-04:** save and visually inspect the original 26 August 2019 set-off circular; keep the existing text inspection distinct from image capture.
+- **S4-02:** capture the public CBN CRMS overview and the relevant public 2017/2022 CRMS guideline pages. The text has been inspected, but no production PNG batch is recorded.
+- **S4-04:** obtain and compare the enacted Credit Reporting Act Gazette copy or authenticated National Assembly as-enacted document. The captured seven-page PLACNG file is a Bill scan and must not be presented as the enacted Act.
+- **S4-04 / private bureau framework:** obtain the actual National Credit Reporting System Regulation 2019 and establish its instrument form, issuing authority, commencement and amendment/replacement history. Do not invent its provisions.
+- **S4-04 / bureau names:** obtain a current dated CBN licence list before describing the three operators as licensed at the time of publication. CBN reports identify CRC Credit Bureau Ltd, CR Services Credit Bureau Plc and First Central Credit Bureau Ltd (formerly XDS) through the December 2025 reporting period; this is not a fresh 2026 licence register.
+- **S5-05:** check the official 2024 Police Act amendment Gazette/current consolidated law and seek a clean official source image if available.
+- **S6-01 to S6-05:** captured STA pages are visually reviewed, but amendments/current law and publication-use clearance remain open.
+- **S7-01 and S7-02 — Shidiak case:** the original law report must be retrieved, saved, checked and captured. The prior case summary is a research lead, not freshly verified production evidence. Also check later appellate treatment/current legal relevance before publication.
+- **Currentness and reproduction rights:** complete the source-by-source legal-currentness and publication-use review. Confidentially marked CBN Rule Book volumes must not be reproduced or used as on-screen proof without explicit clearance.
+
+### D. Excluded from the consumer narration unless new evidence changes the decision
+
+- The legacy ₦1 million CRMS reporting threshold shown on the old CBN webpage.
+- The institutional two-bureau procurement/reporting requirement found in confidentially marked CBN Rule Book material and older policy references; current public applicability and reproduction clearance are unresolved, and it is not needed to explain a borrower's experience.
+- Detailed provisions attributed to the unavailable National Credit Reporting System Regulation 2019.
+- Any claim that the three named bureaux have been freshly verified on a 2026 licence register.
+- Any claim that every late payment automatically produces a permanent ban on future borrowing.
+- Any claim that CRMS or a credit bureau decides whether a loan must be approved.
+- Any suggestion that the 2017 PLACNG Bill scan is the enacted Gazette Act.
+- Any use of confidentially marked CBN Rule Book extracts as production visuals without permission.
+
+### Capture inventory currently verified in the evidence log
+
+The evidence log records visually reviewed capture batches for:
+- CBN Consumer Protection Regulations 2019: **9 PNGs** (CBN-03 to CBN-11).
+- Secured Transactions in Movable Assets Act 2017: **5 PNGs** (STA-04 to STA-08).
+- Nigeria Police Act 2020 scan: **2 PNGs** (NPA-01 and NPA-02).
+- PLACNG Credit Reporting Act **Bill** scan: **7 PNGs** (CRA-01 to CRA-07); these are captures of the Bill scan, not proof of the enacted Gazette.
+
+Do not count text-inspected PDFs, source URLs, planned captures or inaccessible downloads as completed visual assets. No production capture batch is recorded here for the GSI amendment, set-off circular, CRMS 2017/2022 pages or Shidiak judgment.
+
+### Gate decision
+
+The claim-to-source classification is now complete enough to direct the remaining evidence work. It is **not** a final legal clearance and does **not** authorise recording or editing. The next practical work should be limited to the highest-value outstanding source captures and retrievals: GSI amendment, set-off circular, public CRMS pages, Shidiak original report, and the official enacted Credit Reporting Act if obtainable. The unavailable 2019 Regulation and confidential two-bureau material should not hold the consumer-facing episode hostage because the dependent claims have been excluded.
