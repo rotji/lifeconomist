@@ -143,6 +143,24 @@ The inventory is not yet a measured time-and-motion study. Existing records do n
 
 The first candidate areas for closer investigation are repository continuity and research reuse, PDF/document intelligence, claim-to-source mapping, independent source challenge, and asset/production hand-offs. These remain hypotheses until the user validates the actual bottlenecks and bounded pilots test them.
 
+## 7B. Governing three-layer efficiency method and agentic execution
+
+The agentic-systems investigation must operate within the established Lifeconomist three-layer efficiency method:
+
+1. **Layer 1 — Deep subject research:** understand the subject as a whole, including institutions, mechanisms, legal framework, history, relationships, risks and exceptions.
+2. **Layer 2 — Episode-specific evidence:** select and verify the findings and source passages that support the claims in a particular episode.
+3. **Layer 3 — Production evidence:** capture only the exact source pages, extracts, images, charts or other evidence needed for viewer understanding or claim substantiation.
+
+The governing principle is: **research deeply once; preserve and organise the understanding; select and verify evidence for each episode; capture only what production needs.** Reuse always requires relevance and freshness checks. It must not weaken research depth or source verification.
+
+These are research/evidence organisation layers, not agent layers. The end-to-end workflow describes what work happens and in what sequence; the three-layer method describes how knowledge and evidence are organised and reused; agents, automation and orchestration describe how suitable tasks may be executed and coordinated across that workflow. Orchestration is not a fourth layer.
+
+The detailed mapping of all 19 workflow stages, agent assistance hypotheses, automation opportunities, human gates, hand-offs and provenance requirements is recorded in [Section 9 of the Workflow Inventory — Three-layer efficiency and agent-orchestration crosswalk](WORKFLOW-INVENTORY-DISCOVERY-v0.1.md#9-three-layer-efficiency-and-agent-orchestration-crosswalk).
+
+**Non-negotiable control:** an agent output is a candidate until it passes the review required at its layer. Layer 1 findings feed Layer 2 through stable source/finding references; Layer 2 approved claims feed Layer 3 through exact source/page references; Layer 3 assets retain links to their claims and source versions. GitHub remains the canonical record. Do not duplicate whole research archives or allow unverified summaries to flow directly into production.
+
+This crosswalk is an operating hypothesis to test, not a final architecture or approval to install, purchase or automate a workflow. Tool selection and pilots remain subject to the assessment stages and quality/time measurements above.
+
 ## 8. Proposed investigation stages
 
 1. **Workflow inventory:** map the real Lifeconomist workflow, using Episode 01 and Episode 02 as evidence. Identify tasks, hand-offs, waiting time, repetition, rework, bottlenecks and time consumed.
