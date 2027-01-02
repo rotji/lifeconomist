@@ -135,6 +135,14 @@ The following is an initial allocation hypothesis to validate:
 
 An agent may assist with these high-judgement tasks by preparing evidence and identifying issues, but its output is not itself approval.
 
+## 7A. Workflow inventory — first draft
+
+The initial workflow map has been created in [Lifeconomist Workflow Inventory — Discovery Draft v0.1](WORKFLOW-INVENTORY-DISCOVERY-v0.1.md). It reconstructs the end-to-end process from the documented Episode 01 production record and Episode 02 research/evidence and narration records. It separates documented friction from hypotheses and unknown time costs.
+
+The inventory is not yet a measured time-and-motion study. Existing records do not reliably capture active hours, waiting time, repeated work or rework by stage. It therefore contains no invented time estimates or claimed savings.
+
+The first candidate areas for closer investigation are repository continuity and research reuse, PDF/document intelligence, claim-to-source mapping, independent source challenge, and asset/production hand-offs. These remain hypotheses until the user validates the actual bottlenecks and bounded pilots test them.
+
 ## 8. Proposed investigation stages
 
 1. **Workflow inventory:** map the real Lifeconomist workflow, using Episode 01 and Episode 02 as evidence. Identify tasks, hand-offs, waiting time, repetition, rework, bottlenecks and time consumed.
