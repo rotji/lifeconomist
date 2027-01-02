@@ -161,6 +161,21 @@ The detailed mapping of all 19 workflow stages, agent assistance hypotheses, aut
 
 This crosswalk is an operating hypothesis to test, not a final architecture or approval to install, purchase or automate a workflow. Tool selection and pilots remain subject to the assessment stages and quality/time measurements above.
 
+## 7C. Existing tool capability discovery — first baseline
+
+The initial capability discovery has been documented in [Lifeconomist Capability Discovery — Existing Tools Baseline v0.1](CAPABILITY-DISCOVERY-BASELINE-v0.1.md). It inventories what is available in the current ChatGPT session, what the connected GitHub, Descript and Canva tools can already do, what is documented for GitHub Copilot app, and what remains manual or unproven.
+
+**Initial finding:** Lifeconomist already has useful capabilities across research, repository continuity, document/file handling, design and video editing. The immediate priority is not to acquire a new platform. It is to test whether the current stack can close the most important gaps before introducing another orchestrator or custom system.
+
+The first candidate gaps are:
+- repeatable page-level document intelligence with accurate physical/printed page mapping and OCR uncertainty checks;
+- provenance-preserving retrieval and reuse of Layer 1 research;
+- traceability from claim to source passage, narration and production asset;
+- persistent cross-tool orchestration with approval gates;
+- fit between the existing ChatCut workflow and Descript's connected AI editing capabilities.
+
+The baseline recommends a bounded document-intelligence test on one representative Episode 02 PDF, followed by Layer 1-to-Layer 2 retrieval and claim-to-production mapping tests. These are proposed experiments, not approved changes to the production system. No new platform, subscription, integration or autonomous permission has been selected.
+
 ## 8. Proposed investigation stages
 
 1. **Workflow inventory:** map the real Lifeconomist workflow, using Episode 01 and Episode 02 as evidence. Identify tasks, hand-offs, waiting time, repetition, rework, bottlenecks and time consumed.
