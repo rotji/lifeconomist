@@ -187,3 +187,14 @@ The production record retains the original research, script, visual planning, as
 - That every existing research artifact is ready for public release.
 
 **Next useful action:** When ready, inspect existing research for a bounded question that is both sufficiently supported and worth explaining to the intended audience. Do not select a topic or begin production merely to satisfy this checkpoint.
+
+## 12. Ongoing discovery: AI, agentic automation, and production systems
+
+Lifeconomist is investigating how to become a human-directed, AI-agent-orchestrated research and documentary production operation. This direction was agreed on 2027-01-02 because the current deep-research workflow is too labour-intensive to scale across future videos, while the user wants to preserve research depth, source discipline and viewer understanding.
+
+This is an **ongoing research discovery**, not a final finding, approved architecture, tool selection, installation instruction or commitment to build. The scope, hypotheses, candidate capabilities, evaluation criteria, unresolved questions and next actions are recorded in the [Lifeconomist AI, Agentic Automation and Production Systems Assessment](AI-AGENTIC-AUTOMATION-AND-PRODUCTION-SYSTEMS-ASSESSMENT.md).
+
+The investigation will map the real workflow and its bottlenecks before selecting technologies. It will assess existing capabilities (including GitHub, ChatGPT, GitHub Copilot app, Descript, ChatCut and Canva) alongside possible agent, orchestration, MCP, workflow automation, document-intelligence and knowledge-management systems. Candidate tools must be compared against demonstrated needs, cost, reliability, source traceability, human controls, interoperability and fallback options.
+
+**Governing boundary:** automate suitable labour around research and production; do not automate away the intellectual discipline, source verification, teaching quality or human judgement that make Lifeconomist valuable. No purchase, installation, custom build or permanent operating-standard change follows from this exploratory agreement alone. GitHub remains the canonical record, and the assessment must be updated as evidence is discovered and pilots are tested.
+
